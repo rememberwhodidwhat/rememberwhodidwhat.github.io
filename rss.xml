@@ -6,7 +6,7 @@
   <atom:link href="https://rememberwhodidwhat.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>政治家・団体の言動・事件を出典付きで記録するサイトの更新情報</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 28 Nov 2026 18:22:08 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 22:15:26 +0900</lastBuildDate>
   <item>
     <title>高橋一大（神奈川県警暴力団対策課）が稲川会系組幹部の依頼で車のナンバーを照会し所有者の個人情報を漏らした</title>
     <link>https://rememberwhodidwhat.github.io/case/takahashi-kazuhiro-license-plate-leak-to-yakuza/</link>
@@ -33,18 +33,20 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/tokyo-mpd-international-terrorism-data-leak/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>2010年10月、警視庁公安部外事3課が国際テロ捜査で集めた、日本に住むイスラム教徒の氏名・生年月日・写真・住所・交友関係などを記した資料114点がインターネット上に流出し、ファイル共有ソフトを通じて20カ国以上で1万回以上ダウンロードされた。データはルクセンブルクのサーバーを経由しており、何者かが故意に流した可能性が高いとされ、警視庁は流出元を特定できないまま2013年10月に時効を迎えた。東京地裁は2014年1月、警視庁内部の者による流出で管理責任があり「重大なプライバシー侵害や名誉毀損に当たる」として都に9020万円の賠償を命じ、東京高裁も2015年4月に維持した。モスクやハラル料理店まで対象にした網羅的な監視そのものの違法性を訴えた原告の上告は、2016年に最高裁が退けた。（発生日: 2010年10月）</description>
+    <category>管理不行き届き</category>
     <category>組織事故</category>
     <category>プライバシー侵害</category>
     <category>市民監視</category>
+    <category>民族差別</category>
   </item>
   <item>
     <title>警視庁公安部が噴霧乾燥器の不正輸出事件を捏造し大川原化工機の社長ら3人を逮捕した</title>
     <link>https://rememberwhodidwhat.github.io/case/tokyo-mpd-public-security-okawara-kakohki-false-arrest/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/tokyo-mpd-public-security-okawara-kakohki-false-arrest/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    <description>警視庁公安部外事1課は警部の宮園勇人の指揮で、経済産業省が当初懐疑的だった輸出規制省令の独自解釈に基づき、2020年3月に横浜市の「大川原化工機」社長の大川原正明、取締役の島田順司、顧問の相嶋静夫の3人を、噴霧乾燥器の不正輸出に関する外為法違反容疑で逮捕した。保釈は認められず、相嶋は勾留中に胃がんが見つかって亡くなり、東京地検は2021年7月に起訴を取り消した。国家賠償訴訟では複数の公安部の捜査員が法廷で事件を「捏造」と証言し、捜査の違法を認めた東京高裁判決（国と都に計約1億6600万円）が2025年6月に確定した。警視庁は8月7日、当時の公安部長の新美恭生と後任の近藤知尚ら幹部を含む捜査指揮系統の機能不全が違法な逮捕につながったとする検証結果を公表して、警視総監の迫田裕治が謝罪した。（発生日: 2020年3月）</description>
-    <category>冤罪・誤認逮捕</category>
+    <description>警視庁公安部外事1課は警部の宮園勇人の指揮で、経済産業省が当初懐疑的だった輸出規制省令の独自解釈に基づき、2020年3月に横浜市の「大川原化工機」社長の大川原正明、取締役の島田順司、顧問の相嶋静夫の3人を、噴霧乾燥器の不正輸出に関する外為法違反容疑で逮捕した。保釈は認められず、相嶋は勾留中に胃がんが見つかって亡くなり、東京地検は2021年7月に起訴を取り消した。国家賠償訴訟では複数の公安部の捜査員が法廷で事件を「捏造」と証言し、捜査の違法を認めた東京高裁判決（国と都に計約1億6600万円）が2025年6月に確定した。警視庁は8月7日、当時の公安部長の新美恭生と後任の近藤知尚ら幹部を含む捜査指揮系統の機能不全が違法な逮捕につながったとする検証結果を公表し、警視総監の迫田裕治が謝罪した。（発生日: 2020年3月）</description>
     <category>管理不行き届き</category>
+    <category>冤罪・誤認逮捕</category>
     <category>被害</category>
     <category>致死</category>
   </item>
@@ -53,7 +55,8 @@
     <link>https://rememberwhodidwhat.github.io/case/tokyo-mpd-public-security-horikoshi-case/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/tokyo-mpd-public-security-horikoshi-case/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    <description>東京・目黒社会保険事務所の職員だった堀越明男は2003年11月、休日に自宅近くの東京都中央区の集合住宅などで「しんぶん赤旗」号外などを配った。警視庁公安部は29日間にわたり延べ171人の捜査員で堀越を尾行してビデオカメラなどで隠し撮りし、観劇まで尾行の対象にしていた。公判で証言した公安部の警部は、本人への警告や勤務先への連絡をしなかった理由を「事件として立件する方針だった」と述べた。公安部は2004年3月に国家公務員法違反（政治的行為の制限）容疑で堀越を逮捕し、東京地裁は罰金10万円・執行猶予2年の有罪としたが、東京高裁は2010年3月29日に「このような被告の行為を刑事罰に処することは、表現の自由を保障した憲法に違反する」として逆転無罪とした。最高裁第2小法廷は2012年12月7日に検察の上告を棄却し、無罪が確定した。（発生日: 2004年3月）</description>
+    <description>東京・目黒社会保険事務所の職員だった堀越明男は2003年11月、休日に自宅近くの東京都中央区の集合住宅などで「しんぶん赤旗」号外などを配った。警視庁公安部は29日間にわたり延べ171人の捜査員で堀越を尾行してビデオカメラなどで隠し撮りし、観劇まで尾行の対象にしていた。公判で証言した公安部の警部は本人への警告や勤務先への連絡をしなかった理由を「事件として立件する方針だった」と述べた。公安部は2004年3月に国家公務員法違反（政治的行為の制限）容疑で堀越を逮捕し、東京地裁は罰金10万円・執行猶予2年の有罪としたが、東京高裁は2010年3月29日に「このような被告の行為を刑事罰に処することは、表現の自由を保障した憲法に違反する」として逆転無罪とした。最高裁第2小法廷は2012年12月7日に検察の上告を棄却し、無罪が確定した。（発生日: 2004年3月）</description>
+    <category>管理不行き届き</category>
     <category>被害</category>
     <category>冤罪・誤認逮捕</category>
     <category>市民監視</category>
@@ -65,6 +68,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/tokyo-police-pc-remote-control-false-arrest/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>警視庁は2012年9月1日、8月末に東京都内の幼稚園などのホームページに襲撃予告が書き込まれた事件で、福岡の男性を逮捕した。男性は否認していたが、警視庁は予告を送信した時間帯のアリバイを調べず、男性のパソコンのウイルスチェックもしていなかったとされる。書き込みは第三者が遠隔操作ウイルスで男性のパソコンを操作したもので、警視庁は10月21日に男性に謝罪した。（発生日: 2012年9月1日）</description>
+    <category>管理不行き届き</category>
     <category>冤罪・誤認逮捕</category>
   </item>
   <item>
@@ -81,7 +85,9 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-zushi-stalker-address-read-aloud/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警逗子署は2011年6月、元交際相手の女性に「刺し殺す」などとメールを送った男を脅迫容疑で逮捕した。同署は女性から「姓や住所は言わないでほしい」と要望され、署幹部で共有していたにもかかわらず、逮捕状に記載された女性の結婚後の名字や転居先の市名を読み上げ、署内で弁解の機会を与えた際にも同様の内容を告げた。2012年11月6日、男は逗子市の女性宅近くまで向かい、女性を刺殺した。（発生日: 2011年6月）</description>
+    <category>管理不行き届き</category>
     <category>プライバシー侵害</category>
+    <category>致死</category>
   </item>
   <item>
     <title>神奈川県警警備部公安一課が共産党国際部長の緒方靖夫宅の電話を盗聴した</title>
@@ -89,6 +95,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-ogata-yasuo-wiretapping/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>1985年4月に緒方靖夫が日本共産党国際部長に就任すると、同年6月から神奈川県警警備部公安一課の警察官らが東京都町田市の緒方宅近くのマンションの一室をアジトにして緒方宅の電話線を引き込み、盗聴を続けた。1986年11月27日に発覚した後、証拠保全のため裁判官が現場検証に臨んだ際には警察がアジトの管理人を連れ去って入室を阻み、その間に室内の証拠を隠匿・隠滅したとされる。東京地検は実行犯を特定しながら起訴猶予・不起訴とし、警察庁は長く盗聴の事実を認めなかった。緒方らの国家賠償訴訟で、東京高裁は1997年6月に県警警備部公安一課の警察官による組織的な盗聴と認定して国と県の責任を認め、上告されずに確定した。（発生日: 1985年6月）</description>
+    <category>管理不行き届き</category>
     <category>被害</category>
     <category>市民監視</category>
     <category>プライバシー侵害</category>
@@ -101,6 +108,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-fujisawa-drunk-accident-concealed/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警藤沢署に勤務していた男性巡査部長は2014年1月8日、車でバイクとの事故を起こした男性から微量のアルコールを検出したにもかかわらず、単なる人身事故として書類を作成して上司に提出し、捜査に使った飲酒検知管などを勤務先の机に隠し持った。県警は2020年11月13日、第1交通機動隊に所属していた巡査部長（46）を停職3カ月の懲戒処分とし、虚偽有印公文書作成・同行使、証拠隠滅などの容疑で横浜地検に書類送検した。（発生日: 2014年1月8日）</description>
+    <category>管理不行き届き</category>
     <category>公文書偽装</category>
     <category>情報隠蔽</category>
   </item>
@@ -109,7 +117,7 @@
     <link>https://rememberwhodidwhat.github.io/case/kanagawa-police-seized-dogs-cats-missing/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-seized-dogs-cats-missing/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    <description>神奈川県警藤沢北署は2021年9月、動物愛護法違反（虐待）容疑で動物愛護団体「レスキュードアニマルネットワーク」の藤沢市内のシェルターを家宅捜索して犬猫107匹を押収し、2022年にも7匹を押収した。署は告発者と関係のある別の団体に管理を委託したが、その団体が分裂して大半が持ち去られ、約80匹の行方が分からなくなった。横浜地検が起訴した事実で虐待を受けたとされる犬7匹のうち5匹も含まれていた。押収された団体の代理人弁護士は、県警が再三の返還要求に全く応じず説明もあいまいだと述べ、団体は2024年1月に県へ返還と600万円の賠償を求めて提訴する方針を示した。（発生日: 2024年1月18日）</description>
+    <description>神奈川県警藤沢北署は2021年9月、動物愛護法違反（虐待）容疑で動物愛護団体「レスキュードアニマルネットワーク」の藤沢市内のシェルターを家宅捜索して犬猫107匹を押収し、2022年にも7匹を押収した。署は告発者と関係のある別の団体に管理を委託したが、その団体が分裂して大半が持ち去られ、約80匹の行方が分からなくなった。行方不明の犬猫には、横浜地検が起訴した事実で虐待を受けたとされる犬7匹のうち5匹も含まれていた。押収された団体の代理人弁護士は、県警が再三の返還要求に全く応じず説明もあいまいだと述べ、団体は2024年1月に県へ返還と600万円の賠償を求めて提訴する方針を示した。（発生日: 2024年1月18日）</description>
     <category>組織事故</category>
     <category>説明責任放棄</category>
   </item>
@@ -128,6 +136,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-sagamihara-minami-theft-from-caller/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警相模原南署地域課の40代の男性巡査部長は2024年11月、110番通報を受けて駆け付けた相模原市内の70代女性宅で現金約7万9000円を盗み、3日後にも「手袋を忘れた」とうそをついて再び上がり込み、約8万7000円を盗んだ。女性の「警察官が来てから現金がなくなった」との相談で発覚し、巡査部長は「現金があればふだんより生活が楽になり服が買えると思った」と認めた。県警は2025年6月27日に書類送検し、懲戒免職とした。（発生日: 2024年11月）</description>
+    <category>管理不行き届き</category>
     <category>窃盗</category>
     <category>地位濫用</category>
   </item>
@@ -137,6 +146,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-ebina-koban-restraint-death/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>2019年4月7日未明、神奈川県海老名市のさがみ野駅前交番で、酒に酔って警察官を殴るなどしたブラジル国籍の男性（39）を、応援の警察官を含む数人が床に押さえつけたところ、男性は容体が急変して死亡した。死因は胸の圧迫による窒息死だった。県警は12月10日、22歳の巡査が胸を押さえたことが死亡につながった疑いがあり、41歳の巡査部長も容体急変後に胸の上下動を確認しないなど適切な対応を怠ったとして、2人を業務上過失致死容疑で書類送検した。県警は「改めて亡くなられた方のご冥福をお祈りします」とコメントした。（発生日: 2019年4月7日）</description>
+    <category>管理不行き届き</category>
     <category>致死</category>
     <category>組織事故</category>
   </item>
@@ -146,6 +156,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-tsukui-expired-inspection-overlooked/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警津久井署の巡査部長（52）は2025年9月、相模原市緑区の路上で違法駐車の通報を受けて現場に赴いた際、乗用車の車検と自賠責保険の期限が切れていると認識しながら、戻ってきた運転手にそのまま運転させた。見ていた通報者が署に相談して発覚し、巡査部長は「当直明けで早く帰りたかった」と説明した。県警は2026年11月20日、道路運送車両法違反幇助などの容疑で書類送検し、減給10分の1（3カ月）とした。（発生日: 2025年9月）</description>
+    <category>管理不行き届き</category>
     <category>違法行為</category>
   </item>
   <item>
@@ -154,6 +165,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-tsukui-koban-gambling/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警津久井署の地域課に勤務していた30代の巡査部長2人、30代の巡査長1人、20代の巡査3人の計6人は、2025年の元日に交番で現金を賭けてトランプをした。巡査部長2人は減給10分の1（3カ月）、他の4人は戒告の懲戒処分となった。巡査部長は「正月に若い人たちを楽しませてあげたかった」、他の4人は「上司の誘いを断れなかった」と話した。（発生日: 2025年1月1日）</description>
+    <category>管理不行き届き</category>
     <category>賭博</category>
   </item>
   <item>
@@ -162,6 +174,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-yokosuka-officer-7-million-fraud/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警横須賀署地域課の巡査長（36）は、日常的に世話をしていた駐在所管内の住民が不動産を売って多額の金銭を得たことを知り、入院中の住民から通帳を預かった。2024年5月24日には仲間の警察官にもうそをついて同行させ、横須賀市内の郵便局に偽造した委任状と払戻請求書を提出して住民の口座から700万円を引き出した。動機はギャンブルの借金返済と結婚資金だった。同年3月ごろには駐在所で拾得物として扱った交通系ICカードも着服していた。県警は2025年1月10日付で免職とし、横浜地裁の公判で検察は懲役3年6月を求刑した。被害者とは示談が成立し、被告人は謝罪文を提出した。（発生日: 2024年5月24日）</description>
+    <category>管理不行き届き</category>
     <category>違法行為</category>
     <category>地位濫用</category>
   </item>
@@ -180,6 +193,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-hiratsuka-false-arrest-stimulant/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>2023年11月、神奈川県警平塚署の取調室で覚醒剤使用の疑いで40代の男性を調べた際、足元で覚醒剤入りの袋が見つかった。男性は「自分の物ではない」と説明したが、県警は2024年2月に所持容疑で男性を逮捕した。DNA鑑定で別人のものと分かり、男性は1週間余り後に釈放された。袋は約1カ月半前に別の事件の容疑者が取調室の机と壁の間に隠し、気付かれないまま放置されていたものだった。県警は5月24日に男性への謝罪を明らかにした。（発生日: 2024年2月）</description>
+    <category>管理不行き届き</category>
     <category>組織事故</category>
     <category>冤罪・誤認逮捕</category>
   </item>
@@ -189,6 +203,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-kawasaki-false-search-warrant-report/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警川崎署の35歳の男性警部補や29歳の男性巡査部長ら6人は2018年4月、銃刀法違反事件の関係先の捜索令状を裁判所に請求するため、実際には関係者が出入りしていないのに「出入りするのを見た」などと書いた虚偽の捜査報告書を作って上司の決裁を受けた。令状請求の直前に発覚し、指示した警部補は「担当する事件で実績をあげたかった」と話した。県警は11月30日、6人を虚偽有印公文書作成などの容疑で書類送検し、4人を停職や戒告とした。監察官室長は県民に謝罪した。（発生日: 2018年4月）</description>
+    <category>管理不行き届き</category>
     <category>公文書偽装</category>
   </item>
   <item>
@@ -197,6 +212,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-kawasaki-leak-to-yakuza-2025/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警川崎署の男性警部補（52）は2025年10月23〜30日ごろ、薬物事件の容疑者の知人である暴力団組員に捜査情報を教えた。同僚が「捜査情報が事前に漏れていたのでは」と上司に相談して発覚し、県警は2026年7月24日、地方公務員法（守秘義務）違反容疑で書類送検して停職6カ月とした。警部補は「捜査情報を教えることで、暴力団との立場の優位性を保ちたかった」と話した。（発生日: 2025年10月23日）</description>
+    <category>管理不行き届き</category>
     <category>違法行為</category>
     <category>利権・癒着</category>
   </item>
@@ -205,7 +221,8 @@
     <link>https://rememberwhodidwhat.github.io/case/kanagawa-police-kawasaki-escape-officer-asleep/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-kawasaki-escape-officer-asleep/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    <description>2025年5月24日早朝、神奈川県警川崎署は交番に「覚醒剤を使用した」と自首してきた32歳の男を現行犯逮捕したが、取り調べ後に留置場へ連行されるまで取調室で待機させていた間に、見張り役の警察官が居眠りし、その隙に男が逃走した。男は署の外の路上で確保され、横浜地検は逃走と覚醒剤取締法違反の罪で起訴した。（発生日: 2025年5月24日）</description>
+    <description>2025年5月24日早朝、神奈川県警川崎署は交番に「覚醒剤を使用した」と自首してきた32歳の男を現行犯逮捕した。取り調べ後、留置場へ連行するまで男を取調室で待機させていた間に見張り役の警察官が居眠りし、その隙に男が逃走した。男は署の外の路上で確保され、横浜地検は逃走と覚醒剤取締法違反の罪で起訴した。（発生日: 2025年5月24日）</description>
+    <category>管理不行き届き</category>
     <category>組織事故</category>
   </item>
   <item>
@@ -214,6 +231,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-ofuna-officer-defrauded-suspects/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警大船署刑事課の男性巡査長（31）は2021年6月17日と21日、窃盗事件の容疑者として任意で事情を聴いていた70代女性に「被害者に渡す弁済金を預かりに行く」と伝えて自宅で計16万円を受け取り、同年2月26日にも別の窃盗事件の80代の容疑者から預かった弁済金10万円のうち2万円を被害者に渡さなかった。巡査長は「ギャンブルに使う金がほしかった」と話した。県警は2022年3月18日に詐欺容疑で書類送検して懲戒免職とし、監督責任を問い大船署長ら5人を本部長注意などとした。（発生日: 2021年6月17日）</description>
+    <category>管理不行き届き</category>
     <category>違法行為</category>
     <category>地位濫用</category>
   </item>
@@ -223,6 +241,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-kagacho-protection-death/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>2020年2月19日朝、横浜市中区のマンション出入り口付近で倒れていた男性（56）を、110番通報で駆け付けた加賀町署員6人が保護した。署員らは、男性が受け答えができない状態だったが酒の臭いがしたことなどから上司の指示を仰いで泥酔と判断し、パトカーで自宅に搬送した。男性は20日夜に自宅で死亡し、死因は頭部打撲による急性硬膜下血腫だった。マンションの防犯カメラには男性が後ろに倒れる様子が写っていた。県警は12月18日、適切な保護措置を取らず死亡させたとして、警部補（49）や巡査部長（32）ら警察官6人を保護責任者遺棄致死容疑で書類送検し、警部補と巡査部長を戒告、他の4人を本部長訓戒などとした。横浜地検は6人を不起訴とし、理由を明らかにしなかった。（発生日: 2020年2月19日）</description>
+    <category>管理不行き届き</category>
     <category>組織事故</category>
     <category>致死</category>
   </item>
@@ -240,6 +259,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-isezaki-thai-woman-false-arrest/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警伊勢佐木署の署員らは2025年4月28日夜ごろ、タイ国籍の女性（33）がパスポートを持っていなかったとして入管難民法違反（旅券不携帯）容疑で現行犯逮捕した。しかし現場の身体検査では所持品の生理用ナプキンの中にあったパスポートを見逃しており、逮捕後の再検査で見つかった。署は女性をいったん釈放し、入管当局への照会でオーバーステイの疑いが強まったとして不法残留容疑で改めて逮捕した。（発生日: 2025年4月28日）</description>
+    <category>管理不行き届き</category>
     <category>冤罪・誤認逮捕</category>
   </item>
   <item>
@@ -255,7 +275,8 @@
     <link>https://rememberwhodidwhat.github.io/case/kanagawa-police-coinhive-case/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-coinhive-case/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    <description>神奈川県警は閲覧者のパソコンの計算能力を使って仮想通貨をマイニングするプログラム「Coinhive」を自身のウェブサイトに設置したウェブデザイナーの諸井聖也を家宅捜索し、取り調べた。諸井は2018年3月28日、不正指令電磁的記録保管の罪で横浜簡裁から罰金10万円の略式命令を受けた。諸井は正式裁判で争い、横浜地裁は2019年3月27日に無罪、東京高裁は罰金10万円の逆転有罪とした。最高裁第一小法廷は2022年1月20日、Coinhiveの影響は広告表示と比べて有意な差がなく「社会的に許容し得る範囲内」で不正性は認められないとして、裁判官全員一致で無罪を言い渡した。（発生日: 2018年3月）</description>
+    <description>ウェブデザイナーの諸井聖也は閲覧者のパソコンの計算能力を使って仮想通貨をマイニングするプログラム「Coinhive」を自身のウェブサイトに設置していた。神奈川県警は諸井を家宅捜索し、取り調べた。諸井は2018年3月28日、不正指令電磁的記録保管の罪で横浜簡裁から罰金10万円の略式命令を受けた。諸井は正式裁判で争い、横浜地裁は2019年3月27日に無罪、東京高裁は罰金10万円の逆転有罪とした。最高裁第一小法廷は2022年1月20日、Coinhiveの影響は広告表示と比べて有意な差がなく「社会的に許容し得る範囲内」で不正性は認められないとして、裁判官全員一致で無罪を言い渡した。（発生日: 2018年3月）</description>
+    <category>管理不行き届き</category>
     <category>被害</category>
     <category>冤罪・誤認逮捕</category>
   </item>
@@ -285,6 +306,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kanagawa-police-pc-remote-control-false-arrest/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>2012年6月末に横浜市のホームページに小学校襲撃予告が書き込まれた事件で、神奈川県警は7月1日に東京都内の男子大学生（当時19）を逮捕した。書き込みは第三者が遠隔操作ウイルスで大学生のパソコンを操っていたものだった。大学生は当初否認していたが、捜査員の「早く認めたほうが有利」「認めないと少年院送りになる」といった発言を受けて自供し、上申書も書いたと報じられた。県警は誤認逮捕を認めて謝罪したが、元少年の父親は、謝罪は署長と検察の中間管理職が一度来ただけで「形だけだった」と述べた。（発生日: 2012年7月1日）</description>
+    <category>管理不行き届き</category>
     <category>冤罪・誤認逮捕</category>
   </item>
   <item>
@@ -311,13 +333,15 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>2012年3月11日、神奈川県警大和署に勤務していた巡査部長の荒川好和と森克演ら男性警察官4人が、勤務時間外に大和市内のカラオケボックスに後輩の20代の女性警察官を呼び出し、荒川が「服を脱げ」と指示してブラウスとズボンを脱がせて森の服と交換させ、森は女性の顔に無理やりキスをした。県警は同年7月に読売新聞の取材で発覚した際、刑事事件としては「立件できないと判断した」と説明していたが、女性が被害届を出し、2013年1月19日に2人を強要・暴行容疑で逮捕した。（発生日: 2012年3月11日）</description>
     <category>セクハラ</category>
+    <category>パワハラ</category>
+    <category>性的暴行</category>
   </item>
   <item>
     <title>松本享之（神奈川県警藤沢北署）が暴力団員らと会社役員に社長との面会を迫る現場で見張り役をした</title>
     <link>https://rememberwhodidwhat.github.io/case/matsumoto-takayuki-coercion-with-yakuza/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/matsumoto-takayuki-coercion-with-yakuza/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    <description>神奈川県警藤沢北署の巡査長松本享之は2025年7月17日、暴力団員ら3人とともに強要などの容疑で警視庁に逮捕された。高校の同級生に誘われ、4月と5月に東京都板橋区の路上で住吉会系の暴力団員らが60代の会社役員に「毎日来る」「絶対に許さない」などと言って債権回収のため社長との面会を迫り、念書を書かせた現場で見張り役をしたとされた。東京地検は8月18日に4人を不起訴とし、理由を明らかにせず「4人の一部は和解した」とした。（発生日: 2025年4月）</description>
+    <description>神奈川県警藤沢北署の巡査長松本享之は2025年7月17日、暴力団員ら3人とともに強要などの容疑で警視庁に逮捕された。容疑は4月と5月に東京都板橋区の路上で住吉会系の暴力団員らが60代の会社役員に「毎日来る」「絶対に許さない」などと言って債権回収のため社長との面会を迫り、念書を書かせたというもので、松本は高校の同級生に誘われて現場で見張り役をしたとされた。東京地検は8月18日に4人を不起訴とし、理由を明らかにせず「4人の一部は和解した」とした。（発生日: 2025年4月）</description>
     <category>脅迫</category>
     <category>利権・癒着</category>
   </item>
@@ -327,6 +351,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/aichi-police-okazaki-library-librahack-arrest/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>愛知県警は2010年5月25日、新着図書の情報を集めていた愛知県の男性を業務妨害の疑いで逮捕したと発表した。約1秒に1回の頻度で岡崎市立中央図書館のホームページにアクセスするプログラムを作り、4月2日〜15日に約3万3千回アクセスしてホームページを閲覧しにくくしたという疑いだった。男性は起訴猶予となったが、8月に朝日新聞が依頼した専門家の解析で、図書館側のソフトの不具合により大量アクセスの攻撃を受けたように見えていたことが分かった。当初「DoS攻撃」と報じたScanNetSecurityは、DoS攻撃ではなかったとして記事を訂正した。（発生日: 2010年5月25日）</description>
+    <category>管理不行き届き</category>
     <category>冤罪・誤認逮捕</category>
   </item>
   <item>
@@ -335,6 +360,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/osaka-police-pc-remote-control-false-arrest/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>大阪府警は2012年8月26日、約1カ月前に大阪市のサイトに大量殺人の予告が書き込まれた事件で、大阪のアニメ演出家の男性を逮捕した。男性は当初から一貫して否認し、実名で予告が書かれていたことから府警内部でも不自然さを指摘する声があったが、IPアドレスなどを決め手に逮捕された。書き込みは第三者が遠隔操作ウイルスで男性のパソコンを操作したもので、府警は10月21日に男性に謝罪した。（発生日: 2012年8月26日）</description>
+    <category>管理不行き届き</category>
     <category>冤罪・誤認逮捕</category>
   </item>
   <item>
@@ -342,7 +368,7 @@
     <link>https://rememberwhodidwhat.github.io/case/tsukabe-takako-okawara-kakohki-indictment/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/tsukabe-takako-okawara-kakohki-indictment/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    <description>東京地検の検事塚部貴子は、警視庁公安部の宮園勇人警部から継続的に相談を受けたうえで、2020年3月31日、同月に外為法違反容疑で逮捕された大川原化工機の社長の大川原正明ら3人を身柄拘束を続けたまま起訴した。東京高裁は2025年5月28日、この起訴を「合理的な判断過程により有罪と認められる嫌疑がなかった場合に該当する」として違法と判断し、判決は確定した。塚部は国家賠償訴訟で「もし同じ状況になればまた同じ判断をする」「誤った判断だとは思っていないので謝罪しない」という趣旨の証言をした。（発生日: 2020年3月31日）</description>
+    <description>東京地検の検事塚部貴子は警視庁公安部の宮園勇人警部から継続的に相談を受けたうえで、2020年3月31日、同月に外為法違反容疑で逮捕された大川原化工機の社長の大川原正明ら3人を、身柄拘束を続けたまま起訴した。東京高裁は2025年5月28日、この起訴を「合理的な判断過程により有罪と認められる嫌疑がなかった場合に該当する」として違法と判断し、判決は確定した。塚部は国家賠償訴訟で「もし同じ状況になればまた同じ判断をする」「誤った判断だとは思っていないので謝罪しない」という趣旨の証言をした。（発生日: 2020年3月31日）</description>
     <category>冤罪・誤認逮捕</category>
     <category>被害</category>
   </item>
@@ -369,6 +395,8 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/hyogo-police-alert-loop-url-raids/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>兵庫県警は2019年3月、「何回閉じても無駄ですよ～」と書かれたポップアップが繰り返し表示されるページのURLをインターネット掲示板に書き込んだとして、不正指令電磁的記録供用未遂の疑いで13歳の女子中学生と男性2人の自宅を家宅捜索し、女子生徒を補導して男性2人を書類送検した。ポップアップはブラウザを閉じれば消えるもので、Webエンジニアの間では「アウトとセーフのラインが分からない」と困惑が広がり、勉強会を自粛する動きも出た。神戸地検は5月22日付で男性2人を起訴猶予とし、弁護人は「潔く『嫌疑なし』に該当する判断をすべきだった」と批判した。（発生日: 2019年3月）</description>
+    <category>管理不行き届き</category>
+    <category>冤罪・誤認逮捕</category>
   </item>
   <item>
     <title>仲田正彦（神奈川県警中原署）が知人に自転車を盗ませて架空の窃盗事件を検挙したとする虚偽の公文書を作成した</title>
@@ -377,6 +405,7 @@
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
     <description>神奈川県警中原署地域課の巡査仲田正彦は2011年9月、知人の会社員に依頼して川崎市中原区内で自転車を盗ませ、無灯火で走行する知人をパトロール中に見つけたように装って職務質問・検挙し、架空の窃盗事件を検挙したとする虚偽の公文書を作成して上司に提出した。知人には謝礼6000円を払い、別の知人に被害者役を依頼していた。県警は2012年1月26日、仲田を虚偽有印公文書作成・同行使容疑で逮捕した。（発生日: 2011年9月）</description>
     <category>公文書偽装</category>
+    <category>窃盗</category>
   </item>
   <item>
     <title>上野潤（新潟県警から神奈川県警に出向）が知人の依頼で車のナンバーを照会し所有者の個人情報を漏らした</title>
@@ -392,7 +421,8 @@
     <link>https://rememberwhodidwhat.github.io/case/mie-police-pc-remote-control-false-arrest/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/mie-police-pc-remote-control-false-arrest/</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-    <description>三重県警は2012年9月14日、その4日前に2ちゃんねるに伊勢神宮の爆破予告が書き込まれた事件で男性を逮捕し、記者発表では「書き込みができたのは男性しかいない」という趣旨の説明をした。県警は4都府県警の中で唯一、男性のパソコンから遠隔操作ウイルスを見つけた。書き込みは第三者による遠隔操作だったと判明した。県警は男性に謝罪した。（発生日: 2012年9月14日）</description>
+    <description>三重県警は2012年9月14日、その4日前に2ちゃんねるに伊勢神宮の爆破予告が書き込まれた事件で男性を逮捕し、記者発表では「書き込みができたのは男性しかいない」という趣旨の説明をした。県警は4都府県警の中で唯一、男性のパソコンから遠隔操作ウイルスを見つけた。書き込みは第三者による遠隔操作だったと判明し、県警は男性に謝罪した。（発生日: 2012年9月14日）</description>
+    <category>管理不行き届き</category>
     <category>冤罪・誤認逮捕</category>
   </item>
   <item>
