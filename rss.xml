@@ -6,7 +6,7 @@
   <atom:link href="https://rememberwhodidwhat.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>政治家・団体の言動・事件を出典付きで記録するサイトの更新情報</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 29 Nov 2026 11:22:27 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 11:31:43 +0900</lastBuildDate>
   <item>
     <title>自民党が2017年衆院選の投票日当日の朝刊各紙に安倍晋三の顔写真入りの広告を掲載した</title>
     <link>https://rememberwhodidwhat.github.io/case/ldp-newspaper-ads-on-election-day-2017/</link>
@@ -25,6 +25,26 @@
 公職選挙法129条は選挙運動を投票日の前日までに限っており、ネット上で違法ではないかという声が上がった。総務省選挙課は選挙運動に当たるかを判断する立場になく、選挙運動と政治活動の境目のガイドラインもないと答えた。自民党広報本部は、広告は「選挙運動ではなく、『政治活動の広告』として出稿」したもので、政治活動の広告は「365日いつでも認められています」と説明した。
 民主党も2009年8月30日の衆院選の投票日に、「本日、政権交代。」という文言と鳩山由紀夫代表の顔写真を載せた広告を新聞に出していた。（発生日: 2016年7月10日）</description>
     <category>選挙工作</category>
+  </item>
+  <item>
+    <title>イーロン・マスクのX社が広告出稿を控えた広告主と業界団体GARMを反トラスト法違反で提訴した</title>
+    <link>https://rememberwhodidwhat.github.io/case/musk-x-garm-lawsuit-advertiser-boycott/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/musk-x-garm-lawsuit-advertiser-boycott/</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+    <description>2024年8月6日、X社はブランドセーフティーへの懸念から広告出稿を控えたとして、広告業界団体GARMと運営元の世界広告主連盟（WFA）、加盟企業のCVS・ユニリーバ・マース・オーステッドを反トラスト法違反で提訴した。CEOのリンダ・ヤッカリーノが提訴を発表し、オーナーのイーロン・マスクは「もう戦争だ」と添えて拡散した。
+WFAは提訴直後の8月9日にGARMを解散した。Xはレゴ・ネスレ・シェル等に被告を広げたが、2026年3月に連邦地裁が訴えを退けた。
+2026年7月、控訴審でXとWFAが和解し、WFAはGARMや類似の枠組みを再開しないことに同意した。（発生日: 2024年8月6日）</description>
+    <category>批判者報復</category>
+  </item>
+  <item>
+    <title>イーロン・マスクがDealBook Summitで広告出稿を停止した企業に「くたばれ」と暴言を吐いた</title>
+    <link>https://rememberwhodidwhat.github.io/case/musk-dealbook-go-fuck-yourself-advertisers/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/musk-dealbook-go-fuck-yourself-advertisers/</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+    <description>マスクの反ユダヤ主義的な投稿をきっかけに、アップル・ディズニーなど100社以上がX（旧Twitter）への広告出稿を停止した。
+2023年11月29日、ニューヨーク・タイムズ主催「DealBook Summit」に登壇したマスクは、広告について問われると「広告を盾に私を脅そうとするなら、くたばれ（Go fuck yourself）」と述べて繰り返し、同席していたディズニーCEOボブ・アイガーに「やあ、ボブ」と呼びかけた。
+さらに、ボイコットで会社が潰れれば広告主が潰したと世界中が知ることになり、その経緯を詳細に記録すると述べた。（発生日: 2023年11月29日）</description>
+    <category>暴言</category>
   </item>
   <item>
     <title>高橋一大（神奈川県警暴力団対策課）が稲川会系組幹部の依頼で車のナンバーを照会し所有者の個人情報を漏らした</title>
@@ -957,25 +977,6 @@
 同日午後の記者会見で、子どもを産むことが前提だと取られかねないと問われると「まったくそういう趣旨ではありません」と否定し、「結婚や出産が個人の自由なのは当然」「子どもを産みやすい、または育てやすい社会を作るのが政府の役割」と説明したが、発言は撤回しなかった。10月1日から発言の撤回を求めるネット署名が始まり、1万人近くが賛同した。（発生日: 2015年9月29日）</description>
     <category>女性差別</category>
     <category>詭弁</category>
-  </item>
-  <item>
-    <title>森喜朗が少子化の討論会で子どもを産まない女性が「年とって税金で面倒みなさいちゅうのは本当はおかしい」と発言した</title>
-    <link>https://rememberwhodidwhat.github.io/case/mori-yoshiro-childless-women-tax-care-remark/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/mori-yoshiro-childless-women-tax-care-remark/</guid>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-    <description>自民党少子化問題調査会の会長だった森喜朗前首相は、2003年6月26日に鹿児島市で開かれた少子化をテーマとする討論会で、「子どもをたくさんつくった女性が将来、国がご苦労さまでしたといって面倒をみるっちゅうのが本来の福祉です」と述べたうえで、「子どもも一人もつくらない女性が、好き勝手とはいっちゃいかんけど、まさに自由を謳歌して楽しんで、年とって税金で面倒みなさいちゅうのは、本当はおかしい」と発言した。
-7月2日に記者団に問われると、「女性を差別する発言をするわけがない。こういう意見もあることを紹介しただけだ」と、自分の考えではないと説明した。発言の撤回・謝罪はしていない。（発生日: 2003年6月26日）</description>
-    <category>女性差別</category>
-    <category>詭弁</category>
-  </item>
-  <item>
-    <title>桜田義孝（自民）が会合で「お子さんやお孫さんにぜひ、子どもを最低3人くらい産むようにお願いしてもらいたい」と呼びかけた</title>
-    <link>https://rememberwhodidwhat.github.io/case/sakurada-yoshitaka-at-least-three-children-remark/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/sakurada-yoshitaka-at-least-three-children-remark/</guid>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-    <description>自民党の桜田義孝前五輪相は2019年5月29日、千葉市で開かれた自民党参院議員のパーティーで少子化問題に触れ、「お子さんやお孫さんにぜひ、子どもを最低3人くらい産むようにお願いしてもらいたい」と出席者に呼びかけた。同じ会合で「結婚しなくていいという女性がみるみる増えちゃった」とも語った。
-発言後、「子どもを安心して産み、育てやすい環境をつくることが重要との思いで発言した。誰かを傷つける意図はなかった」と釈明したが、発言は撤回しなかった。（発生日: 2019年5月29日）</description>
-    <category>女性差別</category>
   </item>
 </channel>
 </rss>
