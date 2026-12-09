@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+(function () {
+  try {
+    var stored = localStorage.getItem('theme');
+    if (stored === 'light' || stored === 'dark') {
+      document.documentElement.dataset.theme = stored;
+    }
+  } catch (e) {}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0f14">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f6f9">
+<title>カードゲーム第二弾 | 誰が何をしたか覚えていよう</title>
+<meta name="description" content="事件記録をもとにした「誰が・何をしたか」事件対応カードゲーム。Web上でも印刷しても遊べます。">
+<style>
+  :root { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) { color-scheme: light; }
+}
+  :root {
+    --bg:             light-dark(#0f0f14, #f6f6f9);
+    --surface:        light-dark(#1a1a24, #ffffff);
+    --surface-hover:  light-dark(#20202e, #ececf2);
+    --border:         light-dark(#2a2a3a, #dcdce6);
+    --text:           light-dark(#e8e8f0, #1c1c26);
+    --text-strong:    light-dark(#ffffff, #0a0a12);
+    --muted:          light-dark(#888899, #6b6b80);
+    --overlay:        light-dark(rgba(255,255,255,0.05), rgba(10,10,20,0.05));
+    --overlay-strong: light-dark(rgba(255,255,255,0.12), rgba(10,10,20,0.1));
+    --link:           light-dark(#6ab0f5, #1868c9);
+    --header-tint:    light-dark(#0a0014, #f1e9fb);
+    --accent: #d00;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; line-height: 1.7; }
+  a { color: inherit; }
+  a.link { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+  a.link:hover { opacity: 0.8; }
+  header { padding: 40px 40px 32px; border-bottom: 1px solid var(--border); border-left: 4px solid var(--accent); background: linear-gradient(135deg, var(--header-tint) 0%, var(--bg) 100%); }
+  .header-nav { font-size: 0.78rem; color: var(--muted); margin-bottom: 16px; }
+  .header-nav a:hover { color: var(--text); }
+  header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.04em; color: var(--text-strong); line-height: 1.4; margin-bottom: 8px; }
+  header p.lead { font-size: 0.88rem; color: var(--muted); max-width: 640px; }
+  main { max-width: 1100px; margin: 0 auto; padding: 40px 40px 60px; }
+  .section-label { font-size: 1.2rem; font-weight: 700; color: var(--text-strong); margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  .section-body { margin-bottom: 48px; }
+  .section-body p { font-size: 0.88rem; color: var(--text); line-height: 1.85; margin-bottom: 12px; }
+  .section-body figure.column-image { margin: 16px 0; }
+  .section-body figure.column-image img { display: block; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); }
+  .section-body ul { padding-left: 1.4em; margin-bottom: 12px; }
+  .section-body li { font-size: 0.88rem; line-height: 1.85; margin-bottom: 4px; }
+  .section-body blockquote { font-size: 0.82rem; line-height: 1.7; background: var(--surface); border-left: 3px solid var(--border); margin: 8px 0 12px; padding: 8px 16px; }
+  .actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; font-weight: 600; padding: 10px 18px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); text-decoration: none; color: var(--text); transition: background 0.15s, border-color 0.15s; }
+  .btn:hover { background: var(--surface-hover); border-color: var(--accent); }
+  .btn.primary { background: color-mix(in srgb, var(--accent) 18%, var(--surface)); border-color: color-mix(in srgb, var(--accent) 50%, transparent); }
+  .case-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  .case-card { display: block; padding: 14px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; text-decoration: none; transition: background 0.15s, border-color 0.15s; }
+  .case-card:hover { background: var(--surface-hover); border-color: var(--accent); }
+  .case-date { font-size: 0.68rem; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+  .case-title { font-size: 0.85rem; font-weight: 600; color: var(--text-strong); line-height: 1.5; }
+  footer { padding: 24px 20px; border-top: 1px solid var(--border); font-size: 0.72rem; color: var(--muted); text-align: center; }
+  .share-buttons { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 14px; }
+  .share-label { font-size: 0.8rem; color: var(--muted); margin-right: 4px; }
+  .share-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; border-radius: 9px;
+    background: var(--overlay); border: 1px solid var(--border);
+    cursor: pointer; text-decoration: none;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .share-btn svg { width: 20px; height: 20px; }
+  .share-btn.share-x { color: #1d9bf0; }
+  .share-btn.share-bluesky { color: #0085ff; }
+  .share-btn.share-threads { color: var(--text); }
+  .share-btn.share-line { color: #06c755; }
+  .share-btn.share-facebook { color: #1877f2; }
+  .share-btn.share-hatena { color: #00a4de; }
+  .share-btn.share-copy { color: var(--muted); }
+  .share-btn.share-x:hover { background: rgba(29, 155, 240, 0.15); border-color: rgba(29, 155, 240, 0.4); }
+  .share-btn.share-bluesky:hover { background: rgba(0, 133, 255, 0.15); border-color: rgba(0, 133, 255, 0.4); }
+  .share-btn.share-threads:hover { background: var(--overlay-strong); }
+  .share-btn.share-line:hover { background: rgba(6, 199, 85, 0.15); border-color: rgba(6, 199, 85, 0.4); }
+  .share-btn.share-facebook:hover { background: rgba(24, 119, 242, 0.15); border-color: rgba(24, 119, 242, 0.4); }
+  .share-btn.share-hatena:hover { background: rgba(0, 164, 222, 0.15); border-color: rgba(0, 164, 222, 0.4); }
+  .share-btn.share-copy:hover { background: var(--overlay-strong); color: var(--text); }
+  .share-btn.share-copy.copied { color: #55b07a; border-color: #55b07a; }
+</style>
+</head>
+<body>
+
+<button id="theme-toggle" class="theme-toggle" type="button" title="ライト/ダークモード切り替え" aria-label="ライト/ダークモード切り替え">
+  <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+</button>
+<style>
+  .theme-toggle {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 1000;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+  .theme-toggle svg { width: 18px; height: 18px; display: block; }
+  .theme-toggle .icon-sun { display: none; }
+  :root[data-theme="light"] .theme-toggle .icon-sun { display: block; }
+  :root[data-theme="light"] .theme-toggle .icon-moon { display: none; }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) .theme-toggle .icon-sun { display: block; }
+    :root:not([data-theme="dark"]) .theme-toggle .icon-moon { display: none; }
+  }
+</style>
+<script>
+(function () {
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var root = document.documentElement;
+    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    var next = current === 'light' ? 'dark' : 'light';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+
+<header>
+  <div class="header-nav"><a href="../../">← トップページ</a></div>
+  <h1>カードゲーム第二弾</h1>
+  <p class="lead">事件記録をもとにした「誰が・何をしたか」事件対応カードゲーム。Web上でも印刷しても遊べます。</p>
+</header>
+
+<main>
+
+  <h2 class="section-label">コンセプト</h2>
+  <div class="section-body">
+<p>第一弾の神経衰弱に続き、カードゲームで政治への無関心を乗り越えることを目指します。第二弾は「この行為をしたのは誰か」を当てる犯人探しです。</p>
+  </div>
+
+  <h2 class="section-label">遊び方</h2>
+  <div class="section-body">
+<ul><li>左に人物カードが4枚、右に行為カードが4枚並びます。行為とそれをした人物の組を、左右から1枚ずつ選んでください。場には正解の組が必ず1つ以上あります。</li><li>選んだ2枚は、正解でも不正解でも流れ、空いた場所に新しいカードが1枚ずつ補充されます。一度流れたカードの相方は、もう正解の組になりません。</li><li>同じ人物が別の時期の肩書きで並ぶこともあります。行為カードの日付と、人物カードの肩書き（事件当時のもの）を見比べるのが推理の手がかりです。</li><li>1回10組です。正解の数とかかった時間がスコアになります。</li></ul>
+  </div>
+
+  <h2 class="section-label">カードゲーム本文</h2>
+  <div class="section-body">
+<style>
+  .cg2 { position: relative; border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
+         overflow: hidden; touch-action: manipulation; -webkit-user-select: none; user-select: none; }
+  .cg2:fullscreen { border-radius: 0; border: none; background: var(--bg); }
+  .cg2 button { font: inherit; touch-action: manipulation; }
+  .cg2 [hidden] { display: none !important; }
+
+  /* ── スタート画面・結果画面 ── */
+  .cg2-screen { padding: 28px 24px; text-align: center; }
+  .cg2-screen h3 { font-size: 1.25rem; color: var(--text-strong); margin-bottom: 6px; }
+  .cg2-screen .cg2-sub { font-size: 0.85rem; color: var(--muted); margin-bottom: 18px; }
+  .cg2-buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 14px 0; }
+  .cg2-btn { min-height: 48px; padding: 10px 22px; border-radius: 10px; border: 1px solid var(--border);
+             background: var(--surface); color: var(--text); font-weight: 700; font-size: 0.95rem; cursor: pointer; }
+  .cg2-btn:hover { background: var(--surface-hover); border-color: var(--accent); }
+  .cg2-btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .cg2-btn.primary:hover { opacity: 0.9; }
+  .cg2-score { font-size: 2.2rem; font-weight: 700; color: var(--text-strong); letter-spacing: 0.04em; margin: 6px 0; }
+  .cg2-copied { font-size: 0.78rem; color: #2e9d57; min-height: 1.2em; }
+  .cg2-review { list-style: none; text-align: left; max-width: 720px; margin: 18px auto 0; display: grid; gap: 6px; }
+  .cg2-review li a { display: block; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+                     background: var(--bg); text-decoration: none; font-size: 0.82rem; line-height: 1.5; }
+  .cg2-review li a:hover { border-color: var(--accent); }
+  .cg2-review li.missed a { border-color: #e53935; background: color-mix(in srgb, #e53935 10%, var(--bg)); }
+  .cg2-review .cg2-rv-head { font-weight: 700; color: var(--text-strong); }
+  .cg2-review .cg2-rv-mark { margin-right: 6px; }
+  .cg2-review li.missed .cg2-rv-mark { color: #e53935; }
+  .cg2-review .cg2-rv-body { color: var(--muted); font-size: 0.76rem; }
+  .cg2-review .cg2-rv-pick { font-size: 0.76rem; color: var(--text); }
+
+  /* ── プレイ画面: 左に人物カード4枚、右に行為カード4枚 ── */
+  .cg2-play { position: relative; display: grid; height: min(100dvh, 620px); padding: 12px; gap: 12px;
+              grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); grid-template-rows: auto minmax(0, 1fr); }
+  .cg2:fullscreen .cg2-play { height: 100dvh; }
+  .cg2-bar { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; font-size: 0.9rem;
+             font-weight: 700; color: var(--text-strong); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .cg2-bar .cg2-spacer { flex: 1; }
+  .cg2-bar .cg2-ok { color: #2e9d57; }
+  .cg2-bar .cg2-miss { color: #e53935; }
+  .cg2-icon-btn { min-width: 40px; min-height: 40px; border-radius: 8px; border: 1px solid var(--border);
+                  background: var(--surface); color: var(--muted); cursor: pointer; font-size: 0.8rem; padding: 0 10px;
+                  white-space: nowrap; }
+  .cg2-people, .cg2-actions { display: grid; gap: 10px; min-height: 0;
+                              grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); }
+  .cg2-slot { min-height: 0; min-width: 0; display: flex; }
+  .cg2-card { flex: 1; min-width: 0; min-height: 0; padding: 0; overflow: hidden; border-radius: 10px; cursor: pointer;
+              transition: transform 0.12s, border-color 0.12s, box-shadow 0.12s; }
+  .cg2-card:active { transform: scale(0.97); }
+
+  .cg2-person { display: flex; flex-direction: column; background: #fff; color: #1a1a1a; border: 2px solid #cfcfd8;
+                text-align: center; }
+  .cg2-person:hover { border-color: #888; }
+  /* 写真は第一弾と同じく縦横比70:100に揃える。カードの残りの高さ（枠）に収まる最大の大きさにし、
+     枠の大きさは画面幅・肩書きの行数で変わるので、コンテナクエリ単位で幅と高さの小さい方に合わせる。 */
+  .cg2-photo-wrap { flex: 1 1 auto; min-height: 0; container-type: size; display: flex;
+                    align-items: center; justify-content: center; padding-top: 6px; }
+  .cg2-photo { width: min(100cqw, 70cqh); aspect-ratio: 0.7; object-fit: cover; display: block;
+               border-radius: 4px; background: #e6e6ec; }
+  .cg2-photo-ph { display: flex; align-items: center; justify-content: center; color: #999; font-size: 1.6rem; }
+  .cg2-label { flex: 0 0 auto; padding: 4px 6px 6px; }
+  .cg2-name { font-size: 0.88rem; font-weight: 700; line-height: 1.3; }
+  /* 肩書きは2行分の高さを常に確保し、1行の札と2行の札で写真の大きさが変わらないようにする */
+  .cg2-affil { font-size: 0.66rem; color: #555; line-height: 1.35; margin-top: 2px; min-height: 2.7em; }
+
+  .cg2-action { display: flex; flex-direction: column; gap: 6px; background: #f4f0e6; color: #1a1a1a;
+                border: 2px solid #d8d0bd; padding: 10px 12px; text-align: left; }
+  .cg2-action:hover { border-color: #a89c7c; }
+  .cg2-date { font-size: 0.8rem; font-weight: 700; color: #8a7d5c; }
+  .cg2-content { font-size: 0.88rem; line-height: 1.6; min-height: 0; overflow-y: auto; }
+
+  .cg2-card.selected { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent); transform: translateY(-3px); }
+  .cg2-card.correct { border-color: #2e9d57; box-shadow: 0 0 0 3px #2e9d57, 0 0 18px 3px rgba(46, 157, 87, 0.55);
+                      animation: cg2-pop 0.35s ease; }
+  .cg2-card.wrong { border-color: #e53935; box-shadow: 0 0 0 3px #e53935; animation: cg2-shake 0.3s ease; }
+  /* 選んだ2枚は下へ流れて消え、空いた場所に新しいカードが上から入る */
+  .cg2-card.leaving { animation: cg2-leave 0.35s ease-in forwards; pointer-events: none; }
+  .cg2-card.entering { animation: cg2-enter 0.35s ease-out; }
+  @keyframes cg2-pop { 50% { transform: scale(1.06); } }
+  @keyframes cg2-shake { 20% { transform: translateX(-6px); } 40% { transform: translateX(6px); }
+                         60% { transform: translateX(-4px); } 80% { transform: translateX(4px); } }
+  @keyframes cg2-leave { to { transform: translateY(70%) rotate(4deg) scale(0.9); opacity: 0; } }
+  @keyframes cg2-enter { from { transform: translateY(-40%) scale(0.95); opacity: 0; } }
+
+  .cg2-toast { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 2;
+               max-width: calc(100% - 32px); padding: 8px 16px; border-radius: 999px; font-size: 0.85rem; font-weight: 700;
+               color: #fff; background: #e53935; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); pointer-events: none;
+               text-align: center; opacity: 0; transition: opacity 0.2s; }
+  .cg2-toast.ok { background: #2e9d57; }
+  .cg2-toast.show { opacity: 1; }
+
+  /* ── スマホ・タブレット縦向き: 左右それぞれ4枚を縦一列に並べる ── */
+  @media (max-width: 700px), (orientation: portrait) and (max-width: 1024px) {
+    /* ページ本体（main）の左右の余白40pxの外までゲームを広げ、スマホの狭い画面を目一杯使う */
+    .cg2 { margin-inline: -32px; }
+    /* 右上に固定されたテーマ切り替えボタン（右16px・幅38px）と「やめる」ボタンが重ならないようにする */
+    .cg2-bar { gap: 10px; font-size: 0.85rem; padding-right: 46px; }
+    .cg2:fullscreen .cg2-bar { padding-right: 0; }
+    .cg2-play { height: 100dvh; padding: 8px; gap: 8px; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+    .cg2-people, .cg2-actions { grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 6px; }
+    .cg2-label { padding: 2px 4px 4px; }
+    .cg2-name { font-size: 0.8rem; }
+    .cg2-affil { font-size: 0.6rem; }
+    .cg2-action { padding: 6px 8px; gap: 2px; }
+    .cg2-date { font-size: 0.7rem; }
+    .cg2-content { font-size: 0.74rem; line-height: 1.5; }
+  }
+</style>
+
+<div id="cg2" class="cg2">
+  <div class="cg2-screen cg2-start">
+    <h3>この行為は誰がした？</h3>
+    <p class="cg2-sub">左の人物カードと右の行為カードから、組になる2枚を選んでください。選んだ2枚は正解でも不正解でも流れ、新しいカードが補充されます。全10回です。</p>
+    <div class="cg2-buttons">
+      <button type="button" class="cg2-btn primary" data-cg2="start">▶ スタート</button>
+    </div>
+  </div>
+
+  <div class="cg2-play" hidden>
+    <div class="cg2-bar">
+      <span class="cg2-time">⏱ 0:00</span>
+      <span class="cg2-ok">✅ 0</span>
+      <span class="cg2-miss">✕ 0</span>
+      <span class="cg2-count"></span>
+      <span class="cg2-spacer"></span>
+      <button type="button" class="cg2-icon-btn" data-cg2="fullscreen" aria-label="全画面">⛶</button>
+      <button type="button" class="cg2-icon-btn" data-cg2="quit">やめる</button>
+    </div>
+    <div class="cg2-people"></div>
+    <div class="cg2-actions"></div>
+    <div class="cg2-toast" aria-live="polite"></div>
+  </div>
+
+  <div class="cg2-screen cg2-result" hidden>
+    <h3></h3>
+    <div class="cg2-score"></div>
+    <div class="cg2-buttons">
+      <button type="button" class="cg2-btn primary" data-cg2="start">🔀 もう一度あそぶ</button>
+      <button type="button" class="cg2-btn" data-cg2="copy">📋 結果をコピー</button>
+    </div>
+    <div class="cg2-copied"></div>
+    <ul class="cg2-review"></ul>
+  </div>
+</div>
+<script id="cg2-data" type="application/json">{"cards": [{"slug": "abe-shinzo-shinra-bansho", "url": "../../case/abe-shinzo-shinra-bansho/", "person": "安倍晋三", "affil": "内閣総理大臣（自由民主党）", "date": "2019年2月6日", "content": "ある首相が参院予算委員会で、統計不正問題の監察報告書を読んでいないことについて「総理大臣でございますから、森羅万象全て担当しておりますので」と意味不明な釈明をした。", "photo": "photos/abe-shinzo-shinra-bansho.jpg", "pos": "50% 25%"}, {"slug": "abe-unification-church-video", "url": "../../case/abe-unification-church-video/", "person": "安倍晋三", "affil": "衆議院議員（自由民主党）", "date": "2021年9月12日", "content": "ある衆議院議員が、旧統一教会系の団体が韓国で開いた集会にビデオメッセージを送り「韓鶴子総裁をはじめ、皆さまに敬意を表します」と教団のトップを称賛した。", "photo": "photos/abe-unification-church-video.jpg", "pos": "50% 25%"}, {"slug": "aso-taro-hellowork-remark", "url": "../../case/aso-taro-hellowork-remark/", "person": "麻生太郎", "affil": "内閣総理大臣（自由民主党）", "date": "2008年12月19日", "content": "ある首相がハローワークを視察し、派遣契約を打ち切られて職を探していた若者に「今まで何してたんだ？」と無神経な言葉を浴びせた。", "photo": "photos/aso-taro-hellowork-remark.jpg", "pos": "50% 25%"}, {"slug": "aso-taro-nazi-constitution-remark", "url": "../../case/aso-taro-nazi-constitution-remark/", "person": "麻生太郎", "affil": "副総理兼財務大臣（自由民主党）", "date": "2013年7月29日", "content": "ある副総理が憲法改正をめぐる講演で、ナチス政権下でワイマール憲法が変質した経緯を挙げ「あの手口に学んだらどうかね」とナチスを手本にするよう説いた。", "photo": "photos/aso-taro-nazi-constitution-remark.jpg", "pos": "50% 25%"}, {"slug": "aso-taro-womens-suffrage-remark", "url": "../../case/aso-taro-womens-suffrage-remark/", "person": "麻生太郎", "affil": "衆議院議員（自由民主党）", "date": "1983年2月9日", "content": "ある衆議院議員が高知県議選の応援演説で、東京で革新都政が誕生した経緯に触れ「婦人に参政権を与えたのが最大の失敗だった」と女性の参政権を否定した。", "photo": "photos/aso-taro-womens-suffrage-remark.jpg", "pos": "50% 25%"}, {"slug": "hashimoto-toru-hikari-bengodan-choukai-seikyu", "url": "../../case/hashimoto-toru-hikari-bengodan-choukai-seikyu/", "person": "橋下徹", "affil": "弁護士・タレント", "date": "2007年5月23日", "content": "ある弁護士がテレビ番組で、光市母子殺害事件の被告弁護団について「一斉に弁護士会に対して懲戒請求かけてもらいたい」と視聴者をあおった。本人は所属する弁護士会から業務停止2カ月の懲戒処分を受けた。", "photo": "photos/hashimoto-toru-hikari-bengodan-choukai-seikyu.jpg", "pos": "50% 25%"}, {"slug": "hashimoto-toru-ianfu-fuzoku-hatsugen", "url": "../../case/hashimoto-toru-ianfu-fuzoku-hatsugen/", "person": "橋下徹", "affil": "大阪市長（日本維新の会）", "date": "2013年5月13日", "content": "ある市長が「慰安婦制度は軍にとって当時は必要だった」と慰安婦制度を正当化し、在沖縄米海兵隊の司令官に「風俗業を活用してほしい」と求めた。", "photo": "photos/hashimoto-toru-ianfu-fuzoku-hatsugen.jpg", "pos": "50% 25%"}, {"slug": "hashimoto-toru-kuso-kyouiku-iinkai", "url": "../../case/hashimoto-toru-kuso-kyouiku-iinkai/", "person": "橋下徹", "affil": "大阪府知事", "date": "2008年9月7日", "content": "ある知事がラジオの公開生放送で、全国学力テストの結果を公表しない府内の市町村の教育委員会を「クソ教育委員会」と罵った。", "photo": "photos/hashimoto-toru-kuso-kyouiku-iinkai.jpg", "pos": "50% 25%"}, {"slug": "hezuma-ryu-okazaki-fish-theft-2020", "url": "../../case/hezuma-ryu-okazaki-fish-theft-2020/", "person": "へずまりゅう", "affil": "動画投稿者", "date": "2020年5月29日", "content": "ある動画投稿者が愛知県岡崎市のスーパーで会計前の魚の切り身を食べ、その様子を動画に投稿した。窃盗罪で有罪判決が確定した。この人物は後に市議会議員になった。", "photo": "photos/hezuma-ryu-okazaki-fish-theft-2020.jpg", "pos": "50% 25%"}, {"slug": "hyakuta-naoki-no-handwashing-tweet-2019", "url": "../../case/hyakuta-naoki-no-handwashing-tweet-2019/", "person": "百田尚樹", "affil": "作家", "date": "2019年9月17日", "content": "ある作家がXに「私はうんこを手で直接ふかないので、大の後も手は洗わない。」と投稿し、トイレの後に手を洗わないことを公然と正当化した。", "photo": "photos/hyakuta-naoki-no-handwashing-tweet-2019.jpg", "pos": "50% 25%"}, {"slug": "hyakuta-uterus-removal-remark-retraction", "url": "../../case/hyakuta-uterus-removal-remark-retraction/", "person": "百田尚樹", "affil": "日本保守党代表", "date": "2024年11月8日", "content": "ある政党代表がYouTube番組で、少子化対策をめぐって「30超えたら子宮摘出とか」と女性を蔑視する暴言を吐いた。", "photo": "photos/hyakuta-uterus-removal-remark-retraction.jpg", "pos": "50% 25%"}, {"slug": "inada-tomomi-chi-wo-nagasu-kakugo", "url": "../../case/inada-tomomi-chi-wo-nagasu-kakugo/", "person": "稲田朋美", "affil": "衆議院議員（自由民主党）", "date": "2010年12月1日", "content": "ある衆議院議員が集会で「自分の国を守るためには血を流す覚悟をしなければなりません」と、国民の命を守るべき立場でありながら、国民に戦争で命を差し出す覚悟を迫った。", "photo": "photos/inada-tomomi-chi-wo-nagasu-kakugo.jpg", "pos": "50% 25%"}, {"slug": "ishiba-shigeru-questions-proportional-seats-cut-31-bill", "url": "../../case/ishiba-shigeru-questions-proportional-seats-cut-31-bill/", "person": "石破茂", "affil": "衆議院議員（自由民主党）", "date": "2026年11月12日", "content": "ある与党の衆議院議員がテレビ番組で、衆院の比例定数削減法案について「少数意見を尊重するために入れた比例代表を削るというのは考え方としてどうか」と所属政党の方針に異を唱えたが、本会議では法案に賛成した。", "photo": "photos/ishiba-shigeru-questions-proportional-seats-cut-31-bill.jpg", "pos": "50% 25%"}, {"slug": "ishimaru-defamation-yamane-atsuko", "url": "../../case/ishimaru-defamation-yamane-atsuko/", "person": "石丸伸二", "affil": "安芸高田市長（無所属）", "date": "2020年10月20日", "content": "ある市長が、市議会議員から「議会を敵に回すと政策が通らなくなりますよ」と恫喝されたと報道陣の前やSNSで吹聴した。裁判所はこの発言があったとは認めなかった。", "photo": "photos/ishimaru-defamation-yamane-atsuko.jpg", "pos": "50% 25%"}, {"slug": "izumi-fusaho-moyase-bougen", "url": "../../case/izumi-fusaho-moyase-bougen/", "person": "泉房穂", "affil": "明石市長（無所属）", "date": "2017年6月14日", "content": "ある市長が国道拡幅のための用地買収交渉の遅れに苛立ち、担当職員に「火つけてこい」「燃やしてしまえ」などと暴言を浴びせた。", "photo": "photos/izumi-fusaho-moyase-bougen.jpg", "pos": "50% 25%"}, {"slug": "kamikawa-yoko-umazu-shite-nani-ga-josei-remark", "url": "../../case/kamikawa-yoko-umazu-shite-nani-ga-josei-remark/", "person": "上川陽子", "affil": "外務大臣（自由民主党）", "date": "2024年5月18日", "content": "ある外務大臣が静岡県知事選の応援演説で「この方を私たち女性がうまずして何が女性でしょうか」と女性を出産と結びつけた。", "photo": "photos/kamikawa-yoko-umazu-shite-nani-ga-josei-remark.jpg", "pos": "50% 25%"}, {"slug": "kamiya-sohei-lgbt-nanka-iranai-setagaya", "url": "../../case/kamiya-sohei-lgbt-nanka-iranai-setagaya/", "person": "神谷宗幣", "affil": "参政党事務局長（参議院議員）", "date": "2023年7月11日", "content": "ある参議院議員が講演会で、少子化対策に関して「LGBTなんかいらないと、理解増進なんかしなくていいと」と性的少数者の存在を否定した。", "photo": "photos/kamiya-sohei-lgbt-nanka-iranai-setagaya.jpg", "pos": "50% 25%"}, {"slug": "kamiya-sohei-nihonjin-first-catchcopy", "url": "../../case/kamiya-sohei-nihonjin-first-catchcopy/", "person": "神谷宗幣", "affil": "参政党代表", "date": "2025年7月15日", "content": "ある政党代表が、選挙で掲げた「日本人ファースト」が差別をあおっているのではと問われ「これは選挙のキャッチコピーですから、選挙の間だけなので」と言い逃れた。", "photo": "photos/kamiya-sohei-nihonjin-first-catchcopy.jpg", "pos": "50% 25%"}, {"slug": "koike-kanto-earthquake-memorial-refusal-2017", "url": "../../case/koike-kanto-earthquake-memorial-refusal-2017/", "person": "小池百合子", "affil": "東京都知事（無所属）", "date": "2017年9月1日", "content": "ある知事が、関東大震災で虐殺された朝鮮人犠牲者の追悼式典への追悼文の送付を、歴代の知事で初めて取りやめた。", "photo": "photos/koike-kanto-earthquake-memorial-refusal-2017.jpg", "pos": "50% 25%"}, {"slug": "koizumi-climate-sexy", "url": "../../case/koizumi-climate-sexy/", "person": "小泉進次郎", "affil": "環境大臣（自由民主党）", "date": "2019年9月22日", "content": "ある環境大臣が国連本部での会合後の記者会見で、気候変動問題への取り組みについて「楽しく、クールでセクシーだ」と中身のない発言をした。", "photo": "photos/koizumi-climate-sexy.jpg", "pos": "50% 25%"}, {"slug": "koizumi-eel-not-endangered", "url": "../../case/koizumi-eel-not-endangered/", "person": "小泉進次郎", "affil": "農林水産大臣（自由民主党）", "date": "2025年6月27日", "content": "ある農林水産大臣が会見で、絶滅危惧種のニホンウナギについて「絶滅の恐れはない」と事実に反する主張をした。", "photo": "photos/koizumi-eel-not-endangered.jpg", "pos": "50% 25%"}, {"slug": "koizumi-shinjiro-bsd-report-authenticity", "url": "../../case/koizumi-shinjiro-bsd-report-authenticity/", "person": "小泉進次郎", "affil": "防衛大臣（自由民主党）", "date": "2026年10月16日", "content": "ある防衛大臣が参院予算委員会で、陸上自衛隊の情報部隊が市民の思想信条などを記録したとされる報告書について「真正性が確認できていないから、お答えすることはできない」と答弁を拒んだ。", "photo": "photos/koizumi-shinjiro-bsd-report-authenticity.jpg", "pos": "50% 25%"}, {"slug": "kudo-satoko-father-urine-remedy-cancer", "url": "../../case/kudo-satoko-father-urine-remedy-cancer/", "person": "工藤聖子", "affil": "私人", "date": "2016年3月7日", "content": "ある人物が、末期がんと診断された父親の尿の膿を希釈してホメオパシーの「レメディー」を自作し、がんの症状を改善できるかのようにブログで作り方を公開した。当該人物は後に参政党から出馬し、衆議院議員になる。", "photo": "photos/kudo-satoko-father-urine-remedy-cancer.jpg", "pos": "50% 25%"}, {"slug": "marukawa-lgbt-shokan", "url": "../../case/marukawa-lgbt-shokan/", "person": "丸川珠代", "affil": "男女共同参画担当大臣（自由民主党）", "date": "2021年3月19日", "content": "ある男女共同参画担当大臣が会見で「LGBTに対する差別は私の所管ではない」と差別問題から逃げた。", "photo": "photos/marukawa-lgbt-shokan.jpg", "pos": "50% 25%"}, {"slug": "mori-yoshiro-women-meetings-remark", "url": "../../case/mori-yoshiro-women-meetings-remark/", "person": "森喜朗", "affil": "東京五輪・パラリンピック組織委員会会長", "date": "2021年2月3日", "content": "ある大会組織委員会の会長が会議で「女性がたくさん入っている理事会の会議は時間がかかります」と女性を蔑視した。", "photo": "photos/mori-yoshiro-women-meetings-remark.jpg", "pos": "50% 25%"}, {"slug": "noda-ookina-oto-da-ne", "url": "../../case/noda-ookina-oto-da-ne/", "person": "野田佳彦", "affil": "内閣総理大臣（民主党）", "date": "2012年6月29日", "content": "ある首相が、首相官邸前で毎週金曜日に行われていた原発再稼働への抗議行動について「大きな音だね」と市民の声を騒音扱いした。", "photo": "photos/noda-ookina-oto-da-ne.jpg", "pos": "50% 25%"}, {"slug": "okushita-political-funds-cabaret", "url": "../../case/okushita-political-funds-cabaret/", "person": "奥下剛光", "affil": "衆議院議員（日本維新の会）", "date": "2025年12月6日", "content": "ある衆議院議員の資金管理団体が、キャバクラとラウンジに計9万3500円を「交際費」として政治資金から支出していた。", "photo": "photos/okushita-political-funds-cabaret.jpg", "pos": "50% 25%"}, {"slug": "okushita-special-secretary-private-tweets-lawsuit", "url": "../../case/okushita-special-secretary-private-tweets-lawsuit/", "person": "奥下剛光", "affil": "大阪市長特別秘書", "date": "2016年6月8日", "content": "ある市長の特別秘書が、勤務時間中に「南の島に行きたい病が再発してもうた！！」などと私的な内容のツイートを投稿していた。", "photo": "photos/okushita-special-secretary-private-tweets-lawsuit.jpg", "pos": "50% 25%"}, {"slug": "otokita-funago-salary-return-tweet", "url": "../../case/otokita-funago-salary-return-tweet/", "person": "音喜多駿", "affil": "参議院議員（日本維新の会）", "date": "2020年3月13日", "content": "ある参議院議員が、ALSで人工呼吸器を使い、感染防止のため国会を欠席した議員について「その分の歳費は返納されないと、国民の納得を得るのは厳しい」と歳費の返納を迫った。", "photo": "photos/otokita-funago-salary-return-tweet.jpg", "pos": "50% 25%"}, {"slug": "suga-gakujutsu-kaigi-ninmei-kyohi", "url": "../../case/suga-gakujutsu-kaigi-ninmei-kyohi/", "person": "菅義偉", "affil": "内閣総理大臣（自由民主党）", "date": "2020年9月28日", "content": "ある首相が、日本学術会議が推薦した会員候補105人のうち6人を、具体的な理由を示さずに任命しなかった。", "photo": "photos/suga-gakujutsu-kaigi-ninmei-kyohi.jpg", "pos": "50% 25%"}, {"slug": "sugita-women-lie-2020", "url": "../../case/sugita-women-lie-2020/", "person": "杉田水脈", "affil": "衆議院議員（自由民主党）", "date": "2020年9月25日", "content": "ある衆議院議員が党の会議で、性暴力被害者の相談事業をめぐって「女性はいくらでもうそをつけますから」と被害者をおとしめた。", "photo": "photos/sugita-women-lie-2020.jpg", "pos": "50% 25%"}, {"slug": "suzuki-muneo-bribery-conviction", "url": "../../case/suzuki-muneo-bribery-conviction/", "person": "鈴木宗男", "affil": "衆議院議員（新党大地）", "date": "2010年9月7日", "content": "ある衆議院議員が建設会社と林業会社から計1100万円を受け取ったとして斡旋収賄罪などに問われ、実刑判決が確定した。", "photo": "photos/suzuki-muneo-bribery-conviction.jpg", "pos": "50% 25%"}, {"slug": "suzuki-muneo-unauthorized-russia-visit-leaves-ishin", "url": "../../case/suzuki-muneo-unauthorized-russia-visit-leaves-ishin/", "person": "鈴木宗男", "affil": "参議院議員（日本維新の会）", "date": "2023年10月10日", "content": "ある参議院議員が所属政党に申請しないままロシアを訪問し、ロシア国営通信のインタビューで「ロシアの勝利を100%確信している」とロシアの侵略を擁護した。", "photo": "photos/suzuki-muneo-unauthorized-russia-visit-leaves-ishin.jpg", "pos": "50% 25%"}, {"slug": "tachibana-takashi-takeuchi-meiyokison", "url": "../../case/tachibana-takashi-takeuchi-meiyokison/", "person": "立花孝志", "affil": "NHK党党首", "date": "2024年12月13日", "content": "ある政党党首が、兵庫県知事の疑惑を追及していた元県議について、街頭演説で「警察の取り調べを受けているのは多分間違いない」と根拠のない情報を発信した。", "photo": "photos/tachibana-takashi-takeuchi-meiyokison.jpg", "pos": "50% 25%"}, {"slug": "takaichi-dont-question-me", "url": "../../case/takaichi-dont-question-me/", "person": "高市早苗", "affil": "経済安全保障担当大臣（自由民主党）", "date": "2023年3月15日", "content": "ある担当大臣が参院予算委員会で、野党議員に「信用できないなら、もう質問をなさらないでください」と質問権を否定した。", "photo": "photos/takaichi-dont-question-me.jpg", "pos": "50% 25%"}, {"slug": "tamaki-yuichiro-bichikumai-esa-hatsugen", "url": "../../case/tamaki-yuichiro-bichikumai-esa-hatsugen/", "person": "玉木雄一郎", "affil": "国民民主党代表", "date": "2025年5月28日", "content": "ある野党党首が衆院農林水産委員会で、政府の備蓄米について「あと1年たったら動物のエサになるようなもの」と言い放った。", "photo": "photos/tamaki-yuichiro-bichikumai-esa-hatsugen.jpg", "pos": "50% 25%"}, {"slug": "tanaka-makiko-kanbou-kimitsuhi-shiroi-fuutou", "url": "../../case/tanaka-makiko-kanbou-kimitsuhi-shiroi-fuutou/", "person": "田中眞紀子", "affil": "元外務大臣", "date": "2023年12月8日", "content": "ある元外務大臣が講演で、大臣として外遊した際に官房機密費とみられる100万円入りの封筒を渡されたが返したと明かし、政治とカネの実態を告発した。", "photo": "photos/tanaka-makiko-kanbou-kimitsuhi-shiroi-fuutou.jpg", "pos": "50% 25%"}, {"slug": "yamamoto-taro-berekuteru-remark-2013", "url": "../../case/yamamoto-taro-berekuteru-remark-2013/", "person": "山本太郎", "affil": "参議院議員（無所属）", "date": "2013年10月24日", "content": "ある参議院議員がライブ配信で「ベクレてる（放射能汚染されている）んやろなぁ、国会議員に出すお弁当は」と根拠なく言い放った。", "photo": "photos/yamamoto-taro-berekuteru-remark-2013.jpg", "pos": "50% 25%"}, {"slug": "yoshimura-gargle-misinfo", "url": "../../case/yoshimura-gargle-misinfo/", "person": "吉村洋文", "affil": "大阪府知事（大阪維新の会）", "date": "2020年8月4日", "content": "ある知事が記者会見で、ポビドンヨード入りのうがい薬が新型コロナ感染者の唾液中のウイルスを減らすとする研究を紹介し、根拠が乏しいまま府民に使用を呼びかけた。", "photo": "photos/yoshimura-gargle-misinfo.jpg", "pos": "50% 25%"}, {"slug": "yoshimura-proportional-only-seat-cut-self-interest", "url": "../../case/yoshimura-proportional-only-seat-cut-self-interest/", "person": "吉村洋文", "affil": "日本維新の会代表", "date": "2026年3月17日", "content": "ある与党の党首が首相との党首会談で、衆院の定数削減について、比例代表だけを45議席削減するよう迫り、少数政党を締め出す制度改変を求めた。", "photo": "photos/yoshimura-proportional-only-seat-cut-self-interest.jpg", "pos": "50% 25%"}], "turns": 10, "slots": 4, "pageUrl": "https://rememberwhodidwhat.github.io/column/cardgame2/"}</script>
+<script>
+(function() {
+  var DATA = JSON.parse(document.getElementById('cg2-data').textContent);
+  var POOL = DATA.cards, TURNS = DATA.turns, N = DATA.slots, PAGE_URL = DATA.pageUrl;
+  var root = document.getElementById('cg2');
+  var $ = function(sel) { return root.querySelector(sel); };
+  var startScreen = $('.cg2-start'), playScreen = $('.cg2-play'), resultScreen = $('.cg2-result');
+  var JUDGE_MS = 650, MOVE_MS = 350;
+  // 新しいカードを引くとき、場にある相方と組になるカードを優先して引く確率
+  var MATCH_BIAS = 0.35;
+
+  // ── 乱数 ──
+  function shuffle(arr, rng) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(rng() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function pick(arr, rng) { return arr.length ? arr[Math.floor(rng() * arr.length)] : null; }
+
+  function fmtTime(ms) {
+    var s = Math.floor(ms / 1000);
+    return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+  }
+  function fmtScore(r) { return '✅' + r.correct + '/' + r.turns + ' ⏱' + fmtTime(r.ms); }
+
+  function showStart() {
+    startScreen.hidden = false; playScreen.hidden = true; resultScreen.hidden = true;
+  }
+
+  // ── 場と山札 ──
+  // 1事件 = 人物カード1枚 + 行為カード1枚。POOL の添字で事件を表し、カードごとに
+  // 0: 山札 / 1: 場 / 2: 流れた の状態を持つ。左の人物カードと右の行為カードが同じ事件なら正解の組。
+  var game = null, timer = null, locked = false;
+
+  function onBoard(side, i) { return game[side].indexOf(i) >= 0; }
+  function hasPair() { return game.left.some(function(i) { return i !== null && onBoard('right', i); }); }
+  // 山札に残っているカードのうち、相方がまだ流れていない（組になりうる）もの
+  function deckCards(state, other) {
+    var live = [], all = [];
+    POOL.forEach(function(_, i) {
+      if (state[i] !== 0) return;
+      all.push(i);
+      if (other[i] !== 2) live.push(i);
+    });
+    return live.length ? live : all;
+  }
+
+  function deal(rng) {
+    var order = shuffle(POOL.map(function(_, i) { return i; }), rng);
+    var nPairs = rng() < 0.5 ? 1 : 2;
+    var pairs = order.slice(0, nPairs);
+    var left = pairs.concat(order.slice(nPairs, N));
+    var right = pairs.concat(order.slice(N, 2 * N - nPairs));
+    game.left = shuffle(left, rng);
+    game.right = shuffle(right, rng);
+    game.left.forEach(function(i) { game.pState[i] = 1; });
+    game.right.forEach(function(i) { game.aState[i] = 1; });
+  }
+
+  // 空いた左右1枚ずつの場所に新しいカードを引く。場に正解の組が1つもなくならないようにする。
+  // 山札が尽きて組を作れなければ false を返す。
+  function refill(li, ri) {
+    var rng = game.rng, P = deckCards(game.pState, game.aState), A = deckCards(game.aState, game.pState);
+    var pMatch = P.filter(function(i) { return game.aState[i] === 1; });   // 場の行為カードの相方
+    var aMatch = A.filter(function(i) { return onBoard('left', i); });     // 場の人物カードの相方
+    var both = P.filter(function(i) { return A.indexOf(i) >= 0; });         // 2枚とも山札にある事件
+    var newP = (rng() < MATCH_BIAS && pMatch.length) ? pick(pMatch, rng) : pick(P, rng);
+    game.left[li] = newP;
+    var aMatchNew = A.filter(function(i) { return onBoard('left', i); });
+    var newA = (rng() < MATCH_BIAS && aMatchNew.length) ? pick(aMatchNew, rng) : pick(A, rng);
+    game.right[ri] = newA;
+    if (!hasPair()) {
+      // 組がなければ、(a) 場の行為カードの相方を引く (b) 場の人物カードの相方を引く (c) 同じ事件の2枚を引く、のどれかにする
+      var options = [];
+      if (pMatch.length) options.push('a');
+      if (aMatch.length) options.push('b');
+      if (both.length) options.push('c');
+      var opt = pick(options, rng);
+      if (opt === 'a') { newP = pick(pMatch, rng); newA = pick(A, rng); }
+      else if (opt === 'b') { newA = pick(aMatch, rng); newP = pick(P, rng); }
+      else if (opt === 'c') { newP = newA = pick(both, rng); }
+      game.left[li] = newP;
+      game.right[ri] = newA;
+    }
+    if (newP !== null) game.pState[newP] = 1;
+    if (newA !== null) game.aState[newA] = 1;
+    return newP !== null && newA !== null && hasPair();
+  }
+
+  function start() {
+    game = {
+      rng: Math.random, turns: [], correct: 0, misses: 0, t0: performance.now(),
+      pState: POOL.map(function() { return 0; }), aState: POOL.map(function() { return 0; }),
+      left: [], right: [], selL: null, selR: null
+    };
+    deal(game.rng);
+    startScreen.hidden = true; resultScreen.hidden = true; playScreen.hidden = false;
+    // ゲーム部分が画面にぴったり合う位置までスクロールする
+    root.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    clearInterval(timer);
+    timer = setInterval(updateBar, 250);
+    renderBoard();
+    locked = false;
+    updateBar();
+  }
+
+  function updateBar() {
+    if (!game) return;
+    $('.cg2-time').textContent = '⏱ ' + fmtTime(performance.now() - game.t0);
+    $('.cg2-ok').textContent = '✅ ' + game.correct;
+    $('.cg2-miss').textContent = '✕ ' + game.misses;
+    $('.cg2-count').textContent = Math.min(game.turns.length + 1, TURNS) + ' / ' + TURNS;
+  }
+
+  function personCard(c) {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'cg2-card cg2-person';
+    var wrap = document.createElement('div');
+    wrap.className = 'cg2-photo-wrap';
+    btn.appendChild(wrap);
+    if (c.photo) {
+      var img = document.createElement('img');
+      img.className = 'cg2-photo';
+      img.src = c.photo;
+      img.alt = '';
+      img.style.objectPosition = c.pos;
+      img.draggable = false;
+      wrap.appendChild(img);
+    } else {
+      var ph = document.createElement('div');
+      ph.className = 'cg2-photo cg2-photo-ph';
+      ph.textContent = '?';
+      wrap.appendChild(ph);
+    }
+    var label = document.createElement('div');
+    label.className = 'cg2-label';
+    var name = document.createElement('div');
+    name.className = 'cg2-name';
+    name.textContent = c.person;
+    var affil = document.createElement('div');
+    affil.className = 'cg2-affil';
+    affil.textContent = c.affil;
+    label.appendChild(name); label.appendChild(affil);
+    btn.appendChild(label);
+    return btn;
+  }
+
+  function actionCard(c) {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'cg2-card cg2-action';
+    var date = document.createElement('div');
+    date.className = 'cg2-date';
+    date.textContent = c.date;
+    var content = document.createElement('div');
+    content.className = 'cg2-content';
+    content.textContent = c.content;
+    btn.appendChild(date); btn.appendChild(content);
+    return btn;
+  }
+
+  function slotEl(side, k) { return $(side === 'left' ? '.cg2-people' : '.cg2-actions').children[k]; }
+
+  function renderSlot(side, k, entering) {
+    var i = game[side][k], slot = slotEl(side, k);
+    slot.innerHTML = '';
+    if (i === null) return;
+    var btn = side === 'left' ? personCard(POOL[i]) : actionCard(POOL[i]);
+    if (entering) btn.classList.add('entering');
+    btn.addEventListener('click', function() { select(side, k); });
+    slot.appendChild(btn);
+  }
+
+  function renderBoard() {
+    ['left', 'right'].forEach(function(side) {
+      var box = $(side === 'left' ? '.cg2-people' : '.cg2-actions');
+      box.innerHTML = '';
+      for (var k = 0; k < N; k++) {
+        var slot = document.createElement('div');
+        slot.className = 'cg2-slot';
+        box.appendChild(slot);
+        renderSlot(side, k, false);
+      }
+    });
+  }
+
+  function select(side, k) {
+    if (locked || !game) return;
+    var selKey = side === 'left' ? 'selL' : 'selR';
+    var prev = game[selKey];
+    if (prev !== null) slotEl(side, prev).firstChild.classList.remove('selected');
+    game[selKey] = prev === k ? null : k;
+    if (game[selKey] !== null) slotEl(side, k).firstChild.classList.add('selected');
+    if (game.selL !== null && game.selR !== null) judge(game.selL, game.selR);
+  }
+
+  function toast(text, ok) {
+    var t = $('.cg2-toast');
+    t.textContent = text;
+    t.className = 'cg2-toast show' + (ok ? ' ok' : '');
+  }
+
+  function judge(li, ri) {
+    locked = true;
+    var p = game.left[li], a = game.right[ri], ok = p === a;
+    var pBtn = slotEl('left', li).firstChild, aBtn = slotEl('right', ri).firstChild;
+    pBtn.classList.remove('selected'); aBtn.classList.remove('selected');
+    pBtn.classList.add(ok ? 'correct' : 'wrong'); aBtn.classList.add(ok ? 'correct' : 'wrong');
+    game.turns.push({ person: p, action: a, ok: ok });
+    if (ok) { game.correct++; toast('✅ 正解！', true); }
+    else { game.misses++; toast('✕ 正解は ' + POOL[a].person + '（' + POOL[a].affil + '）', false); }
+    game.selL = game.selR = null;
+    updateBar();
+    setTimeout(function() {
+      pBtn.classList.add('leaving'); aBtn.classList.add('leaving');
+      setTimeout(function() {
+        $('.cg2-toast').classList.remove('show');
+        game.pState[p] = 2; game.aState[a] = 2;
+        game.left[li] = null; game.right[ri] = null;
+        if (game.turns.length >= TURNS || !refill(li, ri)) { finish(); return; }
+        renderSlot('left', li, true); renderSlot('right', ri, true);
+        preloadDeck();
+        locked = false;
+      }, MOVE_MS);
+    }, JUDGE_MS);
+  }
+
+  // 次に引かれうる人物カードの写真を少しずつ先読みする
+  var preloaded = {};
+  function preloadDeck() {
+    var n = 0;
+    POOL.forEach(function(c, i) {
+      if (n >= 4 || game.pState[i] !== 0 || preloaded[i] || !c.photo) return;
+      preloaded[i] = true; n++;
+      var im = new Image(); im.src = c.photo;
+    });
+  }
+
+  function finish() {
+    clearInterval(timer);
+    var result = { ms: performance.now() - game.t0, correct: game.correct, turns: game.turns.length };
+
+    playScreen.hidden = true; resultScreen.hidden = false;
+    if (document.fullscreenElement) document.exitFullscreen().catch(function() {});
+    $('.cg2-result h3').textContent = '結果';
+    $('.cg2-score').textContent = fmtScore(result);
+    $('.cg2-copied').textContent = '';
+    game.result = result;
+
+    var list = $('.cg2-review');
+    list.innerHTML = '';
+    game.turns.forEach(function(t) {
+      var c = POOL[t.action], chosen = POOL[t.person];
+      var li = document.createElement('li');
+      if (!t.ok) li.className = 'missed';
+      var a = document.createElement('a');
+      a.href = c.url; a.target = '_blank'; a.rel = 'noopener';
+      var head = document.createElement('div');
+      head.className = 'cg2-rv-head';
+      var mark = document.createElement('span');
+      mark.className = 'cg2-rv-mark';
+      mark.textContent = t.ok ? '✅' : '✕';
+      head.appendChild(mark);
+      head.appendChild(document.createTextNode(c.date + '　' + c.person + '（' + c.affil + '）'));
+      var body = document.createElement('div');
+      body.className = 'cg2-rv-body';
+      body.textContent = c.content;
+      a.appendChild(head); a.appendChild(body);
+      if (!t.ok) {
+        var pickEl = document.createElement('div');
+        pickEl.className = 'cg2-rv-pick';
+        pickEl.textContent = '選んだ人物: ' + chosen.person + '（' + chosen.affil + '）';
+        a.appendChild(pickEl);
+      }
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+    root.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
+
+  function copyResult() {
+    if (!game || !game.result) return;
+    var text = 'カードゲーム第二弾「この行為は誰がした？」\n' + fmtScore(game.result) + '\n' + PAGE_URL;
+    var done = function() { $('.cg2-copied').textContent = 'コピーしました'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function() { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  }
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  function quit() {
+    clearInterval(timer);
+    game = null;
+    if (document.fullscreenElement) document.exitFullscreen().catch(function() {});
+    showStart();
+  }
+
+  root.querySelectorAll('[data-cg2="start"]').forEach(function(b) { b.addEventListener('click', start); });
+  $('[data-cg2="copy"]').addEventListener('click', copyResult);
+  $('[data-cg2="quit"]').addEventListener('click', quit);
+  var fsBtn = $('[data-cg2="fullscreen"]');
+  if (document.fullscreenEnabled && root.requestFullscreen) {
+    fsBtn.addEventListener('click', function() {
+      if (document.fullscreenElement) document.exitFullscreen().catch(function() {});
+      else root.requestFullscreen().catch(function() {});
+    });
+  } else {
+    fsBtn.hidden = true;
+  }
+  showStart();
+})();
+</script>
+  </div>
+
+  <h2 class="section-label">ダウンロード</h2>
+  <div class="section-body">
+<p>印刷しても遊べます。第一弾のカードと混ぜて使うこともできます。神経衰弱のほか、ババ抜きやかるたなどとしても遊んでください。写真以外のライセンスは <a class="link" href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY</a> です。写真のライセンスは怪しいので、自己責任でお使いください。</p>
+<div class="actions">
+      <a class="btn primary" href="../cardgame2.pdf" download>⬇ 印刷用PDFをダウンロード</a>
+    </div>
+  </div>
+
+  <h2 class="section-label">登場した事件の一覧</h2>
+  <div class="section-body">
+<div class="case-grid">
+    <a class="case-card" href="../../case/ishiba-shigeru-questions-proportional-seats-cut-31-bill/">
+      <div class="case-date">2026-11-12</div>
+      <div class="case-title">石破茂が自民党などが提出した衆院比例定数31削減法案に「少数意見を尊重するために入れた比例代表を削るというのは考え方としてどうか」と疑問を呈した</div>
+    </a>
+    <a class="case-card" href="../../case/koizumi-shinjiro-bsd-report-authenticity/">
+      <div class="case-date">2026-10-16</div>
+      <div class="case-title">小泉進次郎が陸自現地情報隊の個人BSD報告書について「真正性が確認できない」として国会でも会見でも存在するかどうかの答えを避けた</div>
+    </a>
+    <a class="case-card" href="../../case/yoshimura-proportional-only-seat-cut-self-interest/">
+      <div class="case-date">2026-03-17</div>
+      <div class="case-title">吉村洋文が比例のみの定数削減を主張し維新に有利な選挙制度改変を進めた</div>
+    </a>
+    <a class="case-card" href="../../case/okushita-political-funds-cabaret/">
+      <div class="case-date">2025-12-06</div>
+      <div class="case-title">奥下剛光（維新）が政治資金をキャバクラへの支出に充てた</div>
+    </a>
+    <a class="case-card" href="../../case/kamiya-sohei-nihonjin-first-catchcopy/">
+      <div class="case-date">2025-07-15</div>
+      <div class="case-title">神谷宗幣が「日本人ファースト」は「選挙の間だけ」のキャッチコピーだったと述べた</div>
+    </a>
+    <a class="case-card" href="../../case/koizumi-eel-not-endangered/">
+      <div class="case-date">2025-06-27</div>
+      <div class="case-title">小泉進次郎農林水産大臣がウナギは絶滅危惧ではないと虚偽の発言をした</div>
+    </a>
+    <a class="case-card" href="../../case/tamaki-yuichiro-bichikumai-esa-hatsugen/">
+      <div class="case-date">2025-05-28</div>
+      <div class="case-title">玉木雄一郎が備蓄米を「動物の餌」と発言し批判を受け陳謝した</div>
+    </a>
+    <a class="case-card" href="../../case/tachibana-takashi-takeuchi-meiyokison/">
+      <div class="case-date">2024-12-13</div>
+      <div class="case-title">立花孝志が死亡した竹内英明元兵庫県議に関する虚偽情報を発信し名誉毀損容疑で逮捕された</div>
+    </a>
+    <a class="case-card" href="../../case/hyakuta-uterus-removal-remark-retraction/">
+      <div class="case-date">2024-11-08</div>
+      <div class="case-title">百田尚樹が「30超えたら子宮摘出」と発言した</div>
+    </a>
+    <a class="case-card" href="../../case/kamikawa-yoko-umazu-shite-nani-ga-josei-remark/">
+      <div class="case-date">2024-05-18</div>
+      <div class="case-title">上川陽子が静岡県知事選の応援演説で「この方を私たち女性がうまずして何が女性でしょうか」と発言した</div>
+    </a>
+    <a class="case-card" href="../../case/tanaka-makiko-kanbou-kimitsuhi-shiroi-fuutou/">
+      <div class="case-date">2023-12-08</div>
+      <div class="case-title">田中眞紀子が官房機密費とみられる100万円入りの白い封筒を返したと明かし官房長官室の金庫の封筒はなくなると補充されると聞いたと証言した</div>
+    </a>
+    <a class="case-card" href="../../case/suzuki-muneo-unauthorized-russia-visit-leaves-ishin/">
+      <div class="case-date">2023-10-10</div>
+      <div class="case-title">鈴木宗男が無届けでロシアを訪問しロシア擁護発言をして維新を離党した</div>
+    </a>
+    <a class="case-card" href="../../case/kamiya-sohei-lgbt-nanka-iranai-setagaya/">
+      <div class="case-date">2023-07-11</div>
+      <div class="case-title">神谷宗幣が世田谷区の講演会で「LGBTなんかいらない」と発言し後に「一言も言ってない」と否定した</div>
+    </a>
+    <a class="case-card" href="../../case/takaichi-dont-question-me/">
+      <div class="case-date">2023-03-15</div>
+      <div class="case-title">高市早苗が「私が信用できないなら質問しないでください」と発言した</div>
+    </a>
+    <a class="case-card" href="../../case/abe-unification-church-video/">
+      <div class="case-date">2021-09-12</div>
+      <div class="case-title">安倍晋三が統一教会系団体の集会にビデオメッセージを送った</div>
+    </a>
+    <a class="case-card" href="../../case/marukawa-lgbt-shokan/">
+      <div class="case-date">2021-03-19</div>
+      <div class="case-title">丸川珠代がLGBT差別は私の所管ではないと発言した</div>
+    </a>
+    <a class="case-card" href="../../case/mori-yoshiro-women-meetings-remark/">
+      <div class="case-date">2021-02-03</div>
+      <div class="case-title">森喜朗が「女性がたくさん入っている理事会の会議は時間がかかる」と発言した</div>
+    </a>
+    <a class="case-card" href="../../case/ishimaru-defamation-yamane-atsuko/">
+      <div class="case-date">2020-10-20</div>
+      <div class="case-title">石丸伸二が安芸高田市長として山根温子市議について事実と認められない投稿をした</div>
+    </a>
+    <a class="case-card" href="../../case/suga-gakujutsu-kaigi-ninmei-kyohi/">
+      <div class="case-date">2020-09-28</div>
+      <div class="case-title">菅義偉が日本学術会議の推薦した会員候補6人を理由を示さず任命拒否した</div>
+    </a>
+    <a class="case-card" href="../../case/sugita-women-lie-2020/">
+      <div class="case-date">2020-09-25</div>
+      <div class="case-title">杉田水脈が「女性はいくらでもウソをつける」と発言した</div>
+    </a>
+    <a class="case-card" href="../../case/yoshimura-gargle-misinfo/">
+      <div class="case-date">2020-08-04</div>
+      <div class="case-title">吉村洋文がうがい薬のコロナ抑制効果を誇張発表し買い占めパニックを引き起こした</div>
+    </a>
+    <a class="case-card" href="../../case/hezuma-ryu-okazaki-fish-theft-2020/">
+      <div class="case-date">2020-05-29</div>
+      <div class="case-title">へずまりゅうがイオン岡崎南店で会計前の魚の切り身を食べ窃盗罪で有罪が確定した</div>
+    </a>
+    <a class="case-card" href="../../case/otokita-funago-salary-return-tweet/">
+      <div class="case-date">2020-03-13</div>
+      <div class="case-title">音喜多駿（維新）がALSの議員に「歳費返納」を求めるツイートを投稿し批判を受け謝罪した</div>
+    </a>
+    <a class="case-card" href="../../case/koizumi-climate-sexy/">
+      <div class="case-date">2019-09-22</div>
+      <div class="case-title">小泉進次郎が気候変動対策は「セクシー」に取り組むべきと発言した</div>
+    </a>
+    <a class="case-card" href="../../case/hyakuta-naoki-no-handwashing-tweet-2019/">
+      <div class="case-date">2019-09-17</div>
+      <div class="case-title">百田尚樹がXで「大の後も手は洗わない」と投稿した</div>
+    </a>
+    <a class="case-card" href="../../case/abe-shinzo-shinra-bansho/">
+      <div class="case-date">2019-02-06</div>
+      <div class="case-title">安倍晋三が参院予算委で毎月勤労統計報告書を読まず森羅万象担当と発言した</div>
+    </a>
+    <a class="case-card" href="../../case/koike-kanto-earthquake-memorial-refusal-2017/">
+      <div class="case-date">2017-09-01</div>
+      <div class="case-title">小池百合子が2017年の関東大震災朝鮮人犠牲者追悼式に追悼文を送らなかった</div>
+    </a>
+    <a class="case-card" href="../../case/izumi-fusaho-moyase-bougen/">
+      <div class="case-date">2017-06-14</div>
+      <div class="case-title">泉房穂が職員に「燃やしてしまえ」と暴言を吐いた</div>
+    </a>
+    <a class="case-card" href="../../case/okushita-special-secretary-private-tweets-lawsuit/">
+      <div class="case-date">2016-06-08</div>
+      <div class="case-title">奥下剛光（維新）が特別秘書時代に勤務時間中「南の島に行きたい病が再発」と私的ツイートをして提訴された</div>
+    </a>
+    <a class="case-card" href="../../case/kudo-satoko-father-urine-remedy-cancer/">
+      <div class="case-date">2016-03-07</div>
+      <div class="case-title">工藤聖子（後に参政所属）が末期がんの父親の尿でホメオパシーのレメディーを自作しブログで作り方を公開した</div>
+    </a>
+    <a class="case-card" href="../../case/yamamoto-taro-berekuteru-remark-2013/">
+      <div class="case-date">2013-10-24</div>
+      <div class="case-title">山本太郎が国会弁当を「ベクレてる」と根拠不明の発言をした</div>
+    </a>
+    <a class="case-card" href="../../case/aso-taro-nazi-constitution-remark/">
+      <div class="case-date">2013-07-29</div>
+      <div class="case-title">麻生太郎が憲法改正に絡めてナチスの手口に学べと発言した</div>
+    </a>
+    <a class="case-card" href="../../case/hashimoto-toru-ianfu-fuzoku-hatsugen/">
+      <div class="case-date">2013-05-13</div>
+      <div class="case-title">橋下徹が「慰安婦制度は必要だった」と発言し在沖縄米軍に風俗業活用を勧めた</div>
+    </a>
+    <a class="case-card" href="../../case/noda-ookina-oto-da-ne/">
+      <div class="case-date">2012-06-29</div>
+      <div class="case-title">野田佳彦が首相官邸前の大飯原発再稼働反対の抗議行動について「大きな音だね」と発言した</div>
+    </a>
+    <a class="case-card" href="../../case/inada-tomomi-chi-wo-nagasu-kakugo/">
+      <div class="case-date">2010-12-01</div>
+      <div class="case-title">稲田朋美が集会で「自分の国を守るためには血を流す覚悟をしなければなりません」と演説した</div>
+    </a>
+    <a class="case-card" href="../../case/suzuki-muneo-bribery-conviction/">
+      <div class="case-date">2010-09-07</div>
+      <div class="case-title">鈴木宗男が斡旋収賄罪で逮捕され実刑判決を受けた</div>
+    </a>
+    <a class="case-card" href="../../case/aso-taro-hellowork-remark/">
+      <div class="case-date">2008-12-19</div>
+      <div class="case-title">麻生太郎がハローワーク視察で求職中の若者に今まで何してたんだと発言した</div>
+    </a>
+    <a class="case-card" href="../../case/hashimoto-toru-kuso-kyouiku-iinkai/">
+      <div class="case-date">2008-09-07</div>
+      <div class="case-title">橋下徹が学力テストの結果を公表しない市町村教委を「クソ教育委員会」と呼び予算での制裁を示唆した</div>
+    </a>
+    <a class="case-card" href="../../case/hashimoto-toru-hikari-bengodan-choukai-seikyu/">
+      <div class="case-date">2007-05-23</div>
+      <div class="case-title">橋下徹がテレビ番組で光市母子殺害事件の弁護団への懲戒請求を視聴者に呼びかけた</div>
+    </a>
+    <a class="case-card" href="../../case/aso-taro-womens-suffrage-remark/">
+      <div class="case-date">1983-02-09</div>
+      <div class="case-title">麻生太郎が婦人参政権を与えたのが最大の失敗と発言した</div>
+    </a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  
+<div class="share-buttons">
+  <span class="share-label">シェア</span>
+  <a class="share-btn share-x" href="https://twitter.com/intent/tweet?url=https%3A//rememberwhodidwhat.github.io/column/cardgame2/&amp;text=%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0%E7%AC%AC%E4%BA%8C%E5%BC%BE" target="_blank" rel="noopener" title="Twitterでシェア" aria-label="Twitterでシェア">
+    <svg viewBox="0 0 512 512" fill="currentColor"><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"/></svg>
+  </a>
+  <a class="share-btn share-bluesky" href="https://bsky.app/intent/compose?text=%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0%E7%AC%AC%E4%BA%8C%E5%BC%BE%20https%3A//rememberwhodidwhat.github.io/column/cardgame2/" target="_blank" rel="noopener" title="Blueskyでシェア" aria-label="Blueskyでシェア">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg>
+  </a>
+  <a class="share-btn share-threads" href="https://www.threads.net/intent/post?text=%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0%E7%AC%AC%E4%BA%8C%E5%BC%BE%20https%3A//rememberwhodidwhat.github.io/column/cardgame2/" target="_blank" rel="noopener" title="Threadsでシェア" aria-label="Threadsでシェア">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
+  </a>
+  <a class="share-btn share-line" href="https://social-plugins.line.me/lineit/share?url=https%3A//rememberwhodidwhat.github.io/column/cardgame2/&amp;text=%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0%E7%AC%AC%E4%BA%8C%E5%BC%BE" target="_blank" rel="noopener" title="LINEでシェア" aria-label="LINEでシェア">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+  </a>
+  <a class="share-btn share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//rememberwhodidwhat.github.io/column/cardgame2/" target="_blank" rel="noopener" title="Facebookでシェア" aria-label="Facebookでシェア">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+  </a>
+  <a class="share-btn share-hatena" href="https://b.hatena.ne.jp/add?mode=confirm&amp;url=https%3A//rememberwhodidwhat.github.io/column/cardgame2/&amp;title=%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0%E7%AC%AC%E4%BA%8C%E5%BC%BE" target="_blank" rel="noopener" title="はてなブックマークに追加" aria-label="はてなブックマークに追加">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.47 0C22.42 0 24 1.58 24 3.53v16.94c0 1.95-1.58 3.53-3.53 3.53H3.53C1.58 24 0 22.42 0 20.47V3.53C0 1.58 1.58 0 3.53 0h16.94zm-3.705 14.47c-.78 0-1.41.63-1.41 1.41s.63 1.414 1.41 1.414 1.41-.645 1.41-1.425-.63-1.41-1.41-1.41zM8.61 17.247c1.2 0 2.056-.042 2.58-.12.526-.084.976-.222 1.32-.412.45-.232.78-.564 1.02-.99s.36-.915.36-1.48c0-.78-.21-1.403-.63-1.87-.42-.48-.99-.734-1.74-.794.66-.18 1.156-.45 1.456-.81.315-.344.465-.824.465-1.424 0-.48-.103-.885-.3-1.26-.21-.36-.493-.645-.883-.87-.345-.195-.735-.315-1.215-.405-.464-.074-1.29-.12-2.474-.12H5.654v10.486H8.61zm.736-4.185c.705 0 1.185.088 1.44.262.27.18.39.495.39.93 0 .405-.135.69-.42.855-.27.18-.765.254-1.44.254H8.31v-2.297h1.05zm8.656.706v-7.06h-2.46v7.06H18zM8.925 9.08c.71 0 1.185.08 1.432.24.245.16.367.435.367.83 0 .38-.13.646-.39.804-.265.154-.747.232-1.452.232h-.57V9.08h.615z"/></svg>
+  </a>
+  <button class="share-btn share-copy" type="button" data-share-url="https://rememberwhodidwhat.github.io/column/cardgame2/" title="リンクをコピー" aria-label="リンクをコピー">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+  </button>
+</div>
+<script>
+document.querySelectorAll(".share-copy").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    navigator.clipboard.writeText(btn.dataset.shareUrl).then(function () {
+      var original = btn.title;
+      btn.classList.add("copied");
+      btn.title = "コピーしました";
+      setTimeout(function () {
+        btn.classList.remove("copied");
+        btn.title = original;
+      }, 1500);
+    });
+  });
+});
+</script>
+
+  最終更新: 2026-12-10
+</footer>
+
+</body>
+</html>
