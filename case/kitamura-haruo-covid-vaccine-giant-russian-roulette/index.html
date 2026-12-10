@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,12 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../people/kitamura-haruo/">← 北村晴男</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>北村晴男（弁護士・後に保守所属）がYouTubeでコロナワクチンを「巨大なロシアンルーレット」と表現した</h1>
     
@@ -341,7 +338,7 @@
   <div class="actors">
     
     <div class="actor-row">
-      <span class="actor-name">北村晴男</span>
+      <span class="actor-name"><a href="../../people/kitamura-haruo/">北村晴男</a></span>
       <span class="actor-tags">
         
         
@@ -638,7 +635,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>

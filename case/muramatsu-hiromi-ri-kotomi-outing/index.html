@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,12 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../people/muramatsu-hiromi/">← 村松裕美</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>村松裕美（甲府市議）が芥川賞作家の李琴峰をFacebookで名指しして性別変更歴を暴露し東京地裁が賠償を命じた</h1>
     
@@ -341,7 +338,7 @@
   <div class="actors">
     
     <div class="actor-row">
-      <span class="actor-name">村松裕美</span>
+      <span class="actor-name"><a href="../../people/muramatsu-hiromi/">村松裕美</a></span>
       <span class="actor-tags">
         
         
@@ -435,7 +432,7 @@
         <div class="related-date">2025年12月9日</div>
         <div class="related-right">
           <div class="related-title-row">
-            <div class="related-title">村松裕美（甲府市議）が性自認暴露を巡る甲府市議会の警告書を「従うつもりはない」と拒否した</div>
+            <div class="related-title">村松裕美（甲府市議）が李琴峰へのアウティングを巡る甲府市議会の警告書を「従うつもりはない」と拒否した</div>
             
             
             <span class="status-badge status-badge-sm" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
@@ -704,7 +701,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>

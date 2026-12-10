@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,18 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../people/tachibana-takashi/">← 立花孝志</a><span class="sep">|</span>
-    
-    <a href="../../people/otsu-ayaka/">← 大津綾香</a><span class="sep">|</span>
-    
-    <a href="../../organization/nhk-kara-kokumin-wo-mamoru-to/">← NHKから国民を守る党</a><span class="sep">|</span>
-    
-    <a href="../../organization/min-tsuku-to/">← みんなでつくる党</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>立花孝志が大津綾香につきまとい軽犯罪法違反で書類送検された</h1>
     
@@ -347,7 +338,7 @@
   <div class="actors">
     
     <div class="actor-row">
-      <span class="actor-name">立花孝志<span class="actor-affiliation">（NHKから国民を守る党）</span></span>
+      <span class="actor-name"><a href="../../people/tachibana-takashi/">立花孝志</a><span class="actor-affiliation">（<a href="../../organization/nhk-kara-kokumin-wo-mamoru-to/">NHKから国民を守る党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -357,7 +348,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">大津綾香<span class="actor-affiliation">（みんなでつくる党）</span></span>
+      <span class="actor-name"><a href="../../people/otsu-ayaka/">大津綾香</a><span class="actor-affiliation">（<a href="../../organization/min-tsuku-to/">みんなでつくる党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -710,7 +701,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>

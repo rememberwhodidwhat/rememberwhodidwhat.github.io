@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,32 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../people/adachi-koji/">← 安達光治</a><span class="sep">|</span>
-    
-    <a href="../../people/kanazawa-mari/">← 金澤真理</a><span class="sep">|</span>
-    
-    <a href="../../people/kuzuno-hiroyuki/">← 葛野尋之</a><span class="sep">|</span>
-    
-    <a href="../../people/sasakura-kana/">← 笹倉香奈</a><span class="sep">|</span>
-    
-    <a href="../../people/sonoda-hisashi/">← 園田寿</a><span class="sep">|</span>
-    
-    <a href="../../people/takayama-kanako/">← 髙山佳奈子</a><span class="sep">|</span>
-    
-    <a href="../../people/hirakawa-munenobu/">← 平川宗信</a><span class="sep">|</span>
-    
-    <a href="../../people/honjo-takeshi/">← 本庄武</a><span class="sep">|</span>
-    
-    <a href="../../people/matsumiya-takaaki/">← 松宮孝明</a><span class="sep">|</span>
-    
-    <a href="../../people/mishima-satoshi/">← 三島聡</a><span class="sep">|</span>
-    
-    <a href="../../people/murai-toshikuni/">← 村井敏邦</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>刑事法学者148人が国旗損壊罪の制定に反対する声明を出した</h1>
     
@@ -361,7 +338,7 @@
   <div class="actors">
     
     <div class="actor-row">
-      <span class="actor-name">安達光治</span>
+      <span class="actor-name"><a href="../../people/adachi-koji/">安達光治</a></span>
       <span class="actor-tags">
         
         
@@ -371,7 +348,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">金澤真理</span>
+      <span class="actor-name"><a href="../../people/kanazawa-mari/">金澤真理</a></span>
       <span class="actor-tags">
         
         
@@ -381,7 +358,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">葛野尋之</span>
+      <span class="actor-name"><a href="../../people/kuzuno-hiroyuki/">葛野尋之</a></span>
       <span class="actor-tags">
         
         
@@ -391,7 +368,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">笹倉香奈</span>
+      <span class="actor-name"><a href="../../people/sasakura-kana/">笹倉香奈</a></span>
       <span class="actor-tags">
         
         
@@ -401,7 +378,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">園田寿</span>
+      <span class="actor-name"><a href="../../people/sonoda-hisashi/">園田寿</a></span>
       <span class="actor-tags">
         
         
@@ -411,7 +388,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">髙山佳奈子</span>
+      <span class="actor-name"><a href="../../people/takayama-kanako/">髙山佳奈子</a></span>
       <span class="actor-tags">
         
         
@@ -421,7 +398,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">平川宗信</span>
+      <span class="actor-name"><a href="../../people/hirakawa-munenobu/">平川宗信</a></span>
       <span class="actor-tags">
         
         
@@ -431,7 +408,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">本庄武</span>
+      <span class="actor-name"><a href="../../people/honjo-takeshi/">本庄武</a></span>
       <span class="actor-tags">
         
         
@@ -441,7 +418,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">松宮孝明</span>
+      <span class="actor-name"><a href="../../people/matsumiya-takaaki/">松宮孝明</a></span>
       <span class="actor-tags">
         
         
@@ -451,7 +428,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">三島聡</span>
+      <span class="actor-name"><a href="../../people/mishima-satoshi/">三島聡</a></span>
       <span class="actor-tags">
         
         
@@ -461,7 +438,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">村井敏邦</span>
+      <span class="actor-name"><a href="../../people/murai-toshikuni/">村井敏邦</a></span>
       <span class="actor-tags">
         
         
@@ -808,7 +785,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>

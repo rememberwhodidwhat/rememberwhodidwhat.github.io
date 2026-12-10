@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,18 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../people/fukushima-mizuho/">← 福島瑞穂</a><span class="sep">|</span>
-    
-    <a href="../../people/otsubaki-yuko/">← 大椿ゆうこ</a><span class="sep">|</span>
-    
-    <a href="../../people/lasalle-ishii/">← ラサール石井</a><span class="sep">|</span>
-    
-    <a href="../../organization/social-democratic-party/">← 社会民主党</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>福島瑞穂が社民党党首選後の会見で他候補に発言機会を与えなかった</h1>
     
@@ -347,7 +338,7 @@
   <div class="actors">
     
     <div class="actor-row">
-      <span class="actor-name">福島瑞穂<span class="actor-affiliation">（社会民主党）</span></span>
+      <span class="actor-name"><a href="../../people/fukushima-mizuho/">福島瑞穂</a><span class="actor-affiliation">（<a href="../../organization/social-democratic-party/">社会民主党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -357,7 +348,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">大椿ゆうこ<span class="actor-affiliation">（社会民主党）</span></span>
+      <span class="actor-name"><a href="../../people/otsubaki-yuko/">大椿ゆうこ</a><span class="actor-affiliation">（<a href="../../organization/social-democratic-party/">社会民主党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -367,7 +358,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">ラサール石井<span class="actor-affiliation">（社会民主党）</span></span>
+      <span class="actor-name"><a href="../../people/lasalle-ishii/">ラサール石井</a><span class="actor-affiliation">（<a href="../../organization/social-democratic-party/">社会民主党</a>）</span></span>
       <span class="actor-tags">
         
         <span class="no-tag">—</span>
@@ -696,7 +687,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>

@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,14 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../organization/cool-japan-fund/">← クールジャパン機構</a><span class="sep">|</span>
-    
-    <a href="../../organization/liberal-democratic-party/">← 自由民主党</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>クールジャパン機構が出資の3割にあたる196億円を株主企業6社に還流させ利益相反が疑われた</h1>
     
@@ -344,7 +339,7 @@
     
     
     <div class="actor-row">
-      <span class="actor-name">クールジャパン機構</span>
+      <span class="actor-name"><a href="../../organization/cool-japan-fund/">クールジャパン機構</a></span>
       <span class="actor-tags">
         
         
@@ -357,7 +352,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">自由民主党</span>
+      <span class="actor-name"><a href="../../organization/liberal-democratic-party/">自由民主党</a></span>
       <span class="actor-tags">
         
         
@@ -644,7 +639,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>

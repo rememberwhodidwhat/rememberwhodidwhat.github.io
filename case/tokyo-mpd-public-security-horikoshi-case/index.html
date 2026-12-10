@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,18 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../people/okumura-masuo/">← 奥村萬壽雄</a><span class="sep">|</span>
-    
-    <a href="../../people/horikoshi-akio/">← 堀越明男</a><span class="sep">|</span>
-    
-    <a href="../../organization/tokyo-mpd-public-security-bureau/">← 警視庁公安部</a><span class="sep">|</span>
-    
-    <a href="../../organization/tokyo-metropolitan-police-department/">← 警視庁</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>警視庁公安部が休日に赤旗号外を配った社会保険事務所職員の堀越明男を延べ171人で尾行・撮影し国家公務員法違反容疑で逮捕した</h1>
     
@@ -347,7 +338,7 @@
   <div class="actors">
     
     <div class="actor-row">
-      <span class="actor-name">奥村萬壽雄<span class="actor-affiliation">（警視庁）</span></span>
+      <span class="actor-name"><a href="../../people/okumura-masuo/">奥村萬壽雄</a><span class="actor-affiliation">（<a href="../../organization/tokyo-metropolitan-police-department/">警視庁</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -357,7 +348,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">堀越明男</span>
+      <span class="actor-name"><a href="../../people/horikoshi-akio/">堀越明男</a></span>
       <span class="actor-tags">
         
         
@@ -368,7 +359,7 @@
     
     
     <div class="actor-row">
-      <span class="actor-name">警視庁公安部</span>
+      <span class="actor-name"><a href="../../organization/tokyo-mpd-public-security-bureau/">警視庁公安部</a></span>
       <span class="actor-tags">
         
         
@@ -765,7 +756,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>

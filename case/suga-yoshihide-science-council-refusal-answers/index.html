@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,26 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../people/suga-yoshihide/">← 菅義偉</a><span class="sep">|</span>
-    
-    <a href="../../people/eda-kenji/">← 江田憲司</a><span class="sep">|</span>
-    
-    <a href="../../people/imai-masato/">← 今井雅人</a><span class="sep">|</span>
-    
-    <a href="../../people/osaka-seiji/">← 逢坂誠二</a><span class="sep">|</span>
-    
-    <a href="../../people/shii-kazuo/">← 志位和夫</a><span class="sep">|</span>
-    
-    <a href="../../organization/liberal-democratic-party/">← 自由民主党</a><span class="sep">|</span>
-    
-    <a href="../../organization/constitutional-democratic-party/">← 立憲民主党</a><span class="sep">|</span>
-    
-    <a href="../../organization/japanese-communist-party/">← 日本共産党</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>菅義偉が衆院予算委で日本学術会議の会員候補6人を任命しなかった理由を問われ「人事に関することでお答えを差し控える」と繰り返した</h1>
     
@@ -355,7 +338,7 @@
   <div class="actors">
     
     <div class="actor-row">
-      <span class="actor-name">菅義偉<span class="actor-affiliation">（自由民主党）</span></span>
+      <span class="actor-name"><a href="../../people/suga-yoshihide/">菅義偉</a><span class="actor-affiliation">（<a href="../../organization/liberal-democratic-party/">自由民主党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -368,7 +351,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">江田憲司<span class="actor-affiliation">（立憲民主党）</span></span>
+      <span class="actor-name"><a href="../../people/eda-kenji/">江田憲司</a><span class="actor-affiliation">（<a href="../../organization/constitutional-democratic-party/">立憲民主党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -378,7 +361,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">今井雅人<span class="actor-affiliation">（立憲民主党）</span></span>
+      <span class="actor-name"><a href="../../people/imai-masato/">今井雅人</a><span class="actor-affiliation">（<a href="../../organization/constitutional-democratic-party/">立憲民主党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -388,7 +371,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">逢坂誠二<span class="actor-affiliation">（立憲民主党）</span></span>
+      <span class="actor-name"><a href="../../people/osaka-seiji/">逢坂誠二</a><span class="actor-affiliation">（<a href="../../organization/constitutional-democratic-party/">立憲民主党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -398,7 +381,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">志位和夫<span class="actor-affiliation">（日本共産党）</span></span>
+      <span class="actor-name"><a href="../../people/shii-kazuo/">志位和夫</a><span class="actor-affiliation">（<a href="../../organization/japanese-communist-party/">日本共産党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -751,7 +734,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>

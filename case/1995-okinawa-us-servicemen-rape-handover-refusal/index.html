@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,18 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../people/marcus-gill/">← マーカス・ギル</a><span class="sep">|</span>
-    
-    <a href="../../people/rodrico-harp/">← ロドリコ・ハープ</a><span class="sep">|</span>
-    
-    <a href="../../people/kendrick-ledet/">← ケンドリック・レデット</a><span class="sep">|</span>
-    
-    <a href="../../organization/zainichi-beigun/">← 在日米軍</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>マーカス・ギルら米兵3人が沖縄で12歳の少女を拉致し性的暴行を加え米軍が起訴前の身柄引き渡しを拒否した</h1>
     
@@ -347,7 +338,7 @@
   <div class="actors">
     
     <div class="actor-row">
-      <span class="actor-name">マーカス・ギル<span class="actor-affiliation">（在日米軍）</span></span>
+      <span class="actor-name"><a href="../../people/marcus-gill/">マーカス・ギル</a><span class="actor-affiliation">（<a href="../../organization/zainichi-beigun/">在日米軍</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -357,7 +348,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">ロドリコ・ハープ<span class="actor-affiliation">（在日米軍）</span></span>
+      <span class="actor-name"><a href="../../people/rodrico-harp/">ロドリコ・ハープ</a><span class="actor-affiliation">（<a href="../../organization/zainichi-beigun/">在日米軍</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -367,7 +358,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">ケンドリック・レデット<span class="actor-affiliation">（在日米軍）</span></span>
+      <span class="actor-name"><a href="../../people/kendrick-ledet/">ケンドリック・レデット</a><span class="actor-affiliation">（<a href="../../organization/zainichi-beigun/">在日米軍</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -378,7 +369,7 @@
     
     
     <div class="actor-row">
-      <span class="actor-name">在日米軍</span>
+      <span class="actor-name"><a href="../../organization/zainichi-beigun/">在日米軍</a></span>
       <span class="actor-tags">
         
         <span class="no-tag">—</span>
@@ -681,7 +672,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>

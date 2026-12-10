@@ -122,6 +122,8 @@
   .actor-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; }
   .actor-name { font-weight: 700; color: var(--text-strong); }
   .actor-affiliation { font-weight: 400; color: var(--muted); font-size: 0.78rem; margin-left: 2px; }
+  .actor-name a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+  .actor-name a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .actor-tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .no-tag { font-size: 0.7rem; color: var(--muted); }
 
@@ -323,20 +325,7 @@
 
 <header>
   
-  <div class="header-nav">
-    
-    <a href="../../people/matsumoto-hisashi/">← 松本尚</a><span class="sep">|</span>
-    
-    <a href="../../organization/liberal-democratic-party/">← 自由民主党</a><span class="sep">|</span>
-    
-    <a href="../../organization/ishin/">← 維新の会</a><span class="sep">|</span>
-    
-    <a href="../../organization/democratic-party-for-the-people/">← 国民民主党</a><span class="sep">|</span>
-    
-    <a href="../../organization/team-mirai/">← チームみらい</a>
-    
-    
-  </div>
+  <div class="header-nav"><a href="../../events/">← 事件一覧へ戻る</a></div>
   <div class="title-row">
     <h1>改正個人情報保護法がAI開発目的なら病歴等を本人同意なしで提供可能とする内容で成立した</h1>
     
@@ -349,7 +338,7 @@
   <div class="actors">
     
     <div class="actor-row">
-      <span class="actor-name">松本尚<span class="actor-affiliation">（自由民主党）</span></span>
+      <span class="actor-name"><a href="../../people/matsumoto-hisashi/">松本尚</a><span class="actor-affiliation">（<a href="../../organization/liberal-democratic-party/">自由民主党</a>）</span></span>
       <span class="actor-tags">
         
         
@@ -360,7 +349,7 @@
     
     
     <div class="actor-row">
-      <span class="actor-name">自由民主党</span>
+      <span class="actor-name"><a href="../../organization/liberal-democratic-party/">自由民主党</a></span>
       <span class="actor-tags">
         
         
@@ -370,7 +359,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">維新の会</span>
+      <span class="actor-name"><a href="../../organization/ishin/">維新の会</a></span>
       <span class="actor-tags">
         
         
@@ -380,7 +369,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">国民民主党</span>
+      <span class="actor-name"><a href="../../organization/democratic-party-for-the-people/">国民民主党</a></span>
       <span class="actor-tags">
         
         
@@ -390,7 +379,7 @@
     </div>
     
     <div class="actor-row">
-      <span class="actor-name">チームみらい</span>
+      <span class="actor-name"><a href="../../organization/team-mirai/">チームみらい</a></span>
       <span class="actor-tags">
         
         
@@ -779,7 +768,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-10
+  最終更新: 2026-12-11
 </footer>
 
 </body>
