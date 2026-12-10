@@ -173,7 +173,6 @@
   /* ── スタート画面・結果画面 ── */
   .cg2-screen { padding: 28px 24px; text-align: center; }
   .cg2-screen h3 { font-size: 1.25rem; color: var(--text-strong); margin-bottom: 6px; }
-  .cg2-screen .cg2-sub { font-size: 0.85rem; color: var(--muted); margin-bottom: 18px; }
   .cg2-buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 14px 0; }
   .cg2-btn { min-height: 48px; padding: 10px 22px; border-radius: 10px; border: 1px solid var(--border);
              background: var(--surface); color: var(--text); font-weight: 700; font-size: 0.95rem; cursor: pointer; }
@@ -276,8 +275,6 @@
 
 <div id="cg2" class="cg2">
   <div class="cg2-screen cg2-start">
-    <h3>よく見なよ　お前平気か？</h3>
-    <p class="cg2-sub">左の人物カードと右の行為カードから、組になる2枚を選んでください。選んだ2枚は正解でも不正解でも流れ、新しいカードが補充されます。全10回です。</p>
     <div class="cg2-buttons">
       <button type="button" class="cg2-btn primary" data-cg2="start">▶ スタート</button>
     </div>
@@ -318,8 +315,12 @@
   var $ = function(sel) { return root.querySelector(sel); };
   var startScreen = $('.cg2-start'), playScreen = $('.cg2-play'), resultScreen = $('.cg2-result');
   var JUDGE_MS = 650, MOVE_MS = 350;
-  // 新しいカードを引くとき、場にある相方と組になるカードを優先して引く確率
-  var MATCH_BIAS = 0.35;
+  // 場に常に置いておく正解の組の数
+  var MIN_PAIRS = 2;
+  // 新しいカードを引くとき、場に残ったカードの相方を引く重み（相方でないカードは 1）
+  var MATCH_WEIGHT = 4;
+  // 同じ事件の人物・行為カードを2枚とも新しく引いて空いた場所に並べる重み
+  var SAME_WEIGHT = 0.1;
 
   // ── 乱数 ──
   function shuffle(arr, rng) {
@@ -330,7 +331,6 @@
     }
     return a;
   }
-  function pick(arr, rng) { return arr.length ? arr[Math.floor(rng() * arr.length)] : null; }
 
   function fmtTime(ms) {
     var s = Math.floor(ms / 1000);
@@ -362,7 +362,7 @@
 
   function deal(rng) {
     var order = shuffle(POOL.map(function(_, i) { return i; }), rng);
-    var nPairs = rng() < 0.5 ? 1 : 2;
+    var nPairs = MIN_PAIRS;
     var pairs = order.slice(0, nPairs);
     var left = pairs.concat(order.slice(nPairs, N));
     var right = pairs.concat(order.slice(N, 2 * N - nPairs));
@@ -372,34 +372,34 @@
     game.right.forEach(function(i) { game.aState[i] = 1; });
   }
 
-  // 空いた左右1枚ずつの場所に新しいカードを引く。場に正解の組が1つもなくならないようにする。
-  // 山札が尽きて組を作れなければ false を返す。
+  // 空いた左右1枚ずつの場所に新しいカードを引く。場に正解の組が2つ以上ある状態を保つ。
+  // 引き方は人物・行為の2枚の組み合わせごとに重みを付けて選ぶ。場に残ったカードの相方は
+  // MATCH_WEIGHT 倍引かれやすく、同じ事件の2枚を空いた場所にそのまま並べる組み合わせは
+  // SAME_WEIGHT 倍に抑える（新しく出た2枚を見るだけで組が分かってしまうため）。
+  // 2組以上にできる組み合わせがなければ、組の数が最も多くなる組み合わせから選ぶ。
+  // 山札が尽きて組を1つも作れなければ false を返す。
   function refill(li, ri) {
     var rng = game.rng, P = deckCards(game.pState, game.aState), A = deckCards(game.aState, game.pState);
-    var pMatch = P.filter(function(i) { return game.aState[i] === 1; });   // 場の行為カードの相方
-    var aMatch = A.filter(function(i) { return onBoard('left', i); });     // 場の人物カードの相方
-    var both = P.filter(function(i) { return A.indexOf(i) >= 0; });         // 2枚とも山札にある事件
-    var newP = (rng() < MATCH_BIAS && pMatch.length) ? pick(pMatch, rng) : pick(P, rng);
-    game.left[li] = newP;
-    var aMatchNew = A.filter(function(i) { return onBoard('left', i); });
-    var newA = (rng() < MATCH_BIAS && aMatchNew.length) ? pick(aMatchNew, rng) : pick(A, rng);
-    game.right[ri] = newA;
-    if (!hasPair()) {
-      // 組がなければ、(a) 場の行為カードの相方を引く (b) 場の人物カードの相方を引く (c) 同じ事件の2枚を引く、のどれかにする
-      var options = [];
-      if (pMatch.length) options.push('a');
-      if (aMatch.length) options.push('b');
-      if (both.length) options.push('c');
-      var opt = pick(options, rng);
-      if (opt === 'a') { newP = pick(pMatch, rng); newA = pick(A, rng); }
-      else if (opt === 'b') { newA = pick(aMatch, rng); newP = pick(P, rng); }
-      else if (opt === 'c') { newP = newA = pick(both, rng); }
-      game.left[li] = newP;
-      game.right[ri] = newA;
-    }
-    if (newP !== null) game.pState[newP] = 1;
-    if (newA !== null) game.aState[newA] = 1;
-    return newP !== null && newA !== null && hasPair();
+    var basePairs = game.left.filter(function(i) { return i !== null && onBoard('right', i); }).length;
+    var best = -1, cands = [], total = 0;
+    P.forEach(function(p) {
+      var pHit = game.aState[p] === 1;          // 場の行為カードの相方
+      A.forEach(function(a) {
+        var aHit = onBoard('left', a);           // 場の人物カードの相方
+        var same = p === a;
+        var n = Math.min(basePairs + (pHit ? 1 : 0) + (aHit ? 1 : 0) + (same ? 1 : 0), MIN_PAIRS);
+        if (n < best) return;
+        if (n > best) { best = n; cands = []; total = 0; }
+        var w = (pHit ? MATCH_WEIGHT : 1) * (aHit ? MATCH_WEIGHT : 1) * (same ? SAME_WEIGHT : 1);
+        cands.push([p, a, w]); total += w;
+      });
+    });
+    if (!cands.length) return false;
+    var r = rng() * total, c = cands[cands.length - 1];
+    for (var k = 0; k < cands.length; k++) { r -= cands[k][2]; if (r < 0) { c = cands[k]; break; } }
+    game.left[li] = c[0]; game.right[ri] = c[1];
+    game.pState[c[0]] = 1; game.aState[c[1]] = 1;
+    return hasPair();
   }
 
   function start() {
@@ -596,7 +596,7 @@
 
   function copyResult() {
     if (!game || !game.result) return;
-    var text = 'カードゲーム第二弾「よく見なよ　お前平気か？」\n' + fmtScore(game.result) + '\n' + PAGE_URL;
+    var text = 'カードゲーム第二弾\n' + fmtScore(game.result) + '\n' + PAGE_URL;
     var done = function() { $('.cg2-copied').textContent = 'コピーしました'; };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function() { fallbackCopy(text); done(); });
@@ -635,7 +635,7 @@
 
   <h2 class="section-label">ダウンロード</h2>
   <div class="section-body">
-<p>印刷しても遊べます。第一弾のカードと混ぜて使うこともできます。神経衰弱のほか、かるたやババ抜きでも遊んでください。写真以外のライセンスは <a class="link" href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY</a> です。写真のライセンスは怪しいので、自己責任でお使いください。</p>
+<p>印刷しても遊べます。第一弾のカードと混ぜて使うこともできます。神経衰弱、かるた、ババ抜きなどなど、色々な遊び方を模索してください。写真以外のライセンスは <a class="link" href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY</a> です。写真のライセンスは怪しいので、自己責任でお使いください。</p>
 <div class="actions">
       <a class="btn primary" href="../cardgame2.pdf" download>⬇ 印刷用PDFをダウンロード</a>
     </div>
