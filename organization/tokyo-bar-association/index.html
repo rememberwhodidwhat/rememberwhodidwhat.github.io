@@ -69,8 +69,16 @@
     background: linear-gradient(135deg, var(--header-tint) 0%, var(--bg) 100%);
   }
 
-  .header-nav { font-size: 0.78rem; color: var(--muted); margin-bottom: 16px; }
+  .header-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
   .header-nav a:hover { color: var(--text); }
+  .header-nav .sep { color: var(--border); }
 
   header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.04em; color: var(--text-strong); }
   header h1 .subtitle { color: var(--muted); font-weight: 400; }
@@ -199,7 +207,12 @@
 </script>
 
 <header>
-  <div class="header-nav"><a href="../">← 団体一覧へ戻る</a></div>
+  <div class="header-nav">
+    <a href="../../">← トップに戻る</a><span class="sep">|</span>
+    <a href="../../people/">人物一覧</a><span class="sep">|</span>
+    <a href="../../organization/">団体一覧</a><span class="sep">|</span>
+    <a href="../../events/">事件一覧</a>
+  </div>
   <h1>東京弁護士会 <span class="subtitle">行動・事件 年表</span></h1>
   <div class="meta">収録件数: 1 件</div>
   
@@ -296,7 +309,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-11
+  最終更新: 2026-12-12
 </footer>
 
 

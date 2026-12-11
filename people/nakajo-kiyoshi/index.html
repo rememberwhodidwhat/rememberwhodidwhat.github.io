@@ -86,12 +86,15 @@
   .obsidian-link:hover { color: var(--text); border-color: var(--accent); }
 
   .header-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
     font-size: 0.78rem;
     color: var(--muted);
     margin-bottom: 16px;
   }
-
   .header-nav a:hover { color: var(--text); }
+  .header-nav .sep { color: var(--border); }
 
   header h1 {
     font-size: 2rem;
@@ -368,7 +371,12 @@
 
 <header>
   
-  <div class="header-nav"><a href="../">← 人物一覧へ戻る</a></div>
+  <div class="header-nav">
+    <a href="../../">← トップに戻る</a><span class="sep">|</span>
+    <a href="../../people/">人物一覧</a><span class="sep">|</span>
+    <a href="../../organization/">団体一覧</a><span class="sep">|</span>
+    <a href="../../events/">事件一覧</a>
+  </div>
   <h1>中条きよし <span class="subtitle">行動・発言 年表</span></h1>
   <div class="meta">収録件数: 2 件</div>
   
@@ -506,7 +514,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-11
+  最終更新: 2026-12-12
 </footer>
 
 <script>
