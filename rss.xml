@@ -6,7 +6,16 @@
   <atom:link href="https://rememberwhodidwhat.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>政治家・団体の言動・事件を出典付きで記録するサイトの更新情報</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 13 Dec 2026 00:10:19 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 00:37:03 +0900</lastBuildDate>
+  <item>
+    <title>高市早苗が芋煮の写真の無断掲載について自ら説明せず「広報スタッフ」名義で謝罪した</title>
+    <link>https://rememberwhodidwhat.github.io/case/takaichi-x-imoni-photo-staff-apology/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/takaichi-x-imoni-photo-staff-apology/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+    <description>高市早苗首相のX（旧Twitter）アカウントは2026年12月2日、11月29日の投稿で芋煮の写真を権利者の了承なく掲載した問題について、「広報スタッフより」と題した投稿で「確認手続きが不十分でした」と謝罪した。同アカウントは普段、高市自身の言葉として政府の取り組みなどを発信しているが、この件について高市自身は説明・謝罪しなかった。同アカウントに「広報スタッフ」名義の投稿が出たのは、これが初めてとみられる。
+木原稔官房長官は会見で「個人のアカウントによる投稿」だとして政府としてのコメントを繰り返し控えたうえで、投稿には議員事務所の職員や政務の首相秘書官が関与することもあると述べた。（発生日: 2026年12月2日）</description>
+    <category>説明責任放棄</category>
+  </item>
   <item>
     <title>鶴保庸介（自民）が参院選の応援演説で「運のいいことに能登で地震があった」と発言した</title>
     <link>https://rememberwhodidwhat.github.io/case/tsuruho-yosuke-lucky-noto-earthquake/</link>
@@ -73,6 +82,8 @@
     <description>高市早苗の奈良県生駒市の地元事務所には、人材派遣会社パソナから継続的にスタッフ1人が派遣され、後援会名簿の入力作業を担当していたが、高市氏の資金管理団体や政党支部の政治資金収支報告書には、パソナへの支出を示す記載がなかったと、日刊ゲンダイが2014年6月3日に報じた。高市氏は2013年2月、パソナの南部靖之代表が招かれた政府の「若者・女性活躍推進フォーラム」でパソナの契約のあり方を称賛していた。
 高市事務所の会計責任者は、パソナへの支出は政党支部の「人件費」に他の秘書らの給与と一緒に計上しており、人件費は明細の記載義務がないとして「パソナにいくら支払っているのか？　明細を公開する義務がないのだから、教える必要もありません」と答えた。（発生日: 2014年6月）</description>
     <category>情報隠蔽</category>
+    <category>金銭問題</category>
+    <category>説明責任放棄</category>
   </item>
   <item>
     <title>高市早苗のTwitterアカウントが山形市の郷土料理店の芋煮の写真を権利者の了承なく投稿した</title>
@@ -80,7 +91,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/takaichi-x-imoni-photo-unauthorized/</guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
     <description>高市早苗首相のX（旧Twitter）アカウントは2026年11月29日、「いい肉の日」にちなんで畜産業をめぐる政府の取り組みを紹介する投稿に、山形の「芋煮」と奈良の「かしわのすき焼き」の写真を出典を示さずに掲載した。芋煮の写真はグルメサイトに掲載された山形市内の郷土料理店の写真に酷似していた。
-12月2日、同アカウントは「広報スタッフより」として、芋煮の写真は了承を得ずに掲載したもので、その後権利者に謝罪して了承を得たと説明した。木原稔官房長官は会見で、投稿には議員事務所の職員や政務の首相秘書官が関与することもあると述べた。（発生日: 2026年11月29日）</description>
+12月2日、同アカウントは「広報スタッフより」とする投稿で、芋煮の写真は了承を得ずに掲載したもので、その後権利者に謝罪して了承を得たと説明した。（発生日: 2026年11月29日）</description>
     <category>著作権侵害</category>
   </item>
   <item>
@@ -129,7 +140,9 @@
     <link>https://rememberwhodidwhat.github.io/case/takaichi-petition-against-foreign-resident-local-suffrage-2010/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/takaichi-petition-against-foreign-resident-local-suffrage-2010/</guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    <description>高市早苗は第174回国会（2010年1〜6月）に提出された「外国人への地方参政権付与反対に関する請願」27件（署名者計411名）すべての紹介議員を務めた。請願は衆院の政治倫理の確立及び公職選挙法改正に関する特別委員会に付託され、審査未了となった。（発生日: 2010年6月）</description>
+    <description>高市早苗は第174回国会（2010年1〜6月）に提出された「外国人への地方参政権付与反対に関する請願」27件（署名者計411名）すべての紹介議員を務めた。請願は衆院の政治倫理の確立及び公職選挙法改正に関する特別委員会に付託され、審査未了となった。
+
+国立国会図書館の2008年の調査によれば、北欧5か国・オランダ・ベルギー・アイルランドなどは国籍を問わず一定期間居住した外国人に地方参政権を認め、EU加盟国は他の加盟国の国民に地方参政権を相互に認めている。韓国も2005年に永住資格取得後3年以上の外国人に地方選挙権を付与し、ニュージーランド・チリ・ウルグアイなどは国政選挙権まで認めている。（発生日: 2010年6月）</description>
     <category>排外主義</category>
   </item>
   <item>
@@ -257,6 +270,7 @@ TBS「報道特集」が収支報告書と照らし合わせたところ、こ�
     <description>自民党広報本部長の鈴木貴子は2026年8月13日夜以降、ロシアのプーチン大統領の北方領土訪問を受けてX（旧Twitter）に長文を投稿し、「日本国内が必要以上に慌て、ロシア側の“政治的な演出”に乗る必要もありません」「『日本外交の失敗だ』と直ちに結びつけるのは、あまりに短絡的」と主張した。趣旨が不明瞭だとの指摘が相次ぐなか、14日未明、一般の投稿者からの異議に「日本人アカウントではない？」と返信した。
 鈴木氏は15日未明、「属性を推測するような表現がありました」「不適切であった」と陳謝し、この投稿を削除した。（発生日: 2026年8月14日）</description>
     <category>排外主義</category>
+    <category>根拠不明発言</category>
   </item>
   <item>
     <title>鈴木英敬（自民）の党支部が2021年衆院選の直前に国の公共事業を受注する建設会社13社から計980万円の寄付を受けた</title>
@@ -967,15 +981,6 @@ CLPと福山氏は1月6日に資金提供を認め、福山氏は「番組内容
     <category>説明責任放棄</category>
     <category>議会軽視</category>
     <category>民主主義擁護</category>
-  </item>
-  <item>
-    <title>菅義偉が自民党の世襲議員は世襲制限によって「多分1割以下になった」と事実と異なる発言をした</title>
-    <link>https://rememberwhodidwhat.github.io/case/suga-yoshihide-seshu-ichiwari-ika/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/suga-yoshihide-seshu-ichiwari-ika/</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
-    <description>菅義偉官房長官は2014年12月26日の記者会見で、自民党の選対副委員長だった2009年衆院選のマニフェストに「『世襲候補』の制限等」を盛り込んだことに触れ、当時は自民党の国会議員の4割近くが世襲だったが「現在は多分1割以下になったと思う」と述べた。
-実際には、同月14日の衆院選で当選した自民党候補291人のうち、父母・祖父母・義父母等に国会議員がいる世襲候補は85人で、世襲率は29.2%だった。自民党の世襲候補85人は全員が議席を得ていた。（発生日: 2014年12月26日）</description>
-    <category>事実誤認</category>
   </item>
 </channel>
 </rss>
