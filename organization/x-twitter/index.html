@@ -15,9 +15,9 @@
 </script>
 <title>X (Twitter) 行動・事件 年表</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0f14">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f6f9">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
 <meta name="description" content="X (Twitter)が行動主体となった事件の記録。54件を年表で掲載。">
 <link rel="canonical" href="https://rememberwhodidwhat.github.io/organization/x-twitter/">
 <meta property="og:type" content="website">
@@ -31,31 +31,27 @@
 <meta name="twitter:description" content="X (Twitter)が行動主体となった事件の記録。54件を年表で掲載。">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "X (Twitter)", "url": "https://rememberwhodidwhat.github.io/organization/x-twitter/"}</script>
 <style>
-  :root { color-scheme: dark; }
-:root[data-theme="light"] { color-scheme: light; }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) { color-scheme: light; }
+  /* 色の正本。値と使い分けは build/DESIGN.md を参照。
+   light-dark() の第1引数がライト、第2引数がダーク。 */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; }
 }
-  :root {
-    --bg:             light-dark(#0f0f14, #f6f6f9);
-    --surface:        light-dark(#1a1a24, #ffffff);
-    --surface-hover:  light-dark(#20202e, #ececf2);
-    --border:         light-dark(#2a2a3a, #dcdce6);
-    --border-hover:   light-dark(#4a4a6a, #b8b8cc);
-    --text:           light-dark(#e8e8f0, #1c1c26);
-    --text-strong:    light-dark(#ffffff, #0a0a12);
-    --text-dim:       light-dark(#aaaabc, #46465a);
-    --muted:          light-dark(#888899, #6b6b80);
-    --overlay:        light-dark(rgba(255,255,255,0.05), rgba(10,10,20,0.05));
-    --overlay-strong: light-dark(rgba(255,255,255,0.12), rgba(10,10,20,0.1));
-    --header-tint:    light-dark(#000a18, #e8f1fc);
-  }
-
+:root {
+  --paper:     light-dark(#FFFFFF, #141414);
+  --ink:       light-dark(#141414, #EDEDED);
+  --ink-muted: light-dark(#5C5C5C, #A3A3A3);
+  --rule:      light-dark(#D9D9D9, #333333);
+  --wash:      light-dark(#F2F2F2, #1F1F1F);
+  --shu:       #E8380D;
+  --shu-text:  light-dark(#C42D0A, #F2643F);
+}
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
   body {
-    background: var(--bg);
-    color: var(--text);
+    background: var(--paper);
+    color: var(--ink);
     font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
     line-height: 1.6;
     min-height: 100vh;
@@ -65,8 +61,8 @@
 
   header {
     padding: 48px 40px 32px;
-    border-bottom: 1px solid var(--border);
-    background: linear-gradient(135deg, var(--header-tint) 0%, var(--bg) 100%);
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper);
   }
 
   .header-nav {
@@ -74,45 +70,45 @@
     gap: 16px;
     flex-wrap: wrap;
     font-size: 0.78rem;
-    color: var(--muted);
+    color: var(--ink-muted);
     margin-bottom: 16px;
   }
-  .header-nav a:hover { color: var(--text); }
-  .header-nav .sep { color: var(--border); }
+  .header-nav a:hover { color: var(--ink); }
+  .header-nav .sep { color: var(--rule); }
 
-  header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.04em; color: var(--text-strong); }
-  header h1 .subtitle { color: var(--muted); font-weight: 400; }
-  header .meta { margin-top: 8px; color: var(--muted); font-size: 0.85rem; }
+  header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.04em; color: var(--ink); }
+  header h1 .subtitle { color: var(--ink-muted); font-weight: 400; }
+  header .meta { margin-top: 8px; color: var(--ink-muted); font-size: 0.85rem; }
 
   .share-buttons { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
   footer .share-buttons { justify-content: center; margin-top: 0; margin-bottom: 14px; }
-  .share-label { font-size: 0.8rem; color: var(--muted); margin-right: 4px; }
+  .share-label { font-size: 0.8rem; color: var(--ink-muted); margin-right: 4px; }
   .share-btn {
     display: inline-flex; align-items: center; justify-content: center;
-    width: 40px; height: 40px; border-radius: 9px;
-    background: var(--overlay); border: 1px solid var(--border);
+    width: 40px; height: 40px; border-radius: 3px;
+    background: var(--wash); border: 1px solid var(--rule);
     cursor: pointer; text-decoration: none;
     transition: background 0.15s, border-color 0.15s;
   }
   .share-btn svg { width: 20px; height: 20px; }
   .share-btn.share-x { color: #1d9bf0; }
   .share-btn.share-bluesky { color: #0085ff; }
-  .share-btn.share-threads { color: var(--text); }
+  .share-btn.share-threads { color: var(--ink); }
   .share-btn.share-line { color: #06c755; }
   .share-btn.share-facebook { color: #1877f2; }
   .share-btn.share-hatena { color: #00a4de; }
-  .share-btn.share-copy { color: var(--muted); }
+  .share-btn.share-copy { color: var(--ink-muted); }
   .share-btn.share-x:hover { background: rgba(29, 155, 240, 0.15); border-color: rgba(29, 155, 240, 0.4); }
   .share-btn.share-bluesky:hover { background: rgba(0, 133, 255, 0.15); border-color: rgba(0, 133, 255, 0.4); }
-  .share-btn.share-threads:hover { background: var(--overlay-strong); }
+  .share-btn.share-threads:hover { background: var(--wash); }
   .share-btn.share-line:hover { background: rgba(6, 199, 85, 0.15); border-color: rgba(6, 199, 85, 0.4); }
   .share-btn.share-facebook:hover { background: rgba(24, 119, 242, 0.15); border-color: rgba(24, 119, 242, 0.4); }
   .share-btn.share-hatena:hover { background: rgba(0, 164, 222, 0.15); border-color: rgba(0, 164, 222, 0.4); }
-  .share-btn.share-copy:hover { background: var(--overlay-strong); color: var(--text); }
+  .share-btn.share-copy:hover { background: var(--wash); color: var(--ink); }
   .share-btn.share-copy.copied { color: #55b07a; border-color: #55b07a; }
 
   .legend { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 0.75rem; color: var(--muted); }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 0.75rem; color: var(--ink-muted); }
   .legend-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
 
   main { padding: 40px; max-width: 860px; margin: 0 auto; }
@@ -120,42 +116,42 @@
   .timeline { position: relative; padding-left: 28px; }
   .timeline::before {
     content: ''; position: absolute; left: 6px; top: 10px; bottom: 10px;
-    width: 2px; background: var(--border);
+    width: 2px; background: var(--rule);
   }
 
   .event {
     display: block;
     position: relative; margin-bottom: 20px; padding: 14px 16px;
-    background: var(--surface); border: 1px solid var(--border);
-    border-left: 3px solid var(--accent, #555); border-radius: 6px; transition: background 0.15s;
+    background: var(--paper); border: 1px solid var(--rule);
+    border-left: 3px solid var(--accent, var(--ink-muted)); border-radius: 3px; transition: background 0.15s;
   }
-  .event:hover { background: var(--surface-hover); }
+  .event:hover { background: var(--wash); }
   .event::before {
     content: ''; position: absolute; left: -22px; top: 18px;
     width: 10px; height: 10px; border-radius: 50%;
-    background: var(--accent, #555); border: 2px solid var(--bg);
+    background: var(--accent, var(--ink-muted)); border: 2px solid var(--paper);
   }
 
   .event-row { display: flex; align-items: flex-start; gap: 14px; }
   .event-main { flex: 1; min-width: 0; }
   .event-title-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
-  .event-date { font-size: 0.7rem; font-weight: 700; color: var(--muted); white-space: nowrap; }
-  .event-title { font-size: 0.92rem; font-weight: 600; color: var(--text-strong); line-height: 1.4; }
+  .event-date { font-size: 0.7rem; font-weight: 700; color: var(--ink-muted); white-space: nowrap; }
+  .event-title { font-size: 0.92rem; font-weight: 600; color: var(--ink); line-height: 1.4; }
   .event-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-bottom: 6px; }
   .tag { display: inline-block; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.06em; padding: 2px 6px; border-radius: 3px; white-space: nowrap; }
-  .actor-tag-label { font-size: 0.68rem; color: var(--muted); margin-right: 2px; white-space: nowrap; }
-  .event-body { font-size: 0.82rem; color: var(--text-dim); line-height: 1.75; white-space: pre-line; }
+  .actor-tag-label { font-size: 0.68rem; color: var(--ink-muted); margin-right: 2px; white-space: nowrap; }
+  .event-body { font-size: 0.82rem; color: var(--ink-muted); line-height: 1.75; white-space: pre-line; }
   .event-status { flex-shrink: 0; }
   .status-badge {
     display: inline-flex; align-items: center; gap: 6px;
     font-size: 0.66rem; font-weight: 700; padding: 4px 11px;
-    border-radius: 999px; white-space: nowrap;
+    border-radius: 3px; white-space: nowrap;
   }
   .status-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
 
   
 
-  footer { margin-top: 60px; padding: 20px 40px; border-top: 1px solid var(--border); font-size: 0.72rem; color: var(--muted); text-align: center; }
+  footer { margin-top: 60px; padding: 20px 40px; border-top: 1px solid var(--rule); font-size: 0.72rem; color: var(--ink-muted); text-align: center; }
 </style>
 </head>
 <body>
@@ -175,21 +171,22 @@
     justify-content: center;
     width: 38px;
     height: 38px;
-    border-radius: 9px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    color: var(--text);
+    border-radius: 3px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    color: var(--ink);
     cursor: pointer;
     transition: background 0.15s, border-color 0.15s;
   }
-  .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+  .theme-toggle:hover { background: var(--wash); border-color: var(--ink-muted); }
   .theme-toggle svg { width: 18px; height: 18px; display: block; }
+  /* 押すと切り替わる先のモードのアイコンを出す（ライト表示中は月、ダーク表示中は太陽） */
   .theme-toggle .icon-sun { display: none; }
-  :root[data-theme="light"] .theme-toggle .icon-sun { display: block; }
-  :root[data-theme="light"] .theme-toggle .icon-moon { display: none; }
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) .theme-toggle .icon-sun { display: block; }
-    :root:not([data-theme="dark"]) .theme-toggle .icon-moon { display: none; }
+  :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+  :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
+    :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
   }
 </style>
 <script>
@@ -198,7 +195,7 @@
   if (!btn) return;
   btn.addEventListener('click', function () {
     var root = document.documentElement;
-    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     var next = current === 'light' ? 'dark' : 'light';
     root.dataset.theme = next;
     try { localStorage.setItem('theme', next); } catch (e) {}
@@ -220,103 +217,103 @@
   <div class="legend">
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>メタクソ化
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>メタクソ化
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>排外主義
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>排外主義
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>攻撃扇動
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>攻撃扇動
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>なりすまし工作
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>なりすまし工作
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>違法行為
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>違法行為
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>歴史認識欠如
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>歴史認識欠如
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>品格欠如
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>品格欠如
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>根拠不明発言
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>根拠不明発言
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>組織事故
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>組織事故
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>批判者報復
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>批判者報復
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>外交問題
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>外交問題
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>不適切な共演・称賛
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>不適切な共演・称賛
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>有害コンテンツ放置
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>有害コンテンツ放置
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>侮辱的発言
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>侮辱的発言
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>無断学習
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>無断学習
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>地位濫用
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>地位濫用
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>性的マイノリティ差別
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>性的マイノリティ差別
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>暴言
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>暴言
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>民族差別
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>民族差別
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>ヘイト扇動
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>ヘイト扇動
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>言論弾圧
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>言論弾圧
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>矛盾発言
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>矛盾発言
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>陰謀論
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>陰謀論
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>障害者差別
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>障害者差別
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>プライバシー侵害
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>プライバシー侵害
     </div>
     
   </div>
@@ -326,7 +323,7 @@
 <main>
   <div class="timeline">
     
-    <a class="event" href="../../case/twitter-giant-hand-promote-post-button/" style="--accent: #e25555"
+    <a class="event" href="../../case/twitter-giant-hand-promote-post-button/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20261026">
       <div class="event-row">
         <div class="event-main">
@@ -340,7 +337,7 @@
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -353,15 +350,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-recommended-feed-fails-users-during-kumamoto-earthquake/" style="--accent: #e25555"
+    <a class="event" href="../../case/x-recommended-feed-fails-users-during-kumamoto-earthquake/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20260728">
       <div class="event-row">
         <div class="event-main">
@@ -375,7 +372,7 @@
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -387,15 +384,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-grok-csam-file-sharing-proliferation/" style="--accent: #e25555"
+    <a class="event" href="../../case/x-grok-csam-file-sharing-proliferation/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20260717">
       <div class="event-row">
         <div class="event-main">
@@ -409,7 +406,7 @@
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -422,15 +419,15 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/elon-musk-belfast-anti-immigration-riots-amplification/" style="--accent: #e25555"
+    <a class="event" href="../../case/elon-musk-belfast-anti-immigration-riots-amplification/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20260612">
       <div class="event-row">
         <div class="event-main">
@@ -444,10 +441,10 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">排外主義</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">排外主義</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">攻撃扇動</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">攻撃扇動</span>
             
             
           </div>
@@ -460,15 +457,15 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-accused-posting-as-father-from-mother-maye-x-account/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-accused-posting-as-father-from-mother-maye-x-account/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20260505">
       <div class="event-row">
         <div class="event-main">
@@ -482,7 +479,7 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">なりすまし工作</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">なりすまし工作</span>
             
             
           </div>
@@ -495,15 +492,15 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-misleading-tweets-twitter-stock-jury-verdict-2026/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-misleading-tweets-twitter-stock-jury-verdict-2026/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20260320">
       <div class="event-row">
         <div class="event-main">
@@ -517,7 +514,7 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
           </div>
@@ -530,15 +527,15 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/france-probe-x-csam-holocaust-denial-paris-raid/" style="--accent: #e25555"
+    <a class="event" href="../../case/france-probe-x-csam-holocaust-denial-paris-raid/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20260203">
       <div class="event-row">
         <div class="event-main">
@@ -552,13 +549,13 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">歴史認識欠如</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">歴史認識欠如</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -571,15 +568,15 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>継続中
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>継続中
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-eu-dsa-fine-120-million-euros/" style="--accent: #e25555"
+    <a class="event" href="../../case/x-eu-dsa-fine-120-million-euros/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20251205">
       <div class="event-row">
         <div class="event-main">
@@ -593,7 +590,7 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
           </div>
@@ -606,15 +603,15 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/elon-musk-trump-public-feud-2025-06/" style="--accent: #e25555"
+    <a class="event" href="../../case/elon-musk-trump-public-feud-2025-06/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250605">
       <div class="event-row">
         <div class="event-main">
@@ -628,7 +625,7 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">品格欠如</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">品格欠如</span>
             
             
           </div>
@@ -640,15 +637,15 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-massive-global-outage-2025-03/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-massive-global-outage-2025-03/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250310">
       <div class="event-row">
         <div class="event-main">
@@ -662,10 +659,10 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">根拠不明発言</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">根拠不明発言</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
           </div>
@@ -678,15 +675,15 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-media-matters-libel-tourism-lawsuits/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-media-matters-libel-tourism-lawsuits/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250310">
       <div class="event-row">
         <div class="event-main">
@@ -700,7 +697,7 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">批判者報復</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">批判者報復</span>
             
             
           </div>
@@ -713,15 +710,15 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>継続中
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>継続中
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-alleged-insider-2-8-billion-data-leak-2025/" style="--accent: #e25555"
+    <a class="event" href="../../case/x-alleged-insider-2-8-billion-data-leak-2025/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250300">
       <div class="event-row">
         <div class="event-main">
@@ -735,7 +732,7 @@ Xの日本法人代表への質問状に回答はなく、総務省も個別サ�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
           </div>
@@ -748,15 +745,15 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-afd-election-support-germany/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-afd-election-support-germany/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250125">
       <div class="event-row">
         <div class="event-main">
@@ -770,10 +767,10 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">外交問題</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">外交問題</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">不適切な共演・称賛</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">不適切な共演・称賛</span>
             
             
           </div>
@@ -785,15 +782,15 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-tommy-robinson-support-starmer-imprison/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-tommy-robinson-support-starmer-imprison/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250103">
       <div class="event-row">
         <div class="event-main">
@@ -807,10 +804,10 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">外交問題</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">外交問題</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">不適切な共演・称賛</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">不適切な共演・称賛</span>
             
             
           </div>
@@ -822,15 +819,15 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-uk-grooming-gang-coverup-accusation/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-uk-grooming-gang-coverup-accusation/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250103">
       <div class="event-row">
         <div class="event-main">
@@ -844,10 +841,10 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">根拠不明発言</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">根拠不明発言</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">外交問題</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">外交問題</span>
             
             
           </div>
@@ -859,15 +856,15 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-brazil-x-ban-moraes-conflict/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-brazil-x-ban-moraes-conflict/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20240830">
       <div class="event-row">
         <div class="event-main">
@@ -881,13 +878,13 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">有害コンテンツ放置</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">侮辱的発言</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">外交問題</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">外交問題</span>
             
             
           </div>
@@ -899,15 +896,15 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-garm-lawsuit-advertiser-boycott/" style="--accent: #e2a855"
+    <a class="event" href="../../case/musk-x-garm-lawsuit-advertiser-boycott/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20240806">
       <div class="event-row">
         <div class="event-main">
@@ -921,13 +918,13 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">批判者報復</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">批判者報復</span>
             
             
             <span class="actor-tag-label">リンダ・ヤッカリーノ:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">批判者報復</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">批判者報復</span>
             
             
           </div>
@@ -941,15 +938,15 @@ WFAは提訴直後の8月9日にGARMを解散した。Xはレゴ・ネスレ・�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>和解済み
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>和解済み
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-grok-ireland-dpc-training-data-suspension/" style="--accent: #e2a855"
+    <a class="event" href="../../case/x-grok-ireland-dpc-training-data-suspension/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20240806">
       <div class="event-row">
         <div class="event-main">
@@ -961,10 +958,10 @@ WFAは提訴直後の8月9日にGARMを解散した。Xはレゴ・ネスレ・�
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">無断学習</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">無断学習</span>
             
             
             
@@ -978,15 +975,15 @@ WFAは提訴直後の8月9日にGARMを解散した。Xはレゴ・ネスレ・�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>撤回のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>撤回のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-algorithm-boosts-musk-republicans-after-trump-endorsement-2024/" style="--accent: #e25555"
+    <a class="event" href="../../case/x-algorithm-boosts-musk-republicans-after-trump-endorsement-2024/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20240713">
       <div class="event-row">
         <div class="event-main">
@@ -1000,7 +997,7 @@ WFAは提訴直後の8月9日にGARMを解散した。Xはレゴ・ネスレ・�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
           </div>
@@ -1013,15 +1010,15 @@ WFAは提訴直後の8月9日にGARMを解散した。Xはレゴ・ネスレ・�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-likes-made-private-musk-own-likes-speculation/" style="--accent: #e25555"
+    <a class="event" href="../../case/x-likes-made-private-musk-own-likes-speculation/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20240612">
       <div class="event-row">
         <div class="event-main">
@@ -1035,7 +1032,7 @@ WFAは提訴直後の8月9日にGARMを解散した。Xはレゴ・ネスレ・�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -1048,15 +1045,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-block-feature-weakened/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-block-feature-weakened/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20240504">
       <div class="event-row">
         <div class="event-main">
@@ -1070,7 +1067,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -1083,15 +1080,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>継続中
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>継続中
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-esafety-australia-church-stabbing-video-dispute/" style="--accent: #e25555"
+    <a class="event" href="../../case/x-esafety-australia-church-stabbing-video-dispute/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20240416">
       <div class="event-row">
         <div class="event-main">
@@ -1105,7 +1102,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">有害コンテンツ放置</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
             
             
           </div>
@@ -1118,15 +1115,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-admits-ermnmusk-burner-account-in-deposition/" style="--accent: #e2a855"
+    <a class="event" href="../../case/musk-admits-ermnmusk-burner-account-in-deposition/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20240328">
       <div class="event-row">
         <div class="event-main">
@@ -1140,7 +1137,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">なりすまし工作</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">なりすまし工作</span>
             
             
           </div>
@@ -1153,15 +1150,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>釈明のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-don-lemon-contract-cancellation/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-don-lemon-contract-cancellation/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20240313">
       <div class="event-row">
         <div class="event-main">
@@ -1175,7 +1172,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">批判者報復</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">批判者報復</span>
             
             
           </div>
@@ -1188,15 +1185,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>継続中
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>継続中
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-cisgender-slur-designation/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-cisgender-slur-designation/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20240111">
       <div class="event-row">
         <div class="event-main">
@@ -1210,7 +1207,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">性的マイノリティ差別</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">性的マイノリティ差別</span>
             
             
           </div>
@@ -1223,15 +1220,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-dealbook-go-fuck-yourself-advertisers/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-dealbook-go-fuck-yourself-advertisers/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20231129">
       <div class="event-row">
         <div class="event-main">
@@ -1245,7 +1242,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">暴言</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">暴言</span>
             
             
           </div>
@@ -1259,15 +1256,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-great-replacement-antisemitic-reply-advertiser-exodus/" style="--accent: #e2a855"
+    <a class="event" href="../../case/musk-great-replacement-antisemitic-reply-advertiser-exodus/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20231115">
       <div class="event-row">
         <div class="event-main">
@@ -1281,10 +1278,10 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">民族差別</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">民族差別</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">ヘイト扇動</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">ヘイト扇動</span>
             
             
           </div>
@@ -1298,15 +1295,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/twitter-x-link-preview-degraded-click-suppression/" style="--accent: #e25555"
+    <a class="event" href="../../case/twitter-x-link-preview-degraded-click-suppression/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20231005">
       <div class="event-row">
         <div class="event-main">
@@ -1320,7 +1317,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -1333,15 +1330,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>継続中
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>継続中
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-tos-change-ai-training-data/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-tos-change-ai-training-data/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230929">
       <div class="event-row">
         <div class="event-main">
@@ -1355,10 +1352,10 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">無断学習</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">無断学習</span>
             
             
           </div>
@@ -1371,15 +1368,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-seizes-music-handle-from-jeremy-vaught/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-seizes-music-handle-from-jeremy-vaught/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230803">
       <div class="event-row">
         <div class="event-main">
@@ -1393,10 +1390,10 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
           </div>
@@ -1410,15 +1407,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-seizes-x-handle-from-gene-hwang/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-seizes-x-handle-from-gene-hwang/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230725">
       <div class="event-row">
         <div class="event-main">
@@ -1432,10 +1429,10 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
           </div>
@@ -1448,15 +1445,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/twitter-rebrand-to-x-brand-value-loss/" style="--accent: #e25555"
+    <a class="event" href="../../case/twitter-rebrand-to-x-brand-value-loss/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230723">
       <div class="event-row">
         <div class="event-main">
@@ -1470,7 +1467,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -1483,15 +1480,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/twitter-x-read-limit-outage-2023/" style="--accent: #e25555"
+    <a class="event" href="../../case/twitter-x-read-limit-outage-2023/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230701">
       <div class="event-row">
         <div class="event-main">
@@ -1505,7 +1502,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -1518,15 +1515,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-ccdh-lawsuit-dismissed-slapp/" style="--accent: #e25555"
+    <a class="event" href="../../case/x-ccdh-lawsuit-dismissed-slapp/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230700">
       <div class="event-row">
         <div class="event-main">
@@ -1540,7 +1537,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">批判者報復</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">批判者報復</span>
             
             
           </div>
@@ -1553,15 +1550,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-zuckerberg-cage-match/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-zuckerberg-cage-match/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230621">
       <div class="event-row">
         <div class="event-main">
@@ -1575,7 +1572,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">品格欠如</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">品格欠如</span>
             
             
           </div>
@@ -1589,15 +1586,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/twitter-npr-pbs-state-affiliated-media-label-reversed/" style="--accent: #e2a855"
+    <a class="event" href="../../case/twitter-npr-pbs-state-affiliated-media-label-reversed/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20230412">
       <div class="event-row">
         <div class="event-main">
@@ -1611,7 +1608,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">言論弾圧</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">言論弾圧</span>
             
             
           </div>
@@ -1624,15 +1621,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>撤回のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>撤回のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-circle-privacy-bug-tweets-exposed-2023/" style="--accent: #55b07a"
+    <a class="event" href="../../case/x-circle-privacy-bug-tweets-exposed-2023/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20230407">
       <div class="event-row">
         <div class="event-main">
@@ -1646,7 +1643,7 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
           </div>
@@ -1659,15 +1656,15 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #55b07a 14%, transparent); color: #55b07a; border: 1px solid color-mix(in srgb, #55b07a 38%, transparent);">
-            <span class="status-dot" style="background: #55b07a"></span>謝罪・撤回済み
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪・撤回済み
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/x-open-source-algorithm-author-is-elon-hardcode/" style="--accent: #e2a855"
+    <a class="event" href="../../case/x-open-source-algorithm-author-is-elon-hardcode/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20230331">
       <div class="event-row">
         <div class="event-main">
@@ -1681,10 +1678,10 @@ Slateは、真の狙いはマスク氏の下で増えたスパム・ボットに
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">矛盾発言</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">矛盾発言</span>
             
             
           </div>
@@ -1697,15 +1694,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>釈明のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-algorithm-self-boost-whistleblower/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-algorithm-self-boost-whistleblower/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230214">
       <div class="event-row">
         <div class="event-main">
@@ -1719,7 +1716,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
           </div>
@@ -1732,15 +1729,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/twitter-api-paywall-third-party-apps-shutdown/" style="--accent: #e25555"
+    <a class="event" href="../../case/twitter-api-paywall-third-party-apps-shutdown/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230202">
       <div class="event-row">
         <div class="event-main">
@@ -1754,7 +1751,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -1767,15 +1764,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>継続中
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>継続中
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/twitter-api-vulnerability-200m-data-leak-2023/" style="--accent: #e25555"
+    <a class="event" href="../../case/twitter-api-vulnerability-200m-data-leak-2023/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20230104">
       <div class="event-row">
         <div class="event-main">
@@ -1787,7 +1784,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
             
@@ -1801,15 +1798,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-suicide-prevention-feature-removed/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-suicide-prevention-feature-removed/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20221223">
       <div class="event-row">
         <div class="event-main">
@@ -1823,10 +1820,10 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">根拠不明発言</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">根拠不明発言</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -1838,15 +1835,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-mass-suspends-journalists-thursday-night-massacre/" style="--accent: #e2a855"
+    <a class="event" href="../../case/musk-mass-suspends-journalists-thursday-night-massacre/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20221215">
       <div class="event-row">
         <div class="event-main">
@@ -1860,10 +1857,10 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">批判者報復</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">批判者報復</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
           </div>
@@ -1876,15 +1873,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>撤回のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>撤回のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-elonjet-account-suspended-new-policy/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-elonjet-account-suspended-new-policy/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20221214">
       <div class="event-row">
         <div class="event-main">
@@ -1898,7 +1895,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
           </div>
@@ -1911,15 +1908,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-twitter-files-hunter-biden-release/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-twitter-files-hunter-biden-release/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20221202">
       <div class="event-row">
         <div class="event-main">
@@ -1933,7 +1930,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">根拠不明発言</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">根拠不明発言</span>
             
             
           </div>
@@ -1946,15 +1943,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-reinstates-banned-extremist-accounts/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-reinstates-banned-extremist-accounts/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20221119">
       <div class="event-row">
         <div class="event-main">
@@ -1968,10 +1965,10 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">陰謀論</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">陰謀論</span>
             
             
           </div>
@@ -1983,15 +1980,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-reinstates-trump-twitter-account-2022/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-reinstates-trump-twitter-account-2022/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20221119">
       <div class="event-row">
         <div class="event-main">
@@ -2005,7 +2002,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
           </div>
@@ -2018,15 +2015,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-twitter-blue-eli-lilly-impersonation/" style="--accent: #e2a855"
+    <a class="event" href="../../case/musk-x-twitter-blue-eli-lilly-impersonation/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20221110">
       <div class="event-row">
         <div class="event-main">
@@ -2040,7 +2037,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -2052,15 +2049,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>撤回のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>撤回のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-accessibility-team-layoffs/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-accessibility-team-layoffs/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20221104">
       <div class="event-row">
         <div class="event-main">
@@ -2074,7 +2071,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">障害者差別</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">障害者差別</span>
             
             
           </div>
@@ -2086,15 +2083,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-twitter-mass-layoffs-severance-lawsuit/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-twitter-mass-layoffs-severance-lawsuit/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20221104">
       <div class="event-row">
         <div class="event-main">
@@ -2108,7 +2105,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
           </div>
@@ -2121,15 +2118,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-csam-team-cuts/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-csam-team-cuts/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20221100">
       <div class="event-row">
         <div class="event-main">
@@ -2143,10 +2140,10 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">矛盾発言</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">矛盾発言</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -2158,15 +2155,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-x-trust-safety-layoffs-hate-speech-surge/" style="--accent: #e25555"
+    <a class="event" href="../../case/musk-x-trust-safety-layoffs-hate-speech-surge/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20221100">
       <div class="event-row">
         <div class="event-main">
@@ -2180,7 +2177,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">メタクソ化</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">メタクソ化</span>
             
             
           </div>
@@ -2192,15 +2189,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/musk-paul-pelosi-attack-conspiracy-tweet/" style="--accent: #e2a855"
+    <a class="event" href="../../case/musk-paul-pelosi-attack-conspiracy-tweet/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20221030">
       <div class="event-row">
         <div class="event-main">
@@ -2214,7 +2211,7 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             <span class="actor-tag-label">イーロン・マスク:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">根拠不明発言</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">根拠不明発言</span>
             
             
           </div>
@@ -2228,15 +2225,15 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>撤回のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>撤回のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/twitter-private-list-add-notification-bug-2019/" style="--accent: #e2a855"
+    <a class="event" href="../../case/twitter-private-list-add-notification-bug-2019/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20191213">
       <div class="event-row">
         <div class="event-main">
@@ -2248,10 +2245,10 @@ Twitterのシニアエンジニアマネージャーは「統計追跡目的の�
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">プライバシー侵害</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">プライバシー侵害</span>
             
             
             
@@ -2265,8 +2262,8 @@ Twitterは同月16日に「バグであり既に解決済み」とコメント�
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>撤回のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>撤回のみ
           </span>
         </div>
         
@@ -2318,7 +2315,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-13
+  最終更新: 2026-12-14
 </footer>
 
 

@@ -15,9 +15,9 @@
 </script>
 <title>神奈川県警 行動・事件 年表</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0f14">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f6f9">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
 <meta name="description" content="神奈川県警が行動主体となった事件の記録。35件を年表で掲載。">
 <link rel="canonical" href="https://rememberwhodidwhat.github.io/organization/kanagawa-prefectural-police/">
 <meta property="og:type" content="website">
@@ -31,31 +31,27 @@
 <meta name="twitter:description" content="神奈川県警が行動主体となった事件の記録。35件を年表で掲載。">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "神奈川県警", "url": "https://rememberwhodidwhat.github.io/organization/kanagawa-prefectural-police/"}</script>
 <style>
-  :root { color-scheme: dark; }
-:root[data-theme="light"] { color-scheme: light; }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) { color-scheme: light; }
+  /* 色の正本。値と使い分けは build/DESIGN.md を参照。
+   light-dark() の第1引数がライト、第2引数がダーク。 */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; }
 }
-  :root {
-    --bg:             light-dark(#0f0f14, #f6f6f9);
-    --surface:        light-dark(#1a1a24, #ffffff);
-    --surface-hover:  light-dark(#20202e, #ececf2);
-    --border:         light-dark(#2a2a3a, #dcdce6);
-    --border-hover:   light-dark(#4a4a6a, #b8b8cc);
-    --text:           light-dark(#e8e8f0, #1c1c26);
-    --text-strong:    light-dark(#ffffff, #0a0a12);
-    --text-dim:       light-dark(#aaaabc, #46465a);
-    --muted:          light-dark(#888899, #6b6b80);
-    --overlay:        light-dark(rgba(255,255,255,0.05), rgba(10,10,20,0.05));
-    --overlay-strong: light-dark(rgba(255,255,255,0.12), rgba(10,10,20,0.1));
-    --header-tint:    light-dark(#000a18, #e8f1fc);
-  }
-
+:root {
+  --paper:     light-dark(#FFFFFF, #141414);
+  --ink:       light-dark(#141414, #EDEDED);
+  --ink-muted: light-dark(#5C5C5C, #A3A3A3);
+  --rule:      light-dark(#D9D9D9, #333333);
+  --wash:      light-dark(#F2F2F2, #1F1F1F);
+  --shu:       #E8380D;
+  --shu-text:  light-dark(#C42D0A, #F2643F);
+}
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
   body {
-    background: var(--bg);
-    color: var(--text);
+    background: var(--paper);
+    color: var(--ink);
     font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
     line-height: 1.6;
     min-height: 100vh;
@@ -65,8 +61,8 @@
 
   header {
     padding: 48px 40px 32px;
-    border-bottom: 1px solid var(--border);
-    background: linear-gradient(135deg, var(--header-tint) 0%, var(--bg) 100%);
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper);
   }
 
   .header-nav {
@@ -74,45 +70,45 @@
     gap: 16px;
     flex-wrap: wrap;
     font-size: 0.78rem;
-    color: var(--muted);
+    color: var(--ink-muted);
     margin-bottom: 16px;
   }
-  .header-nav a:hover { color: var(--text); }
-  .header-nav .sep { color: var(--border); }
+  .header-nav a:hover { color: var(--ink); }
+  .header-nav .sep { color: var(--rule); }
 
-  header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.04em; color: var(--text-strong); }
-  header h1 .subtitle { color: var(--muted); font-weight: 400; }
-  header .meta { margin-top: 8px; color: var(--muted); font-size: 0.85rem; }
+  header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.04em; color: var(--ink); }
+  header h1 .subtitle { color: var(--ink-muted); font-weight: 400; }
+  header .meta { margin-top: 8px; color: var(--ink-muted); font-size: 0.85rem; }
 
   .share-buttons { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
   footer .share-buttons { justify-content: center; margin-top: 0; margin-bottom: 14px; }
-  .share-label { font-size: 0.8rem; color: var(--muted); margin-right: 4px; }
+  .share-label { font-size: 0.8rem; color: var(--ink-muted); margin-right: 4px; }
   .share-btn {
     display: inline-flex; align-items: center; justify-content: center;
-    width: 40px; height: 40px; border-radius: 9px;
-    background: var(--overlay); border: 1px solid var(--border);
+    width: 40px; height: 40px; border-radius: 3px;
+    background: var(--wash); border: 1px solid var(--rule);
     cursor: pointer; text-decoration: none;
     transition: background 0.15s, border-color 0.15s;
   }
   .share-btn svg { width: 20px; height: 20px; }
   .share-btn.share-x { color: #1d9bf0; }
   .share-btn.share-bluesky { color: #0085ff; }
-  .share-btn.share-threads { color: var(--text); }
+  .share-btn.share-threads { color: var(--ink); }
   .share-btn.share-line { color: #06c755; }
   .share-btn.share-facebook { color: #1877f2; }
   .share-btn.share-hatena { color: #00a4de; }
-  .share-btn.share-copy { color: var(--muted); }
+  .share-btn.share-copy { color: var(--ink-muted); }
   .share-btn.share-x:hover { background: rgba(29, 155, 240, 0.15); border-color: rgba(29, 155, 240, 0.4); }
   .share-btn.share-bluesky:hover { background: rgba(0, 133, 255, 0.15); border-color: rgba(0, 133, 255, 0.4); }
-  .share-btn.share-threads:hover { background: var(--overlay-strong); }
+  .share-btn.share-threads:hover { background: var(--wash); }
   .share-btn.share-line:hover { background: rgba(6, 199, 85, 0.15); border-color: rgba(6, 199, 85, 0.4); }
   .share-btn.share-facebook:hover { background: rgba(24, 119, 242, 0.15); border-color: rgba(24, 119, 242, 0.4); }
   .share-btn.share-hatena:hover { background: rgba(0, 164, 222, 0.15); border-color: rgba(0, 164, 222, 0.4); }
-  .share-btn.share-copy:hover { background: var(--overlay-strong); color: var(--text); }
+  .share-btn.share-copy:hover { background: var(--wash); color: var(--ink); }
   .share-btn.share-copy.copied { color: #55b07a; border-color: #55b07a; }
 
   .legend { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 0.75rem; color: var(--muted); }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 0.75rem; color: var(--ink-muted); }
   .legend-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
 
   main { padding: 40px; max-width: 860px; margin: 0 auto; }
@@ -120,42 +116,42 @@
   .timeline { position: relative; padding-left: 28px; }
   .timeline::before {
     content: ''; position: absolute; left: 6px; top: 10px; bottom: 10px;
-    width: 2px; background: var(--border);
+    width: 2px; background: var(--rule);
   }
 
   .event {
     display: block;
     position: relative; margin-bottom: 20px; padding: 14px 16px;
-    background: var(--surface); border: 1px solid var(--border);
-    border-left: 3px solid var(--accent, #555); border-radius: 6px; transition: background 0.15s;
+    background: var(--paper); border: 1px solid var(--rule);
+    border-left: 3px solid var(--accent, var(--ink-muted)); border-radius: 3px; transition: background 0.15s;
   }
-  .event:hover { background: var(--surface-hover); }
+  .event:hover { background: var(--wash); }
   .event::before {
     content: ''; position: absolute; left: -22px; top: 18px;
     width: 10px; height: 10px; border-radius: 50%;
-    background: var(--accent, #555); border: 2px solid var(--bg);
+    background: var(--accent, var(--ink-muted)); border: 2px solid var(--paper);
   }
 
   .event-row { display: flex; align-items: flex-start; gap: 14px; }
   .event-main { flex: 1; min-width: 0; }
   .event-title-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
-  .event-date { font-size: 0.7rem; font-weight: 700; color: var(--muted); white-space: nowrap; }
-  .event-title { font-size: 0.92rem; font-weight: 600; color: var(--text-strong); line-height: 1.4; }
+  .event-date { font-size: 0.7rem; font-weight: 700; color: var(--ink-muted); white-space: nowrap; }
+  .event-title { font-size: 0.92rem; font-weight: 600; color: var(--ink); line-height: 1.4; }
   .event-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-bottom: 6px; }
   .tag { display: inline-block; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.06em; padding: 2px 6px; border-radius: 3px; white-space: nowrap; }
-  .actor-tag-label { font-size: 0.68rem; color: var(--muted); margin-right: 2px; white-space: nowrap; }
-  .event-body { font-size: 0.82rem; color: var(--text-dim); line-height: 1.75; white-space: pre-line; }
+  .actor-tag-label { font-size: 0.68rem; color: var(--ink-muted); margin-right: 2px; white-space: nowrap; }
+  .event-body { font-size: 0.82rem; color: var(--ink-muted); line-height: 1.75; white-space: pre-line; }
   .event-status { flex-shrink: 0; }
   .status-badge {
     display: inline-flex; align-items: center; gap: 6px;
     font-size: 0.66rem; font-weight: 700; padding: 4px 11px;
-    border-radius: 999px; white-space: nowrap;
+    border-radius: 3px; white-space: nowrap;
   }
   .status-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
 
   
 
-  footer { margin-top: 60px; padding: 20px 40px; border-top: 1px solid var(--border); font-size: 0.72rem; color: var(--muted); text-align: center; }
+  footer { margin-top: 60px; padding: 20px 40px; border-top: 1px solid var(--rule); font-size: 0.72rem; color: var(--ink-muted); text-align: center; }
 </style>
 </head>
 <body>
@@ -175,21 +171,22 @@
     justify-content: center;
     width: 38px;
     height: 38px;
-    border-radius: 9px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    color: var(--text);
+    border-radius: 3px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    color: var(--ink);
     cursor: pointer;
     transition: background 0.15s, border-color 0.15s;
   }
-  .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+  .theme-toggle:hover { background: var(--wash); border-color: var(--ink-muted); }
   .theme-toggle svg { width: 18px; height: 18px; display: block; }
+  /* 押すと切り替わる先のモードのアイコンを出す（ライト表示中は月、ダーク表示中は太陽） */
   .theme-toggle .icon-sun { display: none; }
-  :root[data-theme="light"] .theme-toggle .icon-sun { display: block; }
-  :root[data-theme="light"] .theme-toggle .icon-moon { display: none; }
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) .theme-toggle .icon-sun { display: block; }
-    :root:not([data-theme="dark"]) .theme-toggle .icon-moon { display: none; }
+  :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+  :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
+    :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
   }
 </style>
 <script>
@@ -198,7 +195,7 @@
   if (!btn) return;
   btn.addEventListener('click', function () {
     var root = document.documentElement;
-    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     var next = current === 'light' ? 'dark' : 'light';
     root.dataset.theme = next;
     try { localStorage.setItem('theme', next); } catch (e) {}
@@ -220,79 +217,79 @@
   <div class="legend">
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>プライバシー侵害
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>プライバシー侵害
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>市民監視
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>市民監視
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>公文書偽装
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>公文書偽装
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>管理不行き届き
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>管理不行き届き
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>違法行為
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>違法行為
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>利権・癒着
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>利権・癒着
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>組織事故
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>組織事故
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>致死
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>致死
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>冤罪・誤認逮捕
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>冤罪・誤認逮捕
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>脅迫
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>脅迫
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>賭博
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>賭博
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>窃盗
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>窃盗
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>地位濫用
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>地位濫用
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>説明責任放棄
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>説明責任放棄
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>情報隠蔽
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>情報隠蔽
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>セクハラ
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>セクハラ
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>パワハラ
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>パワハラ
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>性的暴行
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>性的暴行
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>公費浪費
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>公費浪費
     </div>
     
   </div>
@@ -302,7 +299,7 @@
 <main>
   <div class="timeline">
     
-    <a class="event" href="../../case/kanagawa-police-expired-license-photo-collection/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-expired-license-photo-collection/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20261022">
       <div class="event-row">
         <div class="event-main">
@@ -314,10 +311,10 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">プライバシー侵害</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">プライバシー侵害</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">市民監視</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">市民監視</span>
             
             
             
@@ -330,15 +327,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>継続中
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>継続中
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-2nd-traffic-unit-false-tickets/" style="--accent: #55b07a"
+    <a class="event" href="../../case/kanagawa-police-2nd-traffic-unit-false-tickets/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20260220">
       <div class="event-row">
         <div class="event-main">
@@ -350,14 +347,14 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">公文書偽装</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">公文書偽装</span>
             
             
             
             <span class="actor-tag-label">和田薫:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -369,15 +366,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #55b07a 14%, transparent); color: #55b07a; border: 1px solid color-mix(in srgb, #55b07a 38%, transparent);">
-            <span class="status-dot" style="background: #55b07a"></span>謝罪・撤回済み
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪・撤回済み
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-kawasaki-leak-to-yakuza-2025/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-kawasaki-leak-to-yakuza-2025/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20251023">
       <div class="event-row">
         <div class="event-main">
@@ -389,17 +386,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">利権・癒着</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">利権・癒着</span>
             
             
             
             <span class="actor-tag-label">今村剛:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -411,15 +408,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-tsukui-expired-inspection-overlooked/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-tsukui-expired-inspection-overlooked/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250900">
       <div class="event-row">
         <div class="event-main">
@@ -431,14 +428,14 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
             
             <span class="actor-tag-label">和田薫:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -450,15 +447,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-kawasaki-escape-officer-asleep/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-kawasaki-escape-officer-asleep/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250524">
       <div class="event-row">
         <div class="event-main">
@@ -470,14 +467,14 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
             
             <span class="actor-tag-label">和田薫:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -489,15 +486,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-kawasaki-stalker-response-failure/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kanagawa-police-kawasaki-stalker-response-failure/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20250430">
       <div class="event-row">
         <div class="event-main">
@@ -509,23 +506,23 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">致死</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">致死</span>
             
             
             
             <span class="actor-tag-label">石崎弘志郎:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
             <span class="actor-tag-label">和田薫:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -537,15 +534,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-isezaki-thai-woman-false-arrest/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-isezaki-thai-woman-false-arrest/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250428">
       <div class="event-row">
         <div class="event-main">
@@ -557,14 +554,14 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">冤罪・誤認逮捕</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">冤罪・誤認逮捕</span>
             
             
             
             <span class="actor-tag-label">和田薫:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -576,15 +573,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/matsumoto-takayuki-coercion-with-yakuza/" style="--accent: #e25555"
+    <a class="event" href="../../case/matsumoto-takayuki-coercion-with-yakuza/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250400">
       <div class="event-row">
         <div class="event-main">
@@ -598,10 +595,10 @@
             <span class="actor-tag-label">松本享之:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">脅迫</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">脅迫</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">利権・癒着</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">利権・癒着</span>
             
             
           </div>
@@ -613,15 +610,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-tsukui-koban-gambling/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-tsukui-koban-gambling/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20250101">
       <div class="event-row">
         <div class="event-main">
@@ -633,14 +630,14 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">賭博</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">賭博</span>
             
             
             
             <span class="actor-tag-label">和田薫:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -652,15 +649,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-sagamihara-minami-theft-from-caller/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-sagamihara-minami-theft-from-caller/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20241100">
       <div class="event-row">
         <div class="event-main">
@@ -672,17 +669,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">窃盗</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">窃盗</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
             
             <span class="actor-tag-label">和田薫:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -694,15 +691,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-yokosuka-officer-7-million-fraud/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kanagawa-police-yokosuka-officer-7-million-fraud/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20240524">
       <div class="event-row">
         <div class="event-main">
@@ -714,17 +711,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
             
             <span class="actor-tag-label">直江利克:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -736,15 +733,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-hiratsuka-false-arrest-stimulant/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kanagawa-police-hiratsuka-false-arrest-stimulant/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20240200">
       <div class="event-row">
         <div class="event-main">
@@ -756,17 +753,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">冤罪・誤認逮捕</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">冤罪・誤認逮捕</span>
             
             
             
             <span class="actor-tag-label">直江利克:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -778,15 +775,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-seized-dogs-cats-missing/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-seized-dogs-cats-missing/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20240118">
       <div class="event-row">
         <div class="event-main">
@@ -798,10 +795,10 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">説明責任放棄</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">説明責任放棄</span>
             
             
             
@@ -814,15 +811,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/ueno-jun-license-plate-leak/" style="--accent: #e25555"
+    <a class="event" href="../../case/ueno-jun-license-plate-leak/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20220600">
       <div class="event-row">
         <div class="event-main">
@@ -836,10 +833,10 @@
             <span class="actor-tag-label">上野潤:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">プライバシー侵害</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">プライバシー侵害</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
           </div>
@@ -851,15 +848,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-ofuna-officer-defrauded-suspects/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-ofuna-officer-defrauded-suspects/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20210617">
       <div class="event-row">
         <div class="event-main">
@@ -871,17 +868,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">地位濫用</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">地位濫用</span>
             
             
             
             <span class="actor-tag-label">山本仁:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -893,15 +890,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/takahashi-kazuhiro-license-plate-leak-to-yakuza/" style="--accent: #e25555"
+    <a class="event" href="../../case/takahashi-kazuhiro-license-plate-leak-to-yakuza/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20210525">
       <div class="event-row">
         <div class="event-main">
@@ -915,13 +912,13 @@
             <span class="actor-tag-label">高橋一大:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">プライバシー侵害</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">プライバシー侵害</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">利権・癒着</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">利権・癒着</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
           </div>
@@ -933,15 +930,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-kagacho-protection-death/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-kagacho-protection-death/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20200219">
       <div class="event-row">
         <div class="event-main">
@@ -953,17 +950,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">致死</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">致死</span>
             
             
             
             <span class="actor-tag-label">大賀真一:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -975,15 +972,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-traffic-accident-false-statements-44/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kanagawa-police-traffic-accident-false-statements-44/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20200214">
       <div class="event-row">
         <div class="event-main">
@@ -995,7 +992,7 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">公文書偽装</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">公文書偽装</span>
             
             
             
@@ -1008,15 +1005,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-2nd-investigation-leak-to-yakuza-2020/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-2nd-investigation-leak-to-yakuza-2020/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20200100">
       <div class="event-row">
         <div class="event-main">
@@ -1028,10 +1025,10 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">利権・癒着</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">利権・癒着</span>
             
             
             
@@ -1044,15 +1041,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kaburagi-noriya-fraud-receiver/" style="--accent: #e25555"
+    <a class="event" href="../../case/kaburagi-noriya-fraud-receiver/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20191007">
       <div class="event-row">
         <div class="event-main">
@@ -1066,7 +1063,7 @@
             <span class="actor-tag-label">蕪木紀哉:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">窃盗</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">窃盗</span>
             
             
           </div>
@@ -1078,15 +1075,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-ebina-koban-restraint-death/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-ebina-koban-restraint-death/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20190407">
       <div class="event-row">
         <div class="event-main">
@@ -1098,17 +1095,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">致死</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">致死</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
             
             <span class="actor-tag-label">古谷洋一:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -1120,15 +1117,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kato-satoshi-body-transport-bribery/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kato-satoshi-body-transport-bribery/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20190310">
       <div class="event-row">
         <div class="event-main">
@@ -1142,19 +1139,19 @@
             <span class="actor-tag-label">加藤聖:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">利権・癒着</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">利権・癒着</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
             <span class="actor-tag-label">河合博貴:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">利権・癒着</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">利権・癒着</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
           </div>
@@ -1166,15 +1163,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-kawasaki-false-search-warrant-report/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kanagawa-police-kawasaki-false-search-warrant-report/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20180400">
       <div class="event-row">
         <div class="event-main">
@@ -1186,14 +1183,14 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">公文書偽装</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">公文書偽装</span>
             
             
             
             <span class="actor-tag-label">斉藤実:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -1205,15 +1202,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-coinhive-case/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-coinhive-case/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20180300">
       <div class="event-row">
         <div class="event-main">
@@ -1225,14 +1222,14 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">冤罪・誤認逮捕</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">冤罪・誤認逮捕</span>
             
             
             
             <span class="actor-tag-label">斉藤実:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -1244,15 +1241,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-fujisawa-drunk-accident-concealed/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-fujisawa-drunk-accident-concealed/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20140108">
       <div class="event-row">
         <div class="event-main">
@@ -1264,17 +1261,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">公文書偽装</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">公文書偽装</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">情報隠蔽</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">情報隠蔽</span>
             
             
             
             <span class="actor-tag-label">石川正一郎:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -1286,15 +1283,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-isezaki-106-cases-neglected/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kanagawa-police-isezaki-106-cases-neglected/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20130322">
       <div class="event-row">
         <div class="event-main">
@@ -1306,7 +1303,7 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">組織事故</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
             
             
             
@@ -1319,15 +1316,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-pc-remote-control-false-arrest/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kanagawa-police-pc-remote-control-false-arrest/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20120701">
       <div class="event-row">
         <div class="event-main">
@@ -1339,14 +1336,14 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">冤罪・誤認逮捕</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">冤罪・誤認逮捕</span>
             
             
             
             <span class="actor-tag-label">久我英一:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -1358,15 +1355,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/mori-katsunobu-arakawa-yoshikazu-yamato-police-harassment/" style="--accent: #e25555"
+    <a class="event" href="../../case/mori-katsunobu-arakawa-yoshikazu-yamato-police-harassment/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20120311">
       <div class="event-row">
         <div class="event-main">
@@ -1380,19 +1377,19 @@
             <span class="actor-tag-label">荒川好和:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">セクハラ</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">セクハラ</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">パワハラ</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">パワハラ</span>
             
             
             <span class="actor-tag-label">森克演:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">性的暴行</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">性的暴行</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">パワハラ</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">パワハラ</span>
             
             
           </div>
@@ -1404,15 +1401,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/nakata-masahiko-fabricated-bicycle-theft-arrest/" style="--accent: #e25555"
+    <a class="event" href="../../case/nakata-masahiko-fabricated-bicycle-theft-arrest/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20110900">
       <div class="event-row">
         <div class="event-main">
@@ -1426,10 +1423,10 @@
             <span class="actor-tag-label">仲田正彦:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">公文書偽装</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">公文書偽装</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">窃盗</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">窃盗</span>
             
             
           </div>
@@ -1441,15 +1438,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-zushi-stalker-address-read-aloud/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-zushi-stalker-address-read-aloud/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20110600">
       <div class="event-row">
         <div class="event-main">
@@ -1461,17 +1458,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">プライバシー侵害</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">プライバシー侵害</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">致死</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">致死</span>
             
             
             
             <span class="actor-tag-label">久我英一:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -1483,15 +1480,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-slush-fund-1-14-billion/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kanagawa-police-slush-fund-1-14-billion/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20101227">
       <div class="event-row">
         <div class="event-main">
@@ -1503,17 +1500,17 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">公費浪費</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">公費浪費</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">公文書偽装</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">公文書偽装</span>
             
             
             
             <span class="actor-tag-label">田端智明:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -1525,15 +1522,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/yoshida-sumio-shinsekai-harboring/" style="--accent: #e25555"
+    <a class="event" href="../../case/yoshida-sumio-shinsekai-harboring/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="20100818">
       <div class="event-row">
         <div class="event-main">
@@ -1547,7 +1544,7 @@
             <span class="actor-tag-label">吉田澄雄:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
           </div>
@@ -1559,15 +1556,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/shimizu-iwao-atsugi-police-forced-overtime/" style="--accent: #e2a855"
+    <a class="event" href="../../case/shimizu-iwao-atsugi-police-forced-overtime/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20100400">
       <div class="event-row">
         <div class="event-main">
@@ -1581,7 +1578,7 @@
             <span class="actor-tag-label">清水岩雄:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">パワハラ</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">パワハラ</span>
             
             
           </div>
@@ -1593,15 +1590,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>釈明のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/watanabe-senro-kanagawa-police-stimulant-coverup/" style="--accent: #e2a855"
+    <a class="event" href="../../case/watanabe-senro-kanagawa-police-stimulant-coverup/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="19961213">
       <div class="event-row">
         <div class="event-main">
@@ -1615,10 +1612,10 @@
             <span class="actor-tag-label">渡辺泉郎:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">情報隠蔽</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">情報隠蔽</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
           </div>
@@ -1630,15 +1627,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>謝罪のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/kanagawa-police-ogata-yasuo-wiretapping/" style="--accent: #e25555"
+    <a class="event" href="../../case/kanagawa-police-ogata-yasuo-wiretapping/" style="--accent: var(--shu-text)"
        data-buzz="0" data-sort-key="19850600">
       <div class="event-row">
         <div class="event-main">
@@ -1650,23 +1647,23 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">市民監視</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">市民監視</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">プライバシー侵害</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">プライバシー侵害</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">違法行為</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">違法行為</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">情報隠蔽</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">情報隠蔽</span>
             
             
             
             <span class="actor-tag-label">中山好雄:</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">管理不行き届き</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">管理不行き届き</span>
             
             
           </div>
@@ -1678,8 +1675,8 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e25555 14%, transparent); color: #e25555; border: 1px solid color-mix(in srgb, #e25555 38%, transparent);">
-            <span class="status-dot" style="background: #e25555"></span>未解決
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
           </span>
         </div>
         
@@ -1731,7 +1728,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-13
+  最終更新: 2026-12-14
 </footer>
 
 
