@@ -146,24 +146,6 @@
   .share-btn.share-copy:hover { background: var(--wash); color: var(--ink); }
   .share-btn.share-copy.copied { color: #55b07a; border-color: #55b07a; }
 
-  .rss-link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    flex-shrink: 0;
-    border-radius: 3px;
-    background: var(--paper);
-    border: 1px solid var(--rule);
-    color: var(--ink);
-    transition: background 0.15s;
-  }
-
-  .rss-link:hover { background: var(--wash); }
-
-  .rss-link svg { width: 20px; height: 20px; }
-
   .hero .tagline {
     font-size: 1rem;
     color: var(--ink-muted);
@@ -742,6 +724,14 @@
 <p>金銭的援助で社会を良くしたいなら、例えば<a href="https://www.msf.or.jp/">国境なき医師団</a>に寄付すると良いと思います。現在はこのサイトの運営への寄付は受けつけておりません。</p>
 <h2>〇〇について言及されてない、やりなおし！</h2>
 <p>現状では全く情報整理が足りていないですよね。自覚しています。編集者に連絡したい場合は<a href="https://github.com/rememberwhodidwhat/rememberwhodidwhat.github.io/issues">GitHubのissue</a>にてどうぞ。</p>
+<h2>SNSとかやってないんですか？</h2>
+<p>やってます！新しく追加した事件や「〇年前の今日」の事件を投稿しています。</p>
+<ul>
+<li><a href="https://bsky.app/profile/rememberwhodidw.bsky.social">Bluesky</a></li>
+<li><a href="https://x.com/rememberwhodidw">X (旧Twitter)</a></li>
+<li><a href="https://mstdn.jp/@rememberwhodidwhat">Mastodon</a></li>
+</ul>
+<p>サイトの更新情報は<a href="https://rememberwhodidwhat.github.io/rss.xml">RSSフィード</a>からも取得できます。</p>
 </div>
 
 <footer>
@@ -787,11 +777,6 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-    
-    <a class="rss-link" href="rss.xml" title="RSSフィード" aria-label="RSSフィード">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1" fill="currentColor"></circle></svg>
-    </a>
-    
   </div>
   最終更新: 2026-12-14
 </footer>
