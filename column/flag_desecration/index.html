@@ -15,34 +15,34 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0f14">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f6f9">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
 <title>廃棄困難な国旗損壊罪チラシ | 誰が何をしたか覚えていよう</title>
 <meta name="description" content="2026年に可決された「国旗の損壊等の処罰に関する法律」について、配布用に作成したチラシです。Web版では関連する事件・出典へのリンクがあります。">
 <style>
-  :root { color-scheme: dark; }
-:root[data-theme="light"] { color-scheme: light; }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) { color-scheme: light; }
+  /* 色の正本。値と使い分けは build/DESIGN.md を参照。
+   light-dark() の第1引数がライト、第2引数がダーク。 */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; }
+}
+:root {
+  --paper:     light-dark(#FFFFFF, #141414);
+  --ink:       light-dark(#141414, #EDEDED);
+  --ink-muted: light-dark(#5C5C5C, #A3A3A3);
+  --rule:      light-dark(#D9D9D9, #333333);
+  --wash:      light-dark(#F2F2F2, #1F1F1F);
+  --shu:       #E8380D;
+  --shu-text:  light-dark(#C42D0A, #F2643F);
 }
   :root {
-    --bg:             light-dark(#0f0f14, #f6f6f9);
-    --surface:        light-dark(#1a1a24, #ffffff);
-    --surface-hover:  light-dark(#20202e, #ececf2);
-    --border:         light-dark(#2a2a3a, #dcdce6);
-    --text:           light-dark(#e8e8f0, #1c1c26);
-    --text-strong:    light-dark(#ffffff, #0a0a12);
-    --muted:          light-dark(#888899, #6b6b80);
-    --overlay:        light-dark(rgba(255,255,255,0.05), rgba(10,10,20,0.05));
-    --overlay-strong: light-dark(rgba(255,255,255,0.12), rgba(10,10,20,0.1));
-    --link:           light-dark(#6ab0f5, #1868c9);
-    --header-tint:    light-dark(#0a0014, #f1e9fb);
-    --accent: #d00;
+    --accent: var(--shu);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--bg); color: var(--text); font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; line-height: 1.7; }
+  body { background: var(--paper); color: var(--ink); font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; line-height: 1.7; }
   a { color: inherit; }
-  a.link { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+  a.link { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
   a.link:hover { opacity: 0.8; }
   /* .rb-wrap/.rb-baseはdisplay:inline-blockなので、祖先のa.linkが引く下線が
      ルビ付き文字の部分だけ描画されない（atomic inline boxは祖先のtext-decorationが
@@ -50,13 +50,13 @@
      (.rb-rt)には下線を引かない。 */
   a.link .rb-wrap, a.link .rb-base { text-decoration: inherit; }
   a.link .rb-rt { text-decoration: none; }
-  header { padding: 40px 40px 32px; border-bottom: 1px solid var(--border); border-left: 4px solid var(--accent); background: linear-gradient(135deg, var(--header-tint) 0%, var(--bg) 100%); }
-  .header-nav { font-size: 0.78rem; color: var(--muted); margin-bottom: 16px; }
-  .header-nav a:hover { color: var(--text); }
-  header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.04em; color: var(--text-strong); line-height: 1.4; margin-bottom: 8px; }
-  header p.lead { font-size: 0.88rem; color: var(--muted); max-width: 640px; }
+  header { padding: 40px 40px 32px; border-bottom: 1px solid var(--rule); border-left: 4px solid var(--accent); background: var(--paper); }
+  .header-nav { font-size: 0.78rem; color: var(--ink-muted); margin-bottom: 16px; }
+  .header-nav a:hover { color: var(--ink); }
+  header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.04em; color: var(--ink); line-height: 1.4; margin-bottom: 8px; }
+  header p.lead { font-size: 0.88rem; color: var(--ink-muted); max-width: 640px; }
   main { max-width: 1100px; margin: 0 auto; padding: 40px 40px 60px; }
-  .section-label { font-size: 1.2rem; font-weight: 700; color: var(--text-strong); margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  .section-label { font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
 
   /* ── チラシ本体: PDFと同一構造・同一デザインをコンテナクエリ単位で比例縮小して再現 ── */
   .flyer-sheet { container-type: inline-size; width: 100%; margin: 0 auto 20px; }
@@ -129,43 +129,43 @@
   .frame a.link { color: #1868c9; text-decoration: underline; text-underline-offset: 0.15em; }
 
   .section-body { margin-bottom: 48px; }
-  .section-body p { font-size: 0.88rem; color: var(--text); line-height: 1.85; margin-bottom: 12px; }
+  .section-body p { font-size: 0.88rem; color: var(--ink); line-height: 1.85; margin-bottom: 12px; }
   .section-body figure.column-image { margin: 16px 0; }
-  .section-body figure.column-image img { display: block; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); }
+  .section-body figure.column-image img { display: block; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--rule); }
   .actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-  .btn { display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; font-weight: 600; padding: 10px 18px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); text-decoration: none; color: var(--text); transition: background 0.15s, border-color 0.15s; }
-  .btn:hover { background: var(--surface-hover); border-color: var(--accent); }
-  .btn.primary { background: color-mix(in srgb, var(--accent) 18%, var(--surface)); border-color: color-mix(in srgb, var(--accent) 50%, transparent); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; font-weight: 600; padding: 10px 18px; border-radius: 8px; border: 1px solid var(--rule); background: var(--paper); text-decoration: none; color: var(--ink); transition: background 0.15s, border-color 0.15s; }
+  .btn:hover { background: var(--wash); border-color: var(--accent); }
+  .btn.primary { background: color-mix(in srgb, var(--accent) 18%, var(--paper)); border-color: color-mix(in srgb, var(--accent) 50%, transparent); }
   .case-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
-  .case-card { display: block; padding: 14px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; text-decoration: none; transition: background 0.15s, border-color 0.15s; }
-  .case-card:hover { background: var(--surface-hover); border-color: var(--accent); }
-  .case-date { font-size: 0.68rem; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
-  .case-title { font-size: 0.85rem; font-weight: 600; color: var(--text-strong); line-height: 1.5; }
-  footer { padding: 24px 20px; border-top: 1px solid var(--border); font-size: 0.72rem; color: var(--muted); text-align: center; }
+  .case-card { display: block; padding: 14px 16px; background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; text-decoration: none; transition: background 0.15s, border-color 0.15s; }
+  .case-card:hover { background: var(--wash); border-color: var(--accent); }
+  .case-date { font-size: 0.68rem; font-weight: 700; color: var(--ink-muted); margin-bottom: 4px; }
+  .case-title { font-size: 0.85rem; font-weight: 600; color: var(--ink); line-height: 1.5; }
+  footer { padding: 24px 20px; border-top: 1px solid var(--rule); font-size: 0.72rem; color: var(--ink-muted); text-align: center; }
   .share-buttons { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 14px; }
-  .share-label { font-size: 0.8rem; color: var(--muted); margin-right: 4px; }
+  .share-label { font-size: 0.8rem; color: var(--ink-muted); margin-right: 4px; }
   .share-btn {
     display: inline-flex; align-items: center; justify-content: center;
     width: 40px; height: 40px; border-radius: 9px;
-    background: var(--overlay); border: 1px solid var(--border);
+    background: var(--wash); border: 1px solid var(--rule);
     cursor: pointer; text-decoration: none;
     transition: background 0.15s, border-color 0.15s;
   }
   .share-btn svg { width: 20px; height: 20px; }
   .share-btn.share-x { color: #1d9bf0; }
   .share-btn.share-bluesky { color: #0085ff; }
-  .share-btn.share-threads { color: var(--text); }
+  .share-btn.share-threads { color: var(--ink); }
   .share-btn.share-line { color: #06c755; }
   .share-btn.share-facebook { color: #1877f2; }
   .share-btn.share-hatena { color: #00a4de; }
-  .share-btn.share-copy { color: var(--muted); }
+  .share-btn.share-copy { color: var(--ink-muted); }
   .share-btn.share-x:hover { background: rgba(29, 155, 240, 0.15); border-color: rgba(29, 155, 240, 0.4); }
   .share-btn.share-bluesky:hover { background: rgba(0, 133, 255, 0.15); border-color: rgba(0, 133, 255, 0.4); }
-  .share-btn.share-threads:hover { background: var(--overlay-strong); }
+  .share-btn.share-threads:hover { background: var(--wash); }
   .share-btn.share-line:hover { background: rgba(6, 199, 85, 0.15); border-color: rgba(6, 199, 85, 0.4); }
   .share-btn.share-facebook:hover { background: rgba(24, 119, 242, 0.15); border-color: rgba(24, 119, 242, 0.4); }
   .share-btn.share-hatena:hover { background: rgba(0, 164, 222, 0.15); border-color: rgba(0, 164, 222, 0.4); }
-  .share-btn.share-copy:hover { background: var(--overlay-strong); color: var(--text); }
+  .share-btn.share-copy:hover { background: var(--wash); color: var(--ink); }
   .share-btn.share-copy.copied { color: #55b07a; border-color: #55b07a; }
 </style>
 </head>
@@ -186,21 +186,22 @@
     justify-content: center;
     width: 38px;
     height: 38px;
-    border-radius: 9px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    color: var(--text);
+    border-radius: 3px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    color: var(--ink);
     cursor: pointer;
     transition: background 0.15s, border-color 0.15s;
   }
-  .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+  .theme-toggle:hover { background: var(--wash); border-color: var(--ink-muted); }
   .theme-toggle svg { width: 18px; height: 18px; display: block; }
+  /* 押すと切り替わる先のモードのアイコンを出す（ライト表示中は月、ダーク表示中は太陽） */
   .theme-toggle .icon-sun { display: none; }
-  :root[data-theme="light"] .theme-toggle .icon-sun { display: block; }
-  :root[data-theme="light"] .theme-toggle .icon-moon { display: none; }
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) .theme-toggle .icon-sun { display: block; }
-    :root:not([data-theme="dark"]) .theme-toggle .icon-moon { display: none; }
+  :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+  :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
+    :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
   }
 </style>
 <script>
@@ -209,7 +210,7 @@
   if (!btn) return;
   btn.addEventListener('click', function () {
     var root = document.documentElement;
-    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     var next = current === 'light' ? 'dark' : 'light';
     root.dataset.theme = next;
     try { localStorage.setItem('theme', next); } catch (e) {}
@@ -628,7 +629,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-13
+  最終更新: 2026-12-14
 </footer>
 
 </body>
