@@ -6,7 +6,7 @@
   <atom:link href="https://rememberwhodidwhat.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>政治家・団体の言動・事件を出典付きで記録するサイトの更新情報</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 14 Dec 2026 16:45:42 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 16:56:22 +0900</lastBuildDate>
   <item>
     <title>菅義偉が辺野古新基地建設について県民の反対を顧みず「粛々と進める」と繰り返した</title>
     <link>https://rememberwhodidwhat.github.io/case/suga-yoshihide-henoko-shukushuku/</link>
@@ -62,6 +62,15 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
     <description>アパグループ代表の元谷外志雄は、「南京虐殺事件が中国側のでっちあげであり、存在しなかったことは明らか」などと書いた自著の『理論近現代史学』シリーズをアパホテルの客室に置いていた。2017年1月15日に宿泊客が中国のSNS「微博（ウェイボー）」にその内容を紹介する動画を投稿して批判が広がると、アパグループは17日、公式サイトで「本書籍を客室から撤去することは考えておりません」「一方的な圧力によって主張を撤回するようなことは許されてはならない」とする見解を発表し、南京大虐殺の存在を否定する記述を1300字以上引用した。（発生日: 2017年1月17日）</description>
     <category>歴史認識欠如</category>
+  </item>
+  <item>
+    <title>SUBARU（当時は富士重工業）が米海兵隊オスプレイの定期機体整備を受注した</title>
+    <link>https://rememberwhodidwhat.github.io/case/subaru-osprey-maintenance-contract/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/subaru-osprey-maintenance-contract/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    <description>米軍普天間飛行場に配備されている米海兵隊MV-22オスプレイの定期機体整備企業を選ぶ米軍の入札で、陸上自衛隊木更津駐屯地での整備を提案した富士重工業（2017年にSUBARUに社名変更）が2015年10月30日に整備企業に決まった。防衛省は同駐屯地の格納庫を同社に貸し付け、陸自に導入するオスプレイも同駐屯地で整備して、日米のオスプレイを共通で整備する基盤を作る方針を示した。
+SUBARUは2017年2月に米海兵隊機の定期整備を始め、2021年6月の入札でも引き続き整備企業に選ばれた。（発生日: 2015年10月30日）</description>
+    <category>軍需参入</category>
   </item>
   <item>
     <title>DHCテレビジョンが「ニュース女子」で沖縄の高江ヘリパッド反対運動をテロリストに例え辛淑玉を「黒幕」とするデマを放送した</title>
@@ -968,18 +977,6 @@ CLPと福山氏は1月6日に資金提供を認め、福山氏は「番組内容
     <category>家父長制肯定</category>
     <category>女性差別</category>
     <category>被害</category>
-  </item>
-  <item>
-    <title>馳浩（石川県知事）が講演で東京五輪招致の際に安倍晋三から「官房機密費もある」と言われIOC委員に1冊20万円のアルバムを贈ったと述べた</title>
-    <link>https://rememberwhodidwhat.github.io/case/hase-hiroshi-kimitsuhi-album/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/hase-hiroshi-kimitsuhi-album/</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
-    <description>元自民党衆院議員の馳浩石川県知事は2023年11月17日、都内の講演で、東京五輪の招致活動を担っていた当時、安倍晋三首相から「金はいくらでも出す、官房機密費もあるから」と言われ、IOC委員105人全員に1冊20万円のアルバムを作って贈ったと述べた。IOCの倫理規定は五輪関係者への贈り物を禁じている。
-馳は翌日、「事実誤認もある発言だった」として発言を全面的に撤回したが、どこが誤りだったのかは説明しなかった。馳の2013年のブログには、菅義偉官房長官に招致本部の活動方針を報告した際の記述として「想い出アルバム作戦」が書かれており、講演の内容と符合する。
-11月21日の衆院予算委員会で、立憲民主党の本庄知史は「何をどう撤回するのか、一切の説明がありません」として、馳を参考人として招致するよう求めた。（発生日: 2023年11月17日）</description>
-    <category>公費浪費</category>
-    <category>説明責任放棄</category>
-    <category>民主主義擁護</category>
   </item>
 </channel>
 </rss>
