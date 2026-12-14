@@ -15,9 +15,9 @@
 </script>
 <title>西田昌司 行動・発言 年表</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0f14">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f6f9">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
 <meta name="description" content="西田昌司が行動主体となった事件・発言の記録。3件を年表で掲載。">
 <link rel="canonical" href="https://rememberwhodidwhat.github.io/people/nishida-shoji/">
 <meta property="og:type" content="profile">
@@ -31,31 +31,27 @@
 <meta name="twitter:description" content="西田昌司が行動主体となった事件・発言の記録。3件を年表で掲載。">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "西田昌司", "url": "https://rememberwhodidwhat.github.io/people/nishida-shoji/"}</script>
 <style>
-  :root { color-scheme: dark; }
-:root[data-theme="light"] { color-scheme: light; }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) { color-scheme: light; }
+  /* 色の正本。値と使い分けは build/DESIGN.md を参照。
+   light-dark() の第1引数がライト、第2引数がダーク。 */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; }
 }
-  :root {
-    --bg:             light-dark(#0f0f14, #f6f6f9);
-    --surface:        light-dark(#1a1a24, #ffffff);
-    --surface-hover:  light-dark(#20202e, #ececf2);
-    --border:         light-dark(#2a2a3a, #dcdce6);
-    --border-hover:   light-dark(#4a4a6a, #b8b8cc);
-    --text:           light-dark(#e8e8f0, #1c1c26);
-    --text-strong:    light-dark(#ffffff, #0a0a12);
-    --text-dim:       light-dark(#aaaabc, #46465a);
-    --muted:          light-dark(#888899, #6b6b80);
-    --overlay:        light-dark(rgba(255,255,255,0.05), rgba(10,10,20,0.05));
-    --overlay-strong: light-dark(rgba(255,255,255,0.12), rgba(10,10,20,0.1));
-    --header-tint:    light-dark(#0a0018, #f1e9fb);
-  }
-
+:root {
+  --paper:     light-dark(#FFFFFF, #141414);
+  --ink:       light-dark(#141414, #EDEDED);
+  --ink-muted: light-dark(#5C5C5C, #A3A3A3);
+  --rule:      light-dark(#D9D9D9, #333333);
+  --wash:      light-dark(#F2F2F2, #1F1F1F);
+  --shu:       #E8380D;
+  --shu-text:  light-dark(#C42D0A, #F2643F);
+}
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
   body {
-    background: var(--bg);
-    color: var(--text);
+    background: var(--paper);
+    color: var(--ink);
     font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
     line-height: 1.6;
     min-height: 100vh;
@@ -67,8 +63,8 @@
   header {
     position: relative;
     padding: 48px 40px 32px;
-    border-bottom: 1px solid var(--border);
-    background: linear-gradient(135deg, var(--header-tint) 0%, var(--bg) 100%);
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper);
   }
 
   .obsidian-link {
@@ -76,69 +72,69 @@
     top: 66px;
     right: 24px;
     font-size: 0.72rem;
-    color: var(--muted);
+    color: var(--ink-muted);
     padding: 5px 12px;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    background: var(--paper);
     white-space: nowrap;
   }
-  .obsidian-link:hover { color: var(--text); border-color: var(--accent); }
+  .obsidian-link:hover { color: var(--ink); border-color: var(--accent); }
 
   .header-nav {
     display: flex;
     gap: 16px;
     flex-wrap: wrap;
     font-size: 0.78rem;
-    color: var(--muted);
+    color: var(--ink-muted);
     margin-bottom: 16px;
   }
-  .header-nav a:hover { color: var(--text); }
-  .header-nav .sep { color: var(--border); }
+  .header-nav a:hover { color: var(--ink); }
+  .header-nav .sep { color: var(--rule); }
 
   header h1 {
     font-size: 2rem;
     font-weight: 700;
     letter-spacing: 0.04em;
-    color: var(--text-strong);
+    color: var(--ink);
   }
 
   header h1 .subtitle {
-    color: var(--muted);
+    color: var(--ink-muted);
     font-weight: 400;
   }
 
   header .meta {
     margin-top: 8px;
-    color: var(--muted);
+    color: var(--ink-muted);
     font-size: 0.85rem;
   }
 
   .share-buttons { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
   footer .share-buttons { justify-content: center; margin-top: 0; margin-bottom: 14px; }
-  .share-label { font-size: 0.8rem; color: var(--muted); margin-right: 4px; }
+  .share-label { font-size: 0.8rem; color: var(--ink-muted); margin-right: 4px; }
   .share-btn {
     display: inline-flex; align-items: center; justify-content: center;
-    width: 40px; height: 40px; border-radius: 9px;
-    background: var(--overlay); border: 1px solid var(--border);
+    width: 40px; height: 40px; border-radius: 3px;
+    background: var(--wash); border: 1px solid var(--rule);
     cursor: pointer; text-decoration: none;
     transition: background 0.15s, border-color 0.15s;
   }
   .share-btn svg { width: 20px; height: 20px; }
   .share-btn.share-x { color: #1d9bf0; }
   .share-btn.share-bluesky { color: #0085ff; }
-  .share-btn.share-threads { color: var(--text); }
+  .share-btn.share-threads { color: var(--ink); }
   .share-btn.share-line { color: #06c755; }
   .share-btn.share-facebook { color: #1877f2; }
   .share-btn.share-hatena { color: #00a4de; }
-  .share-btn.share-copy { color: var(--muted); }
+  .share-btn.share-copy { color: var(--ink-muted); }
   .share-btn.share-x:hover { background: rgba(29, 155, 240, 0.15); border-color: rgba(29, 155, 240, 0.4); }
   .share-btn.share-bluesky:hover { background: rgba(0, 133, 255, 0.15); border-color: rgba(0, 133, 255, 0.4); }
-  .share-btn.share-threads:hover { background: var(--overlay-strong); }
+  .share-btn.share-threads:hover { background: var(--wash); }
   .share-btn.share-line:hover { background: rgba(6, 199, 85, 0.15); border-color: rgba(6, 199, 85, 0.4); }
   .share-btn.share-facebook:hover { background: rgba(24, 119, 242, 0.15); border-color: rgba(24, 119, 242, 0.4); }
   .share-btn.share-hatena:hover { background: rgba(0, 164, 222, 0.15); border-color: rgba(0, 164, 222, 0.4); }
-  .share-btn.share-copy:hover { background: var(--overlay-strong); color: var(--text); }
+  .share-btn.share-copy:hover { background: var(--wash); color: var(--ink); }
   .share-btn.share-copy.copied { color: #55b07a; border-color: #55b07a; }
 
   .legend {
@@ -153,7 +149,7 @@
     align-items: center;
     gap: 6px;
     font-size: 0.75rem;
-    color: var(--muted);
+    color: var(--ink-muted);
   }
 
   .legend-dot {
@@ -182,7 +178,7 @@
     top: 10px;
     bottom: 10px;
     width: 2px;
-    background: var(--border);
+    background: var(--rule);
   }
 
   /* ── Event card ── */
@@ -191,14 +187,14 @@
     position: relative;
     margin-bottom: 20px;
     padding: 14px 16px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--accent, #555);
-    border-radius: 6px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--accent, var(--ink-muted));
+    border-radius: 3px;
     transition: background 0.15s;
   }
 
-  .event:hover { background: var(--surface-hover); }
+  .event:hover { background: var(--wash); }
 
   .event::before {
     content: '';
@@ -208,8 +204,8 @@
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background: var(--accent, #555);
-    border: 2px solid var(--bg);
+    background: var(--accent, var(--ink-muted));
+    border: 2px solid var(--paper);
   }
 
   .event-row {
@@ -234,14 +230,14 @@
   .event-date {
     font-size: 0.7rem;
     font-weight: 700;
-    color: var(--muted);
+    color: var(--ink-muted);
     white-space: nowrap;
   }
 
   .event-title {
     font-size: 0.92rem;
     font-weight: 600;
-    color: var(--text-strong);
+    color: var(--ink);
     line-height: 1.4;
   }
 
@@ -264,7 +260,7 @@
 
   .event-body {
     font-size: 0.82rem;
-    color: var(--text-dim);
+    color: var(--ink-muted);
     line-height: 1.75;
     white-space: pre-line;
   }
@@ -280,7 +276,7 @@
     font-size: 0.66rem;
     font-weight: 700;
     padding: 4px 11px;
-    border-radius: 999px;
+    border-radius: 3px;
     white-space: nowrap;
   }
 
@@ -299,24 +295,24 @@
     margin-top: 12px;
     padding: 5px 14px;
     font-size: 0.75rem;
-    color: var(--muted);
+    color: var(--ink-muted);
     background: transparent;
-    border: 1px solid var(--border);
-    border-radius: 6px;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
     cursor: pointer;
     transition: color 0.15s, border-color 0.15s;
   }
-  .sort-btn:hover { color: var(--text); border-color: var(--border-hover); }
-  .sort-btn.active-buzz { color: #ff8c42; border-color: #ff8c42; }
+  .sort-btn:hover { color: var(--ink); border-color: var(--ink-muted); }
+  .sort-btn.active-buzz { color: var(--ink); border-color: var(--ink); }
   
 
   /* ── Footer ── */
   footer {
     margin-top: 60px;
     padding: 20px 40px;
-    border-top: 1px solid var(--border);
+    border-top: 1px solid var(--rule);
     font-size: 0.72rem;
-    color: var(--muted);
+    color: var(--ink-muted);
     text-align: center;
   }
 </style>
@@ -338,21 +334,22 @@
     justify-content: center;
     width: 38px;
     height: 38px;
-    border-radius: 9px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    color: var(--text);
+    border-radius: 3px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    color: var(--ink);
     cursor: pointer;
     transition: background 0.15s, border-color 0.15s;
   }
-  .theme-toggle:hover { background: var(--surface-hover); border-color: var(--border-hover); }
+  .theme-toggle:hover { background: var(--wash); border-color: var(--ink-muted); }
   .theme-toggle svg { width: 18px; height: 18px; display: block; }
+  /* 押すと切り替わる先のモードのアイコンを出す（ライト表示中は月、ダーク表示中は太陽） */
   .theme-toggle .icon-sun { display: none; }
-  :root[data-theme="light"] .theme-toggle .icon-sun { display: block; }
-  :root[data-theme="light"] .theme-toggle .icon-moon { display: none; }
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) .theme-toggle .icon-sun { display: block; }
-    :root:not([data-theme="dark"]) .theme-toggle .icon-moon { display: none; }
+  :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+  :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
+    :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
   }
 </style>
 <script>
@@ -361,7 +358,7 @@
   if (!btn) return;
   btn.addEventListener('click', function () {
     var root = document.documentElement;
-    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     var next = current === 'light' ? 'dark' : 'light';
     root.dataset.theme = next;
     try { localStorage.setItem('theme', next); } catch (e) {}
@@ -386,15 +383,15 @@
   <div class="legend">
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>金銭問題
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>金銭問題
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>詭弁
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>詭弁
     </div>
     
     <div class="legend-item">
-      <div class="legend-dot" style="background:light-dark(#ff7b7b, #c62828)"></div>不適切な共演・称賛
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>不適切な共演・称賛
     </div>
     
   </div>
@@ -404,7 +401,7 @@
 <main>
   <div class="timeline">
     
-    <a class="event" href="../../case/kamiya-sohei-defends-nishida-himeyuri-remark/" style="--accent: #e2a855"
+    <a class="event" href="../../case/kamiya-sohei-defends-nishida-himeyuri-remark/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20250510" data-amount="0">
       <div class="event-row">
         <div class="event-main">
@@ -426,15 +423,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>釈明のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/nishida-shoji-uragane/" style="--accent: #e2a855"
+    <a class="event" href="../../case/nishida-shoji-uragane/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20240126" data-amount="4110000">
       <div class="event-row">
         <div class="event-main">
@@ -446,10 +443,10 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">金銭問題</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">金銭問題</span>
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">詭弁</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">詭弁</span>
             
             
           </div>
@@ -462,15 +459,15 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>釈明のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
           </span>
         </div>
         
       </div>
     </a>
     
-    <a class="event" href="../../case/takaichi-inada-nishida-neo-nazi-photo/" style="--accent: #e2a855"
+    <a class="event" href="../../case/takaichi-inada-nishida-neo-nazi-photo/" style="--accent: var(--ink-muted)"
        data-buzz="0" data-sort-key="20140908" data-amount="0">
       <div class="event-row">
         <div class="event-main">
@@ -482,7 +479,7 @@
             
             
             
-            <span class="tag" style="background: color-mix(in srgb, light-dark(#ff7b7b, #c62828) 22%, transparent); color: light-dark(#ff7b7b, #c62828); border: 1px solid color-mix(in srgb, light-dark(#ff7b7b, #c62828) 55%, transparent);">不適切な共演・称賛</span>
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">不適切な共演・称賛</span>
             
             
           </div>
@@ -495,8 +492,8 @@
         
         
         <div class="event-status">
-          <span class="status-badge" style="background: color-mix(in srgb, #e2a855 14%, transparent); color: #e2a855; border: 1px solid color-mix(in srgb, #e2a855 38%, transparent);">
-            <span class="status-dot" style="background: #e2a855"></span>釈明のみ
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
           </span>
         </div>
         
@@ -548,7 +545,7 @@ document.querySelectorAll(".share-copy").forEach(function (btn) {
 });
 </script>
 
-  最終更新: 2026-12-13
+  最終更新: 2026-12-14
 </footer>
 
 <script>
