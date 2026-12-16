@@ -174,7 +174,25 @@
   .cg2 button { font: inherit; touch-action: manipulation; }
   .cg2 [hidden] { display: none !important; }
 
-  /* ── スタート画面・結果画面 ── */
+  /* ── スタート前: 場に裏向きのカード（人物は「誰」、行為は「何」）を並べる。どのカードを押しても始まり、
+     バーの「やめる」の位置にも同じ大きさの「スタート」を置く。プレイ中と同じ場を使うので、
+     スタートを押してもカードの大きさは変わらない。 ── */
+  .cg2-back { flex: 1; min-width: 0; min-height: 0; padding: 0; border-radius: 10px; display: flex; align-items: center;
+              justify-content: center; container-type: size; color: #1a1a1a; cursor: pointer;
+              transition: transform 0.12s, border-color 0.12s, box-shadow 0.12s; }
+  .cg2-back:hover { transform: translateY(-3px); box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12); }
+  .cg2-back:active { transform: scale(0.97); }
+  /* ロゴは em 枠で切り出した字なので、カードの幅と高さの小さい方に対する割合で大きさを決める。
+     縁取りに使う --paper はカードの地の色に合わせ、ダークモードでも縁が暗くならないようにする。 */
+  .cg2-back svg { width: min(55cqw, 55cqh); aspect-ratio: 1; overflow: visible; fill: currentColor; }
+  .cg2-back-person { background: #fff; border: 2px solid #cfcfd8; --paper: #fff; }
+  .cg2-back-person:hover { border-color: #888; }
+  .cg2-back-action { background: #f4f0e6; border: 2px solid #d8d0bd; --paper: #f4f0e6; }
+  .cg2-back-action:hover { border-color: #a89c7c; }
+  /* バーのスタートは「やめる」と同じ大きさにし、主ボタンと同じ白黒の反転で目立たせる */
+  .cg2-icon-btn.primary { background: var(--ink); border-color: var(--ink); color: var(--paper); font-weight: 700; }
+
+  /* ── 結果画面 ── */
   .cg2-screen { padding: 28px 24px; text-align: center; }
   .cg2-screen h3 { font-size: 1.25rem; color: var(--ink); margin-bottom: 6px; }
   .cg2-buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin: 14px 0; }
@@ -216,8 +234,10 @@
               transition: transform 0.12s, border-color 0.12s, box-shadow 0.12s; }
   .cg2-card:active { transform: scale(0.97); }
 
+  /* 名前・肩書きの文字は、全画面などでカードが大きくなったら写真と一緒に大きくなるよう、
+     カードの幅と高さ（コンテナクエリ単位）の小さい方に比例させる。通常の大きさのカードでは下限の値になる。 */
   .cg2-person { display: flex; flex-direction: column; background: #fff; color: #1a1a1a; border: 2px solid #cfcfd8;
-                text-align: center; }
+                text-align: center; container-type: size; --name-min: 0.88rem; --affil-min: 0.66rem; }
   .cg2-person:hover { border-color: #888; }
   /* 写真は第一弾と同じく縦横比70:100に揃える。カードの残りの高さ（枠）に収まる最大の大きさにし、
      枠の大きさは画面幅・肩書きの行数で変わるので、コンテナクエリ単位で幅と高さの小さい方に合わせる。 */
@@ -227,15 +247,17 @@
                border-radius: 4px; background: #e6e6ec; }
   .cg2-photo-ph { display: flex; align-items: center; justify-content: center; color: #999; font-size: 1.6rem; }
   .cg2-label { flex: 0 0 auto; padding: 4px 6px 6px; }
-  .cg2-name { font-size: 0.88rem; font-weight: 700; line-height: 1.3; }
+  .cg2-name { font-size: clamp(var(--name-min), min(7.5cqw, 5.5cqh), 1.8rem); font-weight: 700; line-height: 1.3; }
   /* 肩書きは2行分の高さを常に確保し、1行の札と2行の札で写真の大きさが変わらないようにする */
-  .cg2-affil { font-size: 0.66rem; color: #555; line-height: 1.35; margin-top: 2px; min-height: 2.7em; }
+  .cg2-affil { font-size: clamp(var(--affil-min), min(5.6cqw, 4.1cqh), 1.35rem); color: #555; line-height: 1.35; margin-top: 2px; min-height: 2.7em; }
 
   .cg2-action { display: flex; flex-direction: column; gap: 6px; background: #f4f0e6; color: #1a1a1a;
                 border: 2px solid #d8d0bd; padding: 10px 12px; text-align: left; }
   .cg2-action:hover { border-color: #a89c7c; }
-  .cg2-date { font-size: 0.8rem; font-weight: 700; color: #8a7d5c; }
-  .cg2-content { font-size: 0.88rem; line-height: 1.6; min-height: 0; overflow-y: auto; }
+  /* 行為カードの文字の大きさは、本文がカードに収まる最大の大きさを JS（fitAction）でカードごとに決め、
+     カードの font-size に入れる。日付はそれに比例させる。 */
+  .cg2-date { font-size: 0.85em; font-weight: 700; color: #8a7d5c; }
+  .cg2-content { font-size: 1em; line-height: 1.6; min-height: 0; overflow-y: auto; }
 
   /* 選択中のカードは、正誤の赤・緑と紛れないよう文字色（ダークモードで白、ライトモードで黒）の枠で囲む。
      カードの地は両モードとも明るいので、枠はすき間を空けて外側に描き、ダークモードの白い枠も見えるようにする。 */
@@ -269,30 +291,60 @@
     .cg2-play { height: 100dvh; padding: 8px; gap: 8px; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
     .cg2-people, .cg2-actions { grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(4, minmax(0, 1fr)); gap: 6px; }
     .cg2-label { padding: 2px 4px 4px; }
-    .cg2-name { font-size: 0.8rem; }
-    .cg2-affil { font-size: 0.6rem; }
+    .cg2-person { --name-min: 0.8rem; --affil-min: 0.6rem; }
     .cg2-action { padding: 6px 8px; gap: 2px; }
-    .cg2-date { font-size: 0.7rem; }
-    .cg2-content { font-size: 0.74rem; line-height: 1.5; }
+    .cg2-content { line-height: 1.5; }
   }
 </style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 0 0" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="dare" viewBox="0 0 1000 1000" overflow="visible">
+    <g transform="scale(39.587564) translate(-24.489775 -192.321636)">
+      <g transform="translate(1.624956,120.10098)">
+        <path style="fill:currentColor;fill-opacity:1;stroke-width:59.4009;stroke-linecap:round;stroke-linejoin:round" d="m 25.138268,80.960856 v 1.03567 h 7.249742 v -1.03567 z m 0.100549,-6.643497 v 1.060961 h 7.047665 v -1.060961 z m -0.100549,9.977875 v 1.060961 H 32.38801 V 84.295234 Z M 23.95101,77.575957 v 1.086252 h 9.270579 v -1.086252 z m 16.368764,6.971872 v 3.915376 h -4.445843 v -3.915376 z m 0,-1.136711 h -4.445843 v -3.789063 h 4.445843 z m 0,6.188797 v 4.142714 h -4.445843 v -4.142714 z m -3.309121,-16.21719 c -0.934664,3.056506 -2.778636,6.820313 -5.026826,9.270579 0.252607,0.202 0.606199,0.631487 0.808364,0.858793 0.682069,-0.732495 1.313556,-1.59141 1.9198,-2.500783 V 96.39491 h 1.161971 v -1.465145 h 11.215637 v -1.187258 h -5.607827 v -4.142592 h 4.799475 V 88.463236 H 41.481772 V 84.54786 h 4.799475 v -1.13668 h -4.799475 v -3.789065 h 5.228904 v -1.136678 h -5.329942 c 0.707205,-1.313556 1.490433,-3.056508 2.172395,-4.521621 l -1.288268,-0.378892 c -0.454761,1.414562 -1.338843,3.48595 -2.096615,4.900528 H 36.20235 c 0.833655,-1.591409 1.515569,-3.2586 2.046096,-4.774217 z" />
+        <path style="fill:none;stroke:var(--shu, #E8380D);stroke-width:1.06645;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="m 27.234839,88.164921 h 3.11652 c 0.844016,0 1.523491,0.679479 1.523491,1.523493 v 3.065971 c 0,0.844016 -0.679475,1.523493 -1.523491,1.523493 h -0.279816 c -0.559306,1.333603 -1.886422,2.243847 -4.225432,2.243847 l 1.489322,-2.243847 h -0.100725 c -0.844016,0 -1.523493,-0.679477 -1.523493,-1.523493 v -3.065971 c 0,-0.844014 0.679477,-1.523493 1.523493,-1.523493 z" />
+      </g>
+    </g>
+  </symbol>
+  <symbol id="nani" viewBox="0 0 1000 1000" overflow="visible">
+    <g transform="scale(39.587556) translate(-24.560565 -224.067164)">
+      <g transform="translate(-23.564651,151.84651)">
+        <path style="fill:currentColor;fill-opacity:1;stroke-width:59.4009;stroke-linecap:round;stroke-linejoin:round" d="m 56.536932,76.009745 v 1.161968 h 12.529163 v 17.821638 l 1.21255,0.921356 V 77.171049 h 2.0461 V 76.009044 Z M 55.12237,73.433228 c -1.338846,3.915365 -3.511195,7.780208 -5.860422,10.306249 0.227288,0.277895 0.631487,0.858794 0.757784,1.13668 0.934664,-1.03567 1.844007,-2.273432 2.6776,-3.612248 v 15.055222 h 1.212549 V 79.167307 c 0.934665,-1.717724 1.742971,-3.561729 2.399748,-5.405736 z" />
+        <path style="fill:none;fill-opacity:1;stroke:var(--paper, #FFFFFF);stroke-width:2.35064;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="m 65.313725,90.733156 4.49237,5.193909" />
+        <path style="fill:none;fill-opacity:1;stroke:var(--shu, #E8380D);stroke-width:1.46915;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="m 65.313725,90.733156 4.49237,5.193909" />
+        <path style="fill:none;fill-opacity:1;stroke:var(--shu, #E8380D);stroke-width:1.0284;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="m 63.969807,89.17937 4.492368,5.193911" />
+        <circle style="fill:none;fill-opacity:1;stroke:var(--shu, #E8380D);stroke-width:1.20811;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" cx="61.432388" cy="86.246216" r="3.6561127" />
+      </g>
+    </g>
+  </symbol>
+  <symbol id="kaku" viewBox="0 0 1000 1000" overflow="visible">
+    <g transform="scale(39.587648) translate(-24.452144 -255.824073)">
+      <g transform="translate(-48.93357,183.60309)">
+        <path style="fill:currentColor;fill-opacity:1;stroke-width:59.4009;stroke-linecap:round;stroke-linejoin:round" d="m 77.553695,74.292036 c 0.90937,0.909374 1.9198,2.222914 2.425,3.107029 h -4.21855 v 4.774231 h 1.16197 v -3.688028 h 18.36432 v 3.688028 h 1.21255 v -4.774231 l -16.34342,3.1e-5 0.90937,-0.555773 c -0.4799,-0.833654 -1.56615,-2.121872 -2.52605,-3.056506 z" />
+        <path style="fill:currentColor;fill-opacity:1;stroke-width:59.4009;stroke-linecap:round;stroke-linejoin:round" d="m 88.062035,90.98922 v 3.410156 c 0,1.465145 0.55577,1.793488 2.57656,1.793488 h 4.4711 c 1.74297,0 2.14713,-0.707357 2.2987,-3.738545 -0.32831,-0.07618 -0.83365,-0.277896 -1.11153,-0.479902 -0.0762,2.728121 -0.2526,3.056509 -1.31356,3.056509 h -4.29426 c -1.21256,0 -1.38929,-0.100548 -1.38929,-0.631489 V 90.98928 Z" />
+        <path style="fill:currentColor;fill-opacity:1;stroke-width:59.4009;stroke-linecap:round;stroke-linejoin:round" d="m 82.605775,90.989189 c -0.68206,2.576563 -2.6776,3.688012 -7.98229,4.269012 0.2526,0.252606 0.55576,0.808366 0.65677,1.060961 5.60781,-0.707205 7.80548,-2.121877 8.58854,-5.329942 z" />
+        <path style="fill:currentColor;fill-opacity:1;stroke-width:59.4009;stroke-linecap:round;stroke-linejoin:round" d="m 83.995055,73.786832 c 0.80836,1.060961 1.64193,2.526042 1.94504,3.485935 l 1.06096,-0.454761 c -0.30319,-0.934665 -1.16196,-2.374487 -1.97032,-3.410157 z" />
+        <rect style="fill:none;fill-opacity:1;stroke:var(--paper, #FFFFFF);stroke-width:1.90989;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" width="12.470626" height="9.1409607" x="79.671158" y="81.426346" rx="1.0664454" />
+        <rect style="fill:none;fill-opacity:1;stroke:var(--shu, #E8380D);stroke-width:1.0284;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" width="12.470626" height="9.1409607" x="79.671158" y="81.426346" rx="1.0664454" />
+        <path style="fill:none;fill-opacity:1;stroke:var(--shu, #E8380D);stroke-width:0.781704;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="m 81.335995,84.473572 h 9.14096" />
+        <path style="fill:none;fill-opacity:1;stroke:var(--shu, #E8380D);stroke-width:0.781704;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="m 81.335995,87.520561 h 9.14096" />
+        <path style="fill:var(--shu, #E8380D);fill-opacity:1;stroke:var(--paper, #FFFFFF);stroke-width:0.881489;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="m 91.703065,74.487999 0.54648,-1.105274 1.6387,0.810213 -0.54648,1.105269 z m -4.71376,9.533859 4.52164,-9.145258 1.6387,0.810216 -4.52164,9.145258 -1.8563,1.692161 z" />
+        <path style="fill:var(--shu, #E8380D);fill-opacity:1;stroke:none;stroke-width:0.325635;stroke-linecap:round;stroke-linejoin:round" d="m 91.703065,74.487999 0.54648,-1.105274 1.6387,0.810213 -0.54648,1.105269 z m -4.71376,9.533859 4.52164,-9.145258 1.6387,0.810216 -4.52164,9.145258 -1.8563,1.692161 z" />
+      </g>
+    </g>
+  </symbol>
+</svg>
 
 <div id="cg2" class="cg2">
-  <div class="cg2-screen cg2-start">
-    <div class="cg2-buttons">
-      <button type="button" class="cg2-btn primary" data-cg2="start">▶ スタート</button>
-    </div>
-  </div>
-
-  <div class="cg2-play" hidden>
+  <div class="cg2-play">
     <div class="cg2-bar">
       <span class="cg2-time">⏱ 0:00</span>
       <span class="cg2-ok">✅ 0</span>
-      <span class="cg2-miss">✕ 0</span>
+      <span class="cg2-miss">❌ 0</span>
       <span class="cg2-count"></span>
       <span class="cg2-spacer"></span>
       <button type="button" class="cg2-icon-btn" data-cg2="fullscreen" aria-label="全画面">⛶</button>
-      <button type="button" class="cg2-icon-btn" data-cg2="quit">やめる</button>
+      <button type="button" class="cg2-icon-btn primary" data-cg2="start">▶ スタート</button>
+      <button type="button" class="cg2-icon-btn" data-cg2="quit" hidden>やめる</button>
     </div>
     <div class="cg2-people"></div>
     <div class="cg2-actions"></div>
@@ -317,7 +369,7 @@
   var POOL = DATA.cards, TURNS = DATA.turns, N = DATA.slots, PAGE_URL = DATA.pageUrl;
   var root = document.getElementById('cg2');
   var $ = function(sel) { return root.querySelector(sel); };
-  var startScreen = $('.cg2-start'), playScreen = $('.cg2-play'), resultScreen = $('.cg2-result');
+  var startBtn = $('.cg2-bar [data-cg2="start"]'), quitBtn = $('[data-cg2="quit"]'), playScreen = $('.cg2-play'), resultScreen = $('.cg2-result');
   var JUDGE_MS = 650, MOVE_MS = 350;
   // 場に常に置いておく正解の組の数
   var MIN_PAIRS = 2;
@@ -325,6 +377,8 @@
   var MATCH_WEIGHT = 4;
   // 同じ事件の人物・行為カードを2枚とも新しく引いて空いた場所に並べる重み
   var SAME_WEIGHT = 0.1;
+  // 行為カードの文字の大きさ（px）の範囲
+  var ACTION_FONT_MIN = 10, ACTION_FONT_MAX = 44;
 
   // ── 乱数 ──
   function shuffle(arr, rng) {
@@ -342,8 +396,27 @@
   }
   function fmtScore(r) { return '✅' + r.correct + '/' + r.turns + ' ⏱' + fmtTime(r.ms); }
 
+  // スタート前の場: プレイ中と同じ枠に裏向きのカードを並べ、バーは初期値にする
   function showStart() {
-    startScreen.hidden = false; playScreen.hidden = true; resultScreen.hidden = true;
+    playScreen.hidden = false; resultScreen.hidden = true;
+    ['left', 'right'].forEach(function(side) {
+      var box = $(side === 'left' ? '.cg2-people' : '.cg2-actions');
+      box.innerHTML = '';
+      for (var k = 0; k < N; k++) {
+        var slot = document.createElement('div');
+        slot.className = 'cg2-slot';
+        slot.innerHTML = '<button type="button" class="cg2-back cg2-back-' + (side === 'left' ? 'person' : 'action') +
+          '" aria-label="スタート"><svg aria-hidden="true"><use href="#' + (side === 'left' ? 'dare' : 'nani') +
+          '"/></svg></button>';
+        slot.firstChild.addEventListener('click', start);
+        box.appendChild(slot);
+      }
+    });
+    $('.cg2-time').textContent = '⏱ 0:00';
+    $('.cg2-ok').textContent = '✅ 0';
+    $('.cg2-miss').textContent = '❌ 0';
+    $('.cg2-count').textContent = '0 / ' + TURNS;
+    startBtn.hidden = false; quitBtn.hidden = true;
   }
 
   // ── 場と山札 ──
@@ -413,12 +486,13 @@
       left: [], right: [], selL: null, selR: null
     };
     deal(game.rng);
-    startScreen.hidden = true; resultScreen.hidden = true; playScreen.hidden = false;
+    resultScreen.hidden = true; playScreen.hidden = false;
     // ゲーム部分が画面にぴったり合う位置までスクロールする
     root.scrollIntoView({ block: 'start', behavior: 'smooth' });
     clearInterval(timer);
     timer = setInterval(updateBar, 250);
-    renderBoard();
+    startBtn.hidden = true; quitBtn.hidden = false;
+    renderBoard(true);
     locked = false;
     updateBar();
   }
@@ -427,7 +501,7 @@
     if (!game) return;
     $('.cg2-time').textContent = '⏱ ' + fmtTime(performance.now() - game.t0);
     $('.cg2-ok').textContent = '✅ ' + game.correct;
-    $('.cg2-miss').textContent = '✕ ' + game.misses;
+    $('.cg2-miss').textContent = '❌ ' + game.misses;
     $('.cg2-count').textContent = Math.min(game.turns.length + 1, TURNS) + ' / ' + TURNS;
   }
 
@@ -479,6 +553,27 @@
     return btn;
   }
 
+  // 行為カードの本文がスクロールせずに収まる最大の文字の大きさを二分探索で決める
+  function fitAction(btn) {
+    var content = btn.querySelector('.cg2-content');
+    if (!content || !btn.clientHeight) return;
+    var lo = ACTION_FONT_MIN, hi = ACTION_FONT_MAX;
+    var fits = function(px) { btn.style.fontSize = px + 'px'; return content.scrollHeight <= content.clientHeight + 1; };
+    if (fits(hi)) return;
+    while (hi - lo > 0.5) {
+      var mid = (lo + hi) / 2;
+      if (fits(mid)) lo = mid; else hi = mid;
+    }
+    btn.style.fontSize = lo + 'px';
+  }
+  function fitActions() {
+    $('.cg2-actions').querySelectorAll('.cg2-action').forEach(fitAction);
+  }
+  // 画面の大きさ・全画面の切り替え・Webフォントの読み込みで枠や字幅が変わったら合わせ直す
+  if (window.ResizeObserver) new ResizeObserver(fitActions).observe($('.cg2-actions'));
+  else window.addEventListener('resize', fitActions);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitActions);
+
   function slotEl(side, k) { return $(side === 'left' ? '.cg2-people' : '.cg2-actions').children[k]; }
 
   function renderSlot(side, k, entering) {
@@ -489,9 +584,10 @@
     if (entering) btn.classList.add('entering');
     btn.addEventListener('click', function() { select(side, k); });
     slot.appendChild(btn);
+    if (side === 'right') fitAction(btn);
   }
 
-  function renderBoard() {
+  function renderBoard(entering) {
     ['left', 'right'].forEach(function(side) {
       var box = $(side === 'left' ? '.cg2-people' : '.cg2-actions');
       box.innerHTML = '';
@@ -499,7 +595,7 @@
         var slot = document.createElement('div');
         slot.className = 'cg2-slot';
         box.appendChild(slot);
-        renderSlot(side, k, false);
+        renderSlot(side, k, entering);
       }
     });
   }
@@ -579,7 +675,7 @@
       head.className = 'cg2-rv-head';
       var mark = document.createElement('span');
       mark.className = 'cg2-rv-mark';
-      mark.textContent = t.ok ? '✅' : '✕';
+      mark.textContent = t.ok ? '✅' : '❌';
       head.appendChild(mark);
       head.appendChild(document.createTextNode(c.date + '　' + c.person + '（' + c.affil + '）'));
       var body = document.createElement('div');
