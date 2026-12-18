@@ -6,7 +6,7 @@
   <atom:link href="https://rememberwhodidwhat.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>政治家・団体の言動・事件を出典付きで記録するサイトの更新情報</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:24:43 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 01:29:05 +0900</lastBuildDate>
   <item>
     <title>長尾敬（自民）が党本部の勉強会で沖縄の2つの新聞は「左翼勢力に乗っ取られてしまっている」と述べた</title>
     <link>https://rememberwhodidwhat.github.io/case/nagao-takashi-okinawa-2shi-sayoku/</link>
@@ -52,7 +52,7 @@
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/momii-katsuto-seifu-ga-migi/</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
     <description>NHKの籾井勝人会長は2014年1月25日の就任会見で、外国人向けの国際放送で領土問題を取り上げる考えを示し、「政府が右と言っているものを、われわれが左と言うわけにはいかない」と述べた。特定秘密保護法についても「通ったので言ってもしょうがないんじゃないか」と述べた。
-NHKは受信料で運営され、政府から独立した公共放送とされている。国際放送のうち、総務相の要請による放送には国の交付金が充てられている。同じ会見では、慰安婦について「どこの国にもあった」とも述べた。（発生日: 2014年1月25日）</description>
+NHKは受信料で運営され、政府から独立した公共放送とされている。国際放送のうち、総務相の要請による放送には国の交付金が充てられている。同じ会見では慰安婦について「どこの国にもあった」とも述べた。（発生日: 2014年1月25日）</description>
     <category>報道の独立性毀損</category>
   </item>
   <item>
@@ -61,8 +61,18 @@ NHKは受信料で運営され、政府から独立した公共放送とされ�
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/ishiba-shigeru-demo-terror-blog/</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
     <description>自民党の石破茂幹事長は2013年11月29日のブログで、議員会館の外で特定秘密保護法案に反対する人たちの抗議行動を取り上げ、「単なる絶叫戦術はテロ行為とその本質においてあまり変わらないように思われます」と書いた。
-批判が広がり、12月2日に「テロと本質的に変わらない」とした部分を撤回して謝罪し、「本来あるべき民主主義の手法とは異なるように思います」と改めた。菅義偉官房長官は同日の参院国家安全保障委員会で、法令の範囲内で行われる限りは「言論の自由だ」と述べた。（発生日: 2013年11月29日）</description>
+批判が広がると、石破は12月2日に「テロと本質的に変わらない」とした部分を撤回して謝罪し、「本来あるべき民主主義の手法とは異なるように思います」と改めた。菅義偉官房長官は同日の参院国家安全保障委員会で、法令の範囲内で行われる限りは「言論の自由だ」と述べた。（発生日: 2013年11月29日）</description>
     <category>民意軽視</category>
+  </item>
+  <item>
+    <title>百田尚樹が自民党の勉強会で沖縄の米兵より「沖縄人自身が起こしたレイプ犯罪の方がはるかに率が高い」と述べた</title>
+    <link>https://rememberwhodidwhat.github.io/case/hyakuta-naoki-okinawa-rape-ritsu/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/hyakuta-naoki-okinawa-rape-ritsu/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    <description>作家の百田尚樹は2015年6月25日、自民党本部で開かれた若手議員の勉強会「文化芸術懇話会」で、「沖縄の米兵がレイプ事件を起こすことがある。けれども米兵が起こしたその犯罪者よりも、沖縄人全体で、沖縄人自身が起こしたレイプ犯罪の方がはるかに率が高い」と述べた。根拠となる統計などは示さなかった。
+同じ会では、沖縄の2紙を「つぶさなあかん」、普天間基地の周辺住民について「そこを選んで住んだのは誰だと言いたい」とも発言した。（発生日: 2015年6月25日）</description>
+    <category>侮辱的発言</category>
+    <category>根拠不明発言</category>
   </item>
   <item>
     <title>森下俊三（NHK経営委員長代行）らがかんぽ生命の不正販売を報じた番組を「極めて稚拙」と批判し会長を厳重注意した</title>
@@ -80,7 +90,7 @@ NHKは受信料で運営され、政府から独立した公共放送とされ�
     <link>https://rememberwhodidwhat.github.io/case/kihara-minoru-kyoiku-churitsusei-jittai-chosa/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kihara-minoru-kyoiku-churitsusei-jittai-chosa/</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
-    <description>自民党の木原稔衆院議員は2016年7月、「教育現場に中立性を逸脱した先生がいます」とTwitterに投稿し、党のホームページで行う「学校教育における政治的中立性についての実態調査」への協力を呼びかけた。ホームページは、中立性を逸脱した言動を「いつ、どこで、だれが、何を、どのように」したか具体的に知らせるよう求め、例に「子供たちを戦場に送るな」という主張を挙げていた。例は批判を受けて「安保関連法は廃止すべき」に変わった後に削除されたが、調査は続けられた。
+    <description>自民党の木原稔衆院議員は2016年7月、「教育現場に中立性を逸脱した先生がいます」とTwitterに投稿し、党のホームページで行う「学校教育における政治的中立性についての実態調査」への協力を呼びかけた。ホームページは中立性を逸脱した言動を「いつ、どこで、だれが、何を、どのように」したか具体的に知らせるよう求め、例に「子供たちを戦場に送るな」という主張を挙げていた。例は批判を受けて「安保関連法は廃止すべき」に変わった後に削除されたが、調査は続けられた。
 吉良よし子（共産）は10月20日の参院文教科学委員会で、当事者の知らないところで「密告」させるのは教育への不当な介入だと追及した。松野博一文科相は「政党の政治活動の一環であり、言及は控えたい」と答えた。（発生日: 2016年7月）</description>
     <category>市民監視</category>
     <category>言論弾圧</category>
@@ -101,6 +111,41 @@ NHKは受信料で運営され、政府から独立した公共放送とされ�
     <category>市民監視</category>
     <category>プライバシー侵害</category>
     <category>違法行為</category>
+  </item>
+  <item>
+    <title>山下洸棋（以前に維新所属）が淡路島の民家で空き巣を繰り返したとして逮捕された</title>
+    <link>https://rememberwhodidwhat.github.io/case/yamashita-koki-awaji-akisu/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/yamashita-koki-awaji-akisu/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    <description>日本維新の会静岡県総支部の元幹事長・元衆院静岡1区支部長で、2024年衆院選に静岡1区から立候補するなど維新公認で2度衆院選に出馬し落選した山下洸棋は、2026年6月12日に淡路島の宿泊施設に立ち入ったとして邸宅侵入の疑いで兵庫県警に現行犯逮捕された。その後、5月26日〜6月9日に元同僚の男と共謀して淡路島の民家3軒に侵入し、現金や腕時計を盗んだとして住居侵入と窃盗の疑いで3回逮捕され、うち2件で起訴された（9月に保釈）。山下は「金に困っていた」と容疑を認めている。捜査関係者によると、2026年6月に静岡市で山下の元支援者の会社事務所から金庫が盗まれた事件にも、山下が関与した疑いがある。（発生日: 2026年5月26日）</description>
+    <category>窃盗</category>
+  </item>
+  <item>
+    <title>山下洸棋（以前に維新所属）が代表を務めた建築会社が宿泊施設の工事で約4億円を受け取りながら工事を完了させず約3000万円の賠償金も支払わなかった</title>
+    <link>https://rememberwhodidwhat.github.io/case/yamashita-koki-kenchiku-koji-baishokin-mibarai/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/yamashita-koki-kenchiku-koji-baishokin-mibarai/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    <description>静岡市で宿泊施設を運営する会社リバティーは、日本維新の会静岡県総支部の元幹事長・山下洸棋が代表だった建築会社と工事の契約を結び、総額約4億円を支払ったが、工事は期日を過ぎても完了せず中断された。リバティーの福原良佐会長によると、山下の会社は下請け業者への支払いもしなくなり、リバティーが起こした訴訟で賠償を命じる判決が出たが、約3000万円の賠償金は支払われず、山下とは音信不通になった。2026年9月、山下が淡路島で空き巣を繰り返したとして逮捕されたことを受けて、静岡朝日テレビが報じた。（発生日: 2026年9月11日）</description>
+    <category>金銭問題</category>
+  </item>
+  <item>
+    <title>小泉純一郎が郵政民営化法案に反対した自民党議員を衆院選で公認せず賛成派の候補を選挙区に立てた</title>
+    <link>https://rememberwhodidwhat.github.io/case/koizumi-junichiro-yusei-hantai-hikonin/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/koizumi-junichiro-yusei-hantai-hikonin/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    <description>郵政民営化法案は2005年8月8日、自民党からも反対者が出て参院本会議で否決された。小泉純一郎首相は同日、衆院を解散し、衆院で法案に反対した自民党議員を公認せず、追加公認も、選挙後の連携も否定した。
+小泉は選挙後の10月7日の衆院郵政民営化特別委員会で、「郵政民営化賛成の候補者しか公認しないという方針のもとに、三百選挙区に賛成の候補者を立候補させるよう努力いたしました」と述べた。反対した議員の選挙区には党が擁立した賛成派の候補が立った。（発生日: 2005年8月8日）</description>
+    <category>批判者報復</category>
+  </item>
+  <item>
+    <title>安倍晋三内閣が日弁連の推薦リストにない山口厚を弁護士出身の最高裁判事の後任に任命した</title>
+    <link>https://rememberwhodidwhat.github.io/case/abe-naikaku-yamaguchi-atsushi-saikosai-ninmei/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/abe-naikaku-yamaguchi-atsushi-saikosai-ninmei/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+    <description>安倍晋三内閣は2017年1月13日、弁護士出身の大橋正春・最高裁判事の後任に、東京大学教授（刑法学）を長く務め、前年に弁護士登録した山口厚を任命した。弁護士出身の判事は、日本弁護士連合会（日弁連）が最高裁を通じて示す候補者リストから選ばれるのが慣例だったが、日弁連が示した7人に山口は入っていなかった。日弁連の中本和洋会長は理事会で「政府からこれまでより広く候補者を募りたいとの意向が示された」「長い間の慣例が破られたことは残念だ」と述べたという。
+初鹿明博（民進）は3月15日の衆院財務金融委員会で慣例が破られたのではないかと追及した。政府参考人は、最高裁長官の意見を聞く慣例に従い「これまでと同様の手続を経て内閣として人選を行った」と答え、日弁連が誰を推薦したかは「承知しておりません」とした。（発生日: 2017年1月13日）</description>
+    <category>行政中立性毀損</category>
+    <category>民主主義擁護</category>
   </item>
   <item>
     <title>安倍晋三が都議選の街頭演説で「帰れ」と声を上げた聴衆を指さし「こんな人たちに負けるわけにはいかない」と述べた</title>
@@ -126,7 +171,7 @@ NHKは受信料で運営され、政府から独立した公共放送とされ�
     <link>https://rememberwhodidwhat.github.io/case/kokkosho-kensetsu-juchu-tokei-kakikae/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kokkosho-kensetsu-juchu-tokei-kakikae/</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
-    <description>国土交通省は、建設会社の毎月の受注額を調べる「建設工事受注動態統計」で、提出が遅れた過去の月の調査票の数値を最新の月に合算して書き換えるよう、2000年4月分から都道府県に指示していた。2013年4月分からは未提出の会社の受注額を推計で補う方法を導入したのに合算を続けたため、受注額が二重に計上された。
+    <description>国土交通省は建設会社の毎月の受注額を調べる「建設工事受注動態統計」で、提出が遅れた過去の月の調査票の数値を最新の月に合算して書き換えるよう、2000年4月分から都道府県に指示していた。2013年4月分からは未提出の会社の受注額を推計で補う方法を導入したのに合算を続けたため、受注額が二重に計上された。
 検証委員会の報告書（2022年1月14日）によると、担当部局の責任者は2019年11月頃には二重計上を認識していたとみられるが、2021年4月分まで合算を続けた。毎月勤労統計の不正を受けた2019年の一斉点検でも、担当者が報告すべきだと考えたのに上司が消極的で、報告しなかった。報告書は、二重計上を公表せず推計方法の変更に紛れ込ませて収束させようとしたと指摘する一方、過大な数値を導く作為は確認できないとした。
 2021年12月15日の報道で発覚し、斉藤鉄夫国交相は2022年1月21日に次官ら10人の処分と自らの給与の返納を発表して陳謝した。（発生日: 2021年12月15日）</description>
     <category>管理不行き届き</category>
@@ -138,9 +183,9 @@ NHKは受信料で運営され、政府から独立した公共放送とされ�
     <link>https://rememberwhodidwhat.github.io/case/korosho-maikin-tokei-fusei/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/korosho-maikin-tokei-fusei/</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
-    <description>厚生労働省は、賃金や労働時間を調べる基幹統計「毎月勤労統計」で、全数を調べるとしていた東京都の従業員500人以上の事業所を、2004年1月分から総務相の承認を得ずに抽出調査に変え、全体の数値に直す復元処理もしなかった。平均給与が実際より低く出たため、雇用保険や労災保険などで延べ約2000万人に総額約567億円の支払い不足が生じた。
-2014年には、都道府県向けの事務要領から抽出調査をしている旨の記載を削除し、総務相への調査計画の変更申請でも実態と異なる内容を記していた。
-特別監察委員会は2019年1月22日の報告書で統計法9条・11条違反と認定した一方、「隠蔽しようとするまでの意図は認められなかった」とした。根本匠厚労相は同日、次官ら22人の処分などと自らの給与の返納を発表して謝罪した。同年2月の国会では、安倍晋三首相がこの報告書を読んでいないと答弁した。（発生日: 2019年1月22日）</description>
+    <description>厚生労働省は賃金や労働時間を調べる基幹統計「毎月勤労統計」で、全数を調べるとしていた東京都の従業員500人以上の事業所を、2004年1月分から総務相の承認を得ずに抽出調査に変え、全体の数値に直す復元処理もしなかった。平均給与が実際より低く出たため、雇用保険や労災保険などで延べ約2000万人に総額約567億円の支払い不足が生じた。
+2014年には都道府県向けの事務要領から抽出調査をしている旨の記載を削除し、総務相への調査計画の変更申請でも実態と異なる内容を記していた。
+特別監察委員会は2019年1月22日の報告書で統計法9条・11条違反と認定した一方、「隠蔽しようとするまでの意図は認められなかった」とした。根本匠厚労相は同日、次官ら22人の処分などと自らの給与の返納を発表して謝罪した。同年2月の国会では安倍晋三首相がこの報告書を読んでいないと答弁した。（発生日: 2019年1月22日）</description>
     <category>管理不行き届き</category>
     <category>違法行為</category>
     <category>情報隠蔽</category>
@@ -150,8 +195,8 @@ NHKは受信料で運営され、政府から独立した公共放送とされ�
     <link>https://rememberwhodidwhat.github.io/case/nhk-himitsu-hogoho-kokkai-chukei-nashi/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/nhk-himitsu-hogoho-kokkai-chukei-nashi/</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
-    <description>2013年12月5日、参院の特別委員会で特定秘密保護法案の採決が質疑の途中に強行されたが、NHKはこれを生中継しなかった。同年11月には、法案を審議する衆院の特別委員会も中継していないと報じられていた。法案をめぐっては、石破茂が反対するデモをテロ行為になぞらえるなど、賛否が激しく対立していた。
-NHKの視聴者センターはジャーナリストの神田敏晶の取材に、国会中継を放送するかどうかは「勘案して決定している」、12月4日には国会中継をしており夜のニュースでも結果を伝えていると答えたが、5日に中継しないと決めた理由は「わかりかねる」とした。（発生日: 2013年12月5日）</description>
+    <description>2013年12月5日、参院の特別委員会で特定秘密保護法案の採決が質疑の途中に強行されたが、NHKはこれを生中継しなかった。同年11月には法案を審議する衆院の特別委員会も中継していないと報じられていた。法案をめぐっては、石破茂が反対するデモをテロ行為になぞらえるなど、賛否が激しく対立していた。
+NHKの視聴者センターはジャーナリストの神田敏晶の取材に、国会中継を放送するかどうかは「勘案して決定している」と答え、12月4日には国会中継をしており夜のニュースでも結果を伝えていると説明したが、5日に中継しないと決めた理由は「わかりかねる」とした。（発生日: 2013年12月5日）</description>
     <category>報道の独立性毀損</category>
   </item>
   <item>
@@ -188,7 +233,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/takagi-kaori-buntsuhi-seikakai/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/takagi-kaori-buntsuhi-seikakai/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>日本維新の会の高木かおり参院議員は、2020年に文書通信交通滞在費（文通費）414万5149円を自身の資金管理団体「福保会」に繰り入れたが、福保会の同年の支出総額400万円はすべて政治団体「政佳会」への寄付だった。両団体は事務担当者が同一人物で、政佳会は「国会議員関係政治団体」ではない「その他の政治団体」のため支出明細の記載義務が緩く、同年の総支出約420万円のうち明細が明らかなのは講習受講代30万8千円だけだった。高木は取材に「政治資金規正法に則り、適切に処理をしています」とだけ回答した。（発生日: 2022年5月30日）</description>
+    <description>日本維新の会の高木かおり参院議員は2020年に文書通信交通滞在費（文通費）414万5149円を自身の資金管理団体「福保会」に繰り入れたが、福保会の同年の支出総額400万円はすべて政治団体「政佳会」への寄付だった。両団体は事務担当者が同一人物で、政佳会は「国会議員関係政治団体」ではない「その他の政治団体」のため支出明細の記載義務が緩く、同年の総支出約420万円のうち明細が明らかなのは講習受講代30万8千円だけだった。高木は取材に「政治資金規正法に則り、適切に処理をしています」とだけ回答した。（発生日: 2022年5月30日）</description>
     <category>脱法行為</category>
   </item>
   <item>
@@ -204,7 +249,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/nogami-ran-seimukatsudohi-keitai/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/nogami-ran-seimukatsudohi-keitai/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>大阪維新の会の野上らん大阪市議は、複数所持する携帯電話のうち政務活動専用とする番号を後援会の連絡先にしながら、その料金に令和3年度（2021年度）の政務活動費を100%充当していた。住民監査請求を受けた大阪市監査委員は2023年1月20日、用途を混在させており政務活動費を誤って充当したと認め、2分の1を超えて充当した額を大阪維新の会大阪市会議員団に請求するよう市長に勧告した。（発生日: 2023年1月20日）</description>
+    <description>大阪維新の会の野上らん大阪市議は複数所持する携帯電話のうち政務活動専用とする番号を後援会の連絡先にしながら、その料金に令和3年度（2021年度）の政務活動費を100%充当していた。住民監査請求を受けた大阪市監査委員は2023年1月20日、用途を混在させており政務活動費を誤って充当したと認め、2分の1を超えて充当した額を大阪維新の会大阪市会議員団に請求するよう市長に勧告した。（発生日: 2023年1月20日）</description>
     <category>公費浪費</category>
   </item>
   <item>
@@ -221,7 +266,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/adachi-yasushi-gohara-public-hearing-2016/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/adachi-yasushi-gohara-public-hearing-2016/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>おおさか維新の会の足立康史衆院議員は2016年2月24日の衆院予算委員会公聴会で、甘利明前経済再生相の金銭授受問題について意見を述べた公述人の郷原信郎弁護士に対し、民主党の推薦とみられるとして公の場で意見を述べること自体が外形的公正性を「著しく毀損している」と述べ、郷原が2011年に民主党から大阪府知事選への出馬を打診されたとする報道を挙げて「郷原さんは専門家じゃないんです、政治家なんです」と述べた。続けて郷原が予算委員会の場で「売名行為」をしたと批判したと報じられ、この部分は会議録から削除された。竹下亘予算委員長は足立を注意し、郷原に直接謝罪することを決め、足立にはおおさか維新の会の予算委員会メンバーを通じて厳重注意が伝えられた。民主党と維新の党は足立に対する懲罰動議を提出した。足立は翌25日、自身のFacebookで「郷原弁護士は公述人に相応しくないとの観点から質問しました」と述べ、発言を撤回しなかった。（発生日: 2016年2月24日）</description>
+    <description>おおさか維新の会の足立康史衆院議員は2016年2月24日の衆院予算委員会公聴会で、甘利明前経済再生相の金銭授受問題について意見を述べた公述人の郷原信郎弁護士に対し、民主党の推薦とみられるとして公の場で意見を述べること自体が外形的公正性を「著しく毀損している」と述べた。さらに郷原が2011年に民主党から大阪府知事選への出馬を打診されたとする報道を挙げて「郷原さんは専門家じゃないんです、政治家なんです」と述べた。続けて郷原が予算委員会の場で「売名行為」をしたと批判したと報じられ、この部分は会議録から削除された。竹下亘予算委員長は足立を注意し、委員長自ら郷原に直接謝罪することを決めた。足立にはおおさか維新の会の予算委員会メンバーを通じて厳重注意が伝えられた。民主党と維新の党は足立に対する懲罰動議を提出した。足立は翌25日、自身のFacebookで「郷原弁護士は公述人に相応しくないとの観点から質問しました」と述べ、発言を撤回しなかった。（発生日: 2016年2月24日）</description>
     <category>侮辱的発言</category>
     <category>被害</category>
   </item>
@@ -299,8 +344,8 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/umezono-makoto-dyson-seichohi/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/umezono-makoto-dyson-seichohi/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>大阪維新の会の梅園周大阪市議は、2011年度に英ダイソン社製の高性能掃除機（7万4800円）を購入し、その8割を政務調査費から支出して事務所に置いた。2012年7月2日に大阪市議会が公開した2011年度分の収支報告書で判明した。梅園は「安物を買って壊すより、良いものを長く使い続けた方がいい」と説明した。
-当時の大阪市議会は、事務所備品の購入に政務調査費を充てることを認め、1点30万円以上の購入を禁じていた。（発生日: 2012年7月2日）</description>
+    <description>大阪維新の会の梅園周大阪市議は2011年度に英ダイソン社製の高性能掃除機（7万4800円）を購入し、その8割を政務調査費から支出して事務所に置いた。2012年7月2日に大阪市議会が公開した2011年度分の収支報告書で判明した。梅園は「安物を買って壊すより、良いものを長く使い続けた方がいい」と説明した。
+当時の大阪市議会は事務所備品の購入に政務調査費を充てることを認め、1点30万円以上の購入を禁じていた。（発生日: 2012年7月2日）</description>
     <category>公費浪費</category>
   </item>
   <item>
@@ -308,7 +353,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/matsunami-takehisa-unsubmitted-reports-2023/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/matsunami-takehisa-unsubmitted-reports-2023/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>大阪維新の会の松浪武久大阪府議の後援会が、2022年分の政治資金収支報告書を期限までに大阪府選挙管理委員会に提出せず、約4カ月遅れの2023年7月に提出した。松浪は以前にも後援会の収支報告書の未提出で、2020年1月に半年間の会員資格停止処分を受けていた。大阪維新の会は松浪を離党勧告処分とし、松浪は2023年9月12日付で離党した。維新府議団では同年6月にも、橋本和昌府議が2度目の未提出で離党していた。（発生日: 2023年9月12日）</description>
+    <description>大阪維新の会の松浪武久大阪府議の後援会が2022年分の政治資金収支報告書を期限までに大阪府選挙管理委員会に提出せず、約4カ月遅れの2023年7月に提出した。松浪は以前にも後援会の収支報告書の未提出で、2020年1月に半年間の会員資格停止処分を受けていた。大阪維新の会は松浪を離党勧告処分とし、松浪は2023年9月12日付で離党した。維新府議団では同年6月にも、橋本和昌府議が2度目の未提出で離党していた。（発生日: 2023年9月12日）</description>
     <category>違法行為</category>
   </item>
   <item>
@@ -332,7 +377,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/kinoshita-makoto-seichohi-200man/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kinoshita-makoto-seichohi-200man/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>大阪維新の会の木下誠大阪市議（生野区）は、2012年度に市議団の事務スタッフへ複数回依頼し、政務調査費計約200万円を追加で受け取ったが、市議団幹部には報告していなかった。維新市議団は領収書がないなど支出に不備があるとして返還を求め、木下は2013年5月1日に全額を返還した。木下は同日の取材で具体的な使途を問われると「私のなかで考えていたことがいろいろあります」などと明言を避け、同席した坂井良和団長が海外視察の企画を挙げた後に、視察や地下鉄延伸の調査に使う予定だったが取りやめ、口座から動かしていなかったと説明した。幹部には「言う必要はないと思っていた」と述べた。（発生日: 2013年5月1日）</description>
+    <description>大阪維新の会の木下誠大阪市議（生野区）は2012年度に市議団の事務スタッフへ複数回依頼し、政務調査費計約200万円を追加で受け取ったが、市議団幹部には報告していなかった。維新市議団は領収書がないなど支出に不備があるとして返還を求め、木下は2013年5月1日に全額を返還した。木下は同日の取材で具体的な使途を問われると「私のなかで考えていたことがいろいろあります」などと明言を避けた。同席した坂井良和団長が海外視察の企画を挙げた後に、木下は視察や地下鉄延伸の調査に使う予定だったが取りやめ、口座から動かしていなかったと説明した。幹部には「言う必要はないと思っていた」と述べた。（発生日: 2013年5月1日）</description>
     <category>金銭問題</category>
     <category>説明責任放棄</category>
   </item>
@@ -348,8 +393,8 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/ichii-kenta-tablet-seichohi/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/ichii-kenta-tablet-seichohi/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>大阪維新の会の市位謙太大阪市議は、2011年度にタブレット型端末とパソコンを2台ずつ計37万3000円で購入し、その8割を政務調査費から支出した。2012年7月2日に大阪市議会が公開した2011年度分の収支報告書で判明した。市位は「資料をペーパーレスにして自分と秘書で情報共有するため」と説明した。
-当時の大阪市議会は、事務所備品の購入に政務調査費を充てることを認め、1点30万円以上の購入を禁じていた。（発生日: 2012年7月2日）</description>
+    <description>大阪維新の会の市位謙太大阪市議は2011年度にタブレット型端末とパソコンを2台ずつ計37万3000円で購入し、その8割を政務調査費から支出した。2012年7月2日に大阪市議会が公開した2011年度分の収支報告書で判明した。市位は「資料をペーパーレスにして自分と秘書で情報共有するため」と説明した。
+当時の大阪市議会は事務所備品の購入に政務調査費を充てることを認め、1点30万円以上の購入を禁じていた。（発生日: 2012年7月2日）</description>
     <category>公費浪費</category>
   </item>
   <item>
@@ -357,7 +402,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/komori-shigenori-false-absence-2019/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/komori-shigenori-false-absence-2019/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>埼玉維新の会に所属していた草加市議の小森重紀は、2019年7月10日と7月18日に開かれた草加市議会の広報委員会を、私的な理由（病院でのリハビリ）として欠席したが、両日ともリハビリには行っておらず欠席理由が虚偽だったことが判明した。日本維新の会埼玉県総支部は同年10月1日付で小森を除名し、公職の辞任を勧告した。（発生日: 2019年7月）</description>
+    <description>埼玉維新の会に所属していた草加市議の小森重紀は、2019年7月10日と7月18日に開かれた草加市議会の広報委員会を、病院でのリハビリという私的な理由で欠席したが、両日ともリハビリには行っておらず欠席理由が虚偽だったことが判明した。日本維新の会埼玉県総支部は同年10月1日付で小森を除名し、公職の辞任を勧告した。（発生日: 2019年7月）</description>
     <category>議会軽視</category>
     <category>虚偽発言・印象操作</category>
   </item>
@@ -374,7 +419,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/miyawaki-nozomi-seimukatsudohi-jimushohi/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/miyawaki-nozomi-seimukatsudohi-jimushohi/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>大阪維新の会の宮脇希大阪市議は、政党支部の政治資金収支報告書で主たる事務所としている事務所について、政務活動以外の活動はしていないとして、令和3年度（2021年度）の家賃等の事務所費に政務活動費を100%充当していた。住民監査請求を受けた大阪市監査委員は2023年1月20日、政党支部としての活動がある以上は事務所の用途が混在しているとみなさざるを得ず、政務活動費を誤って充当したと認めた。監査委員は、2分の1を超えて充当した額を大阪維新の会大阪市会議員団に請求するよう市長に勧告した。（発生日: 2023年1月20日）</description>
+    <description>大阪維新の会の宮脇希大阪市議は政党支部の政治資金収支報告書で主たる事務所としている事務所について、政務活動以外の活動はしていないとして、令和3年度（2021年度）の家賃等の事務所費に政務活動費を100%充当していた。住民監査請求を受けた大阪市監査委員は2023年1月20日、政党支部としての活動がある以上は事務所の用途が混在しているとみなさざるを得ず、政務活動費を誤って充当したと認めた。監査委員は2分の1を超えて充当した額を大阪維新の会大阪市会議員団に請求するよう市長に勧告した。（発生日: 2023年1月20日）</description>
     <category>公費浪費</category>
   </item>
   <item>
@@ -392,7 +437,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/kitano-reiichi-seimukatsudohi-golf/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/kitano-reiichi-seimukatsudohi-golf/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>大阪維新の会の北野礼一堺市議は、ゴルフコンペの景品購入代などに政務調査費・政務活動費計約1050万円を支出していた。2014年8月31日以降に不適正使用が報道され、議長らが事情聴取と書類調査を行った。北野は過去3年間の政務活動費1050万円を全額返還し、同年9月30日付で議員を辞職した。堺市議会議長は、政務活動費本来の目的から逸脱した使用実態や運用指針を守らない行為の常習化があったと議会報告会で述べた。（発生日: 2014年8月31日）</description>
+    <description>大阪維新の会の北野礼一堺市議はゴルフコンペの景品購入代などに政務調査費・政務活動費計約1050万円を支出していた。2014年8月31日以降に不適正使用が報道され、議長らが事情聴取と書類調査を行った。北野は過去3年間の政務活動費1050万円を全額返還し、同年9月30日付で議員を辞職した。堺市議会議長は政務活動費本来の目的から逸脱した使用実態や運用指針を守らない行為の常習化があったと議会報告会で述べた。（発生日: 2014年8月31日）</description>
     <category>公費浪費</category>
   </item>
   <item>
@@ -408,7 +453,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/izumaru-seiji-chikan-taiho/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/izumaru-seiji-chikan-taiho/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>後に大阪維新の会の堺市議となる伊豆丸精二は、2013年10月7日、大阪市営地下鉄御堂筋線の梅田－淀屋橋間で女性の尻を触ったとして、大阪府迷惑防止条例違反の疑いで大阪府警に現行犯逮捕された。その後、20万円で示談し、不起訴となった。伊豆丸は堺市議在職中に、駅での事情聴取では現行犯逮捕していないと告げられたのに警察署で既に逮捕したと言われたなどとして、逮捕手続きの違法を理由に府と国に1000万円の損害賠償を求めたが、大阪地裁は2018年7月26日に請求を棄却した。（発生日: 2013年10月7日）</description>
+    <description>後に大阪維新の会の堺市議となる伊豆丸精二は2013年10月7日、大阪市営地下鉄御堂筋線の梅田－淀屋橋間で女性の尻を触ったとして、大阪府迷惑防止条例違反の疑いで大阪府警に現行犯逮捕された。その後、20万円で示談し、不起訴となった。伊豆丸は堺市議在職中に、逮捕手続きが違法だったとして府と国に1000万円の損害賠償を求めた。駅での事情聴取では現行犯逮捕していないと告げられたのに警察署で既に逮捕したと言われたなどと主張したが、大阪地裁は2018年7月26日に請求を棄却した。（発生日: 2013年10月7日）</description>
     <category>性的暴行</category>
   </item>
   <item>
@@ -416,8 +461,8 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/imai-atsushi-daigakuin-seichohi/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/imai-atsushi-daigakuin-seichohi/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>大阪維新の会の今井篤大阪市議は、2011年度に京都大学大学院経営管理教育部に入学し、入学金28万2000円の半額を「地方行財政に関する調査研究費」として政務調査費から支出した。2012年7月2日に大阪市議会が公開した2011年度分の収支報告書で判明した。今井は「経営学や組織の経営管理を学ぶ。議員として必要だ」と説明した。
-「地方行財政に関する調査研究費」は政務調査費で認められた項目で、支出の適否は最終的に会派・議員の判断が優先されていた。（発生日: 2012年7月2日）</description>
+    <description>大阪維新の会の今井篤大阪市議は2011年度に京都大学大学院経営管理教育部に入学し、入学金28万2000円の半額を「地方行財政に関する調査研究費」として政務調査費から支出した。2012年7月2日に大阪市議会が公開した2011年度分の収支報告書で判明した。今井は「経営学や組織の経営管理を学ぶ。議員として必要だ」と説明した。
+「地方行財政に関する調査研究費」は政務調査費で認められた項目で、支出の適否については最終的に会派・議員の判断が優先されていた。（発生日: 2012年7月2日）</description>
     <category>公費浪費</category>
   </item>
   <item>
@@ -425,8 +470,8 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/tanno-shoji-jitensha-seichohi/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/tanno-shoji-jitensha-seichohi/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>大阪維新の会の丹野壮治大阪市議は、2011年度に電動アシスト自転車（7万9800円）を購入し、その75％を政務調査費から支出した。2012年7月2日に大阪市議会が公開した2011年度分の収支報告書で判明した。丹野は「坂が多い選挙区を普通の自転車で回るのはしんどい」と説明した。
-当時の大阪市議会は、事務所備品の購入に政務調査費を充てることを認め、1点30万円以上の購入を禁じていた。（発生日: 2012年7月2日）</description>
+    <description>大阪維新の会の丹野壮治大阪市議は2011年度に電動アシスト自転車（7万9800円）を購入し、その75％を政務調査費から支出した。2012年7月2日に大阪市議会が公開した2011年度分の収支報告書で判明した。丹野は「坂が多い選挙区を普通の自転車で回るのはしんどい」と説明した。
+当時の大阪市議会は事務所備品の購入に政務調査費を充てることを認め、1点30万円以上の購入を禁じていた。（発生日: 2012年7月2日）</description>
     <category>公費浪費</category>
   </item>
   <item>
@@ -450,7 +495,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/uenishi-sayuri-absence-trip-2015/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/uenishi-sayuri-absence-trip-2015/</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>維新の党の上西小百合衆院議員は2015年3月13日、2015年度予算案の採決が行われた衆院本会議を急性ウイルス性胃腸炎を理由に欠席したが、医師の診断書を受け取った前日12日の夜には自民党の赤枝恒雄衆院議員と居酒屋などに行き、欠席の2日後の15日には男性秘書とともに京都府宮津市に出かけていた。上西は4月3日の会見で「多大なるご迷惑、そしてご心配をおかけした」と謝罪したが、宮津行きは衆院選の応援のお礼をかねた支援者との会食で「決して遊びの旅行ではなかった」と述べた。同席した橋下徹最高顧問は「病気で飲みに行ったと。これは最悪です。翌日本会議なのに」と述べた。（発生日: 2015年3月13日）</description>
+    <description>維新の党の上西小百合衆院議員は2015年3月13日、2015年度予算案の採決が行われた衆院本会議を急性ウイルス性胃腸炎を理由に欠席した。しかし、医師の診断書を受け取った前日12日の夜には自民党の赤枝恒雄衆院議員と居酒屋などに行き、欠席の2日後の15日には男性秘書とともに京都府宮津市に出かけていた。上西は4月3日の会見で「多大なるご迷惑、そしてご心配をおかけした」と謝罪したが、宮津行きは衆院選の応援のお礼をかねた支援者との会食で「決して遊びの旅行ではなかった」と述べた。同席した橋下徹最高顧問は「病気で飲みに行ったと。これは最悪です。翌日本会議なのに」と述べた。（発生日: 2015年3月13日）</description>
     <category>議会軽視</category>
   </item>
   <item>
@@ -606,7 +651,7 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <link>https://rememberwhodidwhat.github.io/case/motoya-toshio-apa-hotel-nanjing/</link>
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/motoya-toshio-apa-hotel-nanjing/</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
-    <description>アパグループ代表の元谷外志雄は、「南京虐殺事件が中国側のでっちあげであり、存在しなかったことは明らか」などと書いた自著の『理論近現代史学』シリーズをアパホテルの客室に置いていた。2017年1月15日に宿泊客が中国のSNS「微博（ウェイボー）」にその内容を紹介する動画を投稿して批判が広がると、アパグループは17日、公式サイトで「本書籍を客室から撤去することは考えておりません」「一方的な圧力によって主張を撤回するようなことは許されてはならない」とする見解を発表し、南京大虐殺の存在を否定する記述を1300字以上引用した。（発生日: 2017年1月17日）</description>
+    <description>アパグループ代表の元谷外志雄は「南京虐殺事件が中国側のでっちあげであり、存在しなかったことは明らか」などと書いた自著の『理論近現代史学』シリーズをアパホテルの客室に置いていた。2017年1月15日に宿泊客が中国のSNS「微博（ウェイボー）」にその内容を紹介する動画を投稿して批判が広がると、アパグループは17日、公式サイトで「本書籍を客室から撤去することは考えておりません」「一方的な圧力によって主張を撤回するようなことは許されてはならない」とする見解を発表し、南京大虐殺の存在を否定する記述を1300字以上引用した。（発生日: 2017年1月17日）</description>
     <category>歴史認識欠如</category>
   </item>
   <item>
@@ -624,7 +669,7 @@ SUBARUは2017年2月に米海兵隊機の定期整備を始め、2021年6月の�
     <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/dhc-television-news-joshi-takae/</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
     <description>DHCテレビジョンが制作し東京MXが2017年1月に放送した「ニュース女子」は、沖縄県東村高江の米軍ヘリパッド建設に反対する市民を「過激」「テロリスト」などと表現し、反対運動への「日当」や、ヘイトスピーチ反対団体「のりこえねっと」の辛淑玉共同代表を反対運動の「黒幕」とする内容を放送した。
-BPO放送人権委員会は2018年3月8日、「日当」「黒幕」などに真実性の証明がないとして辛氏への名誉毀損を認定し、辛氏に取材していないのに東京MXの考査で問題とされなかったことや、反対運動に朝鮮人や中国人がいるなどと国籍・民族的出自を出して在日韓国人の辛氏と関連づけたことも指摘して、東京MXに勧告を出した。辛氏が起こした名誉毀損訴訟では、東京地裁・東京高裁がDHCテレビジョンに550万円の支払いと謝罪文の掲載を命じ、2023年4月26日に最高裁がDHC側の上告を退けて確定した。（発生日: 2017年1月2日）</description>
+BPO放送人権委員会は2018年3月8日、「日当」「黒幕」などに真実性の証明がないとして辛氏への名誉毀損を認定して、東京MXに勧告を出した。勧告では、辛氏に取材していないのに東京MXの考査で問題とされなかったことや、反対運動に朝鮮人や中国人がいるなどと国籍・民族的出自を出して在日韓国人の辛氏と関連づけたことも指摘した。辛氏が起こした名誉毀損訴訟では、東京地裁・東京高裁がDHCテレビジョンに550万円の支払いと謝罪文の掲載を命じ、2023年4月26日に最高裁がDHC側の上告を退けて確定した。（発生日: 2017年1月2日）</description>
     <category>被害</category>
     <category>虚偽発言・印象操作</category>
     <category>民族差別</category>
@@ -903,57 +948,6 @@ TBS「報道特集」が収支報告書と照らし合わせたところ、こ�
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
     <description>衆院三重4区選出の鈴木英敬が代表を務める自民党支部は、2021年衆院選の直前に、国の公共事業を受注していた13の建設会社から計980万円の寄付を受けた。鈴木氏は公職選挙法違反（国と請負契約を結ぶ者の選挙に関する寄付の禁止）の疑いで書類送検されたが、津地検は2024年4月に「事実を認めるに足る証拠はない」として不起訴にした。日本共産党南部地区の中川民英委員長は5月14日、「選挙活動が盛んな時期の寄付で、選挙に関してなされたものであることは明白」として津検察審査会に審査を申し立てた。鈴木氏は事務所を通じて「正しいご判断がなされるものと考えております」とコメントした。（発生日: 2021年10月）</description>
     <category>金銭問題</category>
-  </item>
-  <item>
-    <title>赤石浩一（デジタル審議官）が内閣官房在任中に民間事業者から約12万円相当の接待を受け平井卓也も一部に同席していた</title>
-    <link>https://rememberwhodidwhat.github.io/case/akaishi-koichi-entertainment-hirai/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/akaishi-koichi-entertainment-hirai/</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    <description>デジタル庁の事務方ナンバー2であるデジタル審議官の赤石浩一は、内閣官房イノベーション総括官だった2020年9〜12月に、民間事業者から3回にわたり飲食代や土産代、タクシーチケットなど計12万340円相当の接待を受け、接待の一部にはデジタル改革担当相の平井卓也も同席していた。デジタル庁は2021年9月24日、国家公務員倫理規程に反するとして赤石氏を減給10分の1（1カ月）の懲戒処分とし、平井氏は大臣給与1カ月分を自主返納した。デジタル庁は9月1日に発足したばかりだった。（発生日: 2020年9月）</description>
-    <category>利権・癒着</category>
-    <category>管理不行き届き</category>
-  </item>
-  <item>
-    <title>藤井比早之（自民）が2024年衆院選の公示日に出陣式に参加した地元市議へポスター貼りの労務者報酬を支払っていた</title>
-    <link>https://rememberwhodidwhat.github.io/case/fujii-hisayuki-poster-fee-campaigning-city-councilor-2024/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/fujii-hisayuki-poster-fee-campaigning-city-councilor-2024/</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    <description>藤井比早之の2024年衆院選の選挙運動費用収支報告書には、公示日の2024年10月15日付で複数の地元議員らへの「労務者報酬」の支払いが記載されていた。9600円を受け取った兵庫県西脇市議の岸本年裕は、公示日に選挙ポスターを貼った対価だと説明し、同日に西脇市で開かれた藤井氏の出陣式に参加して「頑張ろうコール」にも加わったと週刊文春に認めた。総務省は同じ日に選挙運動に従事した者には労務者報酬を支給できないとの見解を示しており、上脇博之は出陣式への参加は「紛れもない選挙運動」だと指摘した。
-藤井氏の事務所は、岸本市議は「ポスターの番号確認のため顔出しのみした」として、法令に則り適切に対応していると回答した。総務相となっていた藤井氏も2026年10月、「法令の規定にのっとり」対応していると述べた。（発生日: 2024年10月15日）</description>
-    <category>選挙工作</category>
-    <category>違法行為</category>
-  </item>
-  <item>
-    <title>菅義偉・稲田朋美・高市早苗の事務所が他の議員から白紙の領収書を受け取り金額を自ら書き込んでいた</title>
-    <link>https://rememberwhodidwhat.github.io/case/suga-inada-takaichi-blank-receipts/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/suga-inada-takaichi-blank-receipts/</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    <description>2016年10月6日の参院予算委で、小池晃（共産）は菅義偉官房長官・稲田朋美防衛相・高市早苗総務相の事務所が、他の自民党議員の政治資金パーティー券代を支払った際に白紙の領収書を受け取り、金額を自分たちで書き込んでいたと追及した。筆跡鑑定によると、2012〜14年の3年間で、菅氏の資金管理団体で約270枚・約1875万円分、稲田氏の資金管理団体で約260枚・約520万円分、政治資金規正法を所管する高市氏が代表の自民党支部で約340枚・約990万円分の領収書が、同じ筆跡だった。
-3閣僚は事務所で金額を書き込んだことを認めたうえで、「パーティー主催者の委託を受けており問題ない」と説明した。高市氏は翌7日の会見で、発行側の領収書の作り方には法律上の規定がないとしたうえで、国会議員を招かないなどの改善策は各党に委ねたいと述べた。（発生日: 2016年10月6日）</description>
-    <category>脱法行為</category>
-    <category>金銭問題</category>
-    <category>金権政治の是正</category>
-  </item>
-  <item>
-    <title>菅原一秀（自民）が選挙区内の有権者にメロンやカニを贈り秘書が支援者の通夜で香典を出していた</title>
-    <link>https://rememberwhodidwhat.github.io/case/sugawara-isshu-melon-crab-condolence-money/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/sugawara-isshu-melon-crab-condolence-money/</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    <description>経済産業相の菅原一秀について、選挙区内の有権者にメロンやカニを贈るためのリストが存在したと元秘書が毎日新聞に証言し、2019年10月24日発売の週刊文春は、菅原氏の秘書が選挙区内の支援者の通夜で香典を出したと報じた。菅原氏は25日、「自分が通夜に出るつもりだったが、台風19号の対応で行けなかった。結果として秘書が香典を出し、私も翌日に持って行った」と説明した。
-菅原氏は24日に「明日、国会で説明します」と話していたが、25日の衆院経済産業委員会が開かれる直前に辞表を提出し、国会では説明しなかった。（発生日: 2019年10月24日）</description>
-    <category>違法行為</category>
-    <category>選挙工作</category>
-    <category>説明責任放棄</category>
-  </item>
-  <item>
-    <title>茂木正（官房長官秘書官）が経産省在職中に公費出張先のホテルへ不倫相手を呼び1人分の料金で宿泊させていた</title>
-    <link>https://rememberwhodidwhat.github.io/case/motegi-tadashi-business-trip-hotel-affair/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/motegi-tadashi-business-trip-hotel-affair/</guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
-    <description>経済産業省の茂木正は2025年に大阪・関西万博の首席国際博覧会統括調整官として大阪へ出張した際、不倫関係にあった女性を公費で宿泊するホテルに呼び寄せ、フロントで記帳させずに1人分の料金で2人で宿泊することを5回にわたり繰り返していたと、月刊「文藝春秋」が2026年6月に報じた。茂木氏は経産副大臣時代の高市早苗の秘書官を務めた側近で、高市政権の発足に伴い官房長官の首席秘書官に起用されていた。
-木原稔官房長官は6月12日の衆院内閣委員会で、茂木氏が1人分の料金で知人女性とホテルに宿泊したと説明した。茂木氏は取材後に追加料金を私費で払い「精算は適正に終了した」と述べていた。政府は6月26日、茂木氏を30日付で交代させると発表した。（発生日: 2025年4月）</description>
-    <category>公費浪費</category>
-    <category>私生活スキャンダル</category>
   </item>
 </channel>
 </rss>
