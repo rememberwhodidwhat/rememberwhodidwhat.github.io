@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sakigake.jp/news/article/20260815CO0042/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sakigake.jp/news/article/20260815CO0042/" target="_blank" rel="noopener">小泉防衛相ら４閣僚が靖国参拝　高市首相、武道館から「遥拝」｜秋田魁新報電子版<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">小泉防衛相ら４閣僚が靖国参拝　高市首相、武道館から「遥拝」｜秋田魁新報電子版</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">小泉進次郎防衛相は終戦の日の１５日、東京・九段北の靖国神社を参拝した。黄川田仁志沖縄北方担当相、城内実経済財政担当相、小野田紀美経済安全保障担当相も参拝。自民党の鈴木俊一幹事長ら党幹部３人はそろって…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sakigake.jp/news/article/20260422CO0121/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sakigake.jp/news/article/20260422CO0121/" target="_blank" rel="noopener">高市首相、靖国神社に玉串料　春季例大祭、小林政調会長が参拝｜秋田魁新報電子版<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">高市首相、靖国神社に玉串料　春季例大祭、小林政調会長が参拝｜秋田魁新報電子版</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">高市早苗首相は２２日、東京・九段北の靖国神社の春季例大祭に合わせ、自民党の有村治子総務会長を通じて自民総裁として私費で玉串料を納めた。この他、自民の小林鷹之政調会長、城内実日本成長戦略担当相が参拝し…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.cnbc.com/2023/08/05/x-commandeers-music-handle-from-user-with-half-a-million-followers.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.cnbc.com/2023/08/05/x-commandeers-music-handle-from-user-with-half-a-million-followers.html" target="_blank" rel="noopener">X, formerly Twitter, commandeers &#39;@music&#39; handle from user with half a million followers<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">X, formerly Twitter, commandeers &#39;@music&#39; handle from user with half a million followers</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">Elon Musk-led X Corp. has commandeered &#34;@music&#34; from a long-time Twitter user, software developer Jeremy Vaught.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.rollingstone.com/culture/culture-news/twitter-seizes-music-handle-1234801321/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.rollingstone.com/culture/culture-news/twitter-seizes-music-handle-1234801321/" target="_blank" rel="noopener">X, Formerly Twitter, Seizes @Music Handle From Its Longtime User, Who Is &#39;Super Pissed&#39;<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">X, Formerly Twitter, Seizes @Music Handle From Its Longtime User, Who Is &#39;Super Pissed&#39;</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,12 +417,12 @@
         
         <div class="source-desc">X, formerly Twitter, requisitioned the handle for @Music from its original account owner as the website continues its rebrand.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://arstechnica.com/tech-policy/2023/08/x-user-super-pissed-that-musk-ordered-takeover-of-his-music-account/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://arstechnica.com/tech-policy/2023/08/x-user-super-pissed-that-musk-ordered-takeover-of-his-music-account/" target="_blank" rel="noopener">X user “super pissed” that Musk ordered takeover of his @music account<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">X user “super pissed” that Musk ordered takeover of his @music account</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -430,7 +433,7 @@
         
         <div class="source-desc">X user quits paying for Twitter Blue to protest X commandeering his account.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

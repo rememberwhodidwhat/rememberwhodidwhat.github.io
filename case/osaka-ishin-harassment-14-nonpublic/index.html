@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1174" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1174" target="_blank" rel="noopener">維新のハラスメント調査は、自己申告で14件。調査後、処分を検討するも、内容は非公開の方針<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">維新のハラスメント調査は、自己申告で14件。調査後、処分を検討するも、内容は非公開の方針</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">維新のハラスメント調査は、自己申告で14件あったとのこと。また、事実調査後、処分を検討するといいつつ、内容は非公開の方針。「内容によって処分を検討」といいますが、事実が非公開では、その処分が適切だったかどうか、判断ができるでしょうか？ また調査は「大阪維新の会」のみ。地方議員だけで750人をかかえる</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/2/https://www3.nhk.or.jp/kansai-news/20230616/2000074940.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/2/https://www3.nhk.or.jp/kansai-news/20230616/2000074940.html" target="_blank" rel="noopener">大阪維新の会 議員ら対象の調査で１４人がハラスメント申告 ｜NHK 関西のニュース<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">大阪維新の会 議員ら対象の調査で１４人がハラスメント申告 ｜NHK 関西のニュース</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,12 +415,12 @@
         
         <div class="source-desc">【NHK】大阪維新の会の横山幹事長は記者団に対し、党所属の議員らを対象にハラスメントの有無に関する調査を行った結果、１４人から申告があったことを明ら…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/2/https://www.mbs.jp/news/kansainews/20230616/GE00050530.shtml" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/2/https://www.mbs.jp/news/kansainews/20230616/GE00050530.shtml" target="_blank" rel="noopener">大阪維新パワハラ・セクハラ調査『約340人中14人から申告』必要に応じて処分を検討<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">大阪維新パワハラ・セクハラ調査『約340人中14人から申告』必要に応じて処分を検討</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -428,7 +431,7 @@
         
         <div class="source-desc">大阪維新の会がパワハラ・セクハラなどに関する調査を行い、１４人から申告があったことがわかりました。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -439,9 +442,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

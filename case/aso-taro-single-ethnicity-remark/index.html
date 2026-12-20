@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik19/2020-02-07/2020020704_01_1.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik19/2020-02-07/2020020704_01_1.html" target="_blank" rel="noopener">麻生暴言 擁護の閣議決定／「一つの民族」 アイヌ新法否定<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">麻生暴言 擁護の閣議決定／「一つの民族」 アイヌ新法否定</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">麻生太郎副総理兼財務相が2020年1月13日、福岡県直方市の国政報告会で「（日本は）一つの民族」と発言したことについて、政府が閣議決定でこれを擁護し、麻生氏本人も具体的な訂正を示さなかったことを報じる記事。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ryukyushimpo.jp/editorial/entry-1057750.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ryukyushimpo.jp/editorial/entry-1057750.html" target="_blank" rel="noopener">＜社説＞麻生氏の不適切発言　閣僚としての見識を疑う<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">＜社説＞麻生氏の不適切発言　閣僚としての見識を疑う</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,7 +417,7 @@
         
         <div class="source-desc">またしても見識を疑わせる発言が飛び出した。麻生太郎副総理兼財務相である。 　13日に福岡県直方市で開かれた国政報告会で「２千年の長きにわたって一つの言葉、一つの民族、一つの王朝が続いているなんていう国はここしかない」と […]</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

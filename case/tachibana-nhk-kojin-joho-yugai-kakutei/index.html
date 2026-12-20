@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -385,10 +388,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXZQOUE23A060T20C23A3000000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXZQOUE23A060T20C23A3000000/" target="_blank" rel="noopener">立花孝志元党首、有罪確定へ　NHK契約者情報を悪用 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">立花孝志元党首、有罪確定へ　NHK契約者情報を悪用 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -399,12 +402,12 @@
         
         <div class="source-desc">最高裁第3小法廷（今崎幸彦裁判長）は、NHK受信契約に関する個人情報を不正に取得し、インターネット上に流出させるとNHKに迫ったとして、不正競争防止法違反や威力業務妨害などの罪に問われた旧NHK党で党首だった立花孝志被告（55）の上告を棄却する決定をした。22日付。懲役2年6月、執行猶予4年の一、二審判決が確定する。被告側は「正当な政治活動だ」と主張したが、一審・東京地裁判決は、情報を人質のよ</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.tokyo-sports.co.jp/articles/-/144484" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.tokyo-sports.co.jp/articles/-/144484" target="_blank" rel="noopener">立花孝志氏〝ムショ行き〟回避で苦虫のＮＨＫ　裁判所は「へずまりゅう認定」せず<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">立花孝志氏〝ムショ行き〟回避で苦虫のＮＨＫ　裁判所は「へずまりゅう認定」せず</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -415,7 +418,7 @@
         
         <div class="source-desc">立花党首の“へずまりゅう認定”はならず。ＮＨＫへの威力業務妨害などの罪に問われた「ＮＨＫと裁判してる党弁護士法７２条違反で」（ＮＨＫ党）の党首・立花孝志被告（５４）に対し、東京地裁は２０日、懲...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

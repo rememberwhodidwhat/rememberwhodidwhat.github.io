@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.cnn.co.jp/tech/35197557.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.cnn.co.jp/tech/35197557.html" target="_blank" rel="noopener">マスク氏、記者らのアカウント凍結を条件付きで解除<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">マスク氏、記者らのアカウント凍結を条件付きで解除</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">米ツイッターのイーロン・マスク最高経営責任者（ＣＥＯ）は１７日、先に発表した米記者らのツイッター・アカウント凍結を解除すると発表した。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.npr.org/2022/12/15/1143291081/twitter-suspends-journalists-elon-musk-jet" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.npr.org/2022/12/15/1143291081/twitter-suspends-journalists-elon-musk-jet" target="_blank" rel="noopener">Twitter suspends several journalists who shared information about Musk&#39;s jet<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Twitter suspends several journalists who shared information about Musk&#39;s jet</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,7 +416,7 @@
         
         <div class="source-desc">Press advocates said the move sets a dangerous precedent and worried about future moves against journalists who cover the billionaire.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

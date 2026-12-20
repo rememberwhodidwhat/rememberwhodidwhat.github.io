@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.j-cast.com/2025/07/17506014.html?p=all" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.j-cast.com/2025/07/17506014.html?p=all" target="_blank" rel="noopener">日本自閉症協会、「そもそも発達障害など存在しない」公言の参政党を批判　「まったく間違っています」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">日本自閉症協会、「そもそも発達障害など存在しない」公言の参政党を批判　「まったく間違っています」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,7 +401,7 @@
         
         <div class="source-desc">一般社団法人日本自閉症協会の公式Xが2025年7月16日、「発達障害など存在しない」と主張する「ある政党」を批判した。「根拠のない主張で私たち当事者や家族を苦しめないで」協会は16日の投稿で、「ある政党が『そもそも発達障害など存在しない』と公言していますが、これはまったく間違っています」と指摘した。投稿では「WHOや米国精神医学会には診断基準があり、日本には超党派の議員立法により成立した発達障害支</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -409,9 +412,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

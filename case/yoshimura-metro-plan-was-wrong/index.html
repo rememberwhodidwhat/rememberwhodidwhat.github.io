@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.chunichi.co.jp/article/147700" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.chunichi.co.jp/article/147700" target="_blank" rel="noopener">吉村府知事、『大阪都』住民投票否決に「僕の考えが間違っていた」 一夜明け心境、進退について多くを語らず：中日スポーツ・東京中日スポーツ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">吉村府知事、『大阪都』住民投票否決に「僕の考えが間違っていた」 一夜明け心境、進退について多くを語らず：中日スポーツ・東京中日スポーツ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,12 +398,12 @@
         
         <div class="source-desc">大阪府の吉村洋文知事（45）が2日、フジテレビ系「とくダネ！」にリモート出演。「大阪都構想」の住民投票否決から一夜明けて、現在の心境を...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.businessinsider.jp/article/223361/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.businessinsider.jp/article/223361/" target="_blank" rel="noopener">「大阪都構想」とは、結局何だったのか——「反対」多数も差はわずか1.26%。公明協力も覆せず、松井市長は2023年政界引退へ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「大阪都構想」とは、結局何だったのか——「反対」多数も差はわずか1.26%。公明協力も覆せず、松井市長は2023年政界引退へ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -411,7 +414,7 @@
         
         <div class="source-desc">反対多数となった「大阪都構想」の住民投票。票差は「反対」が1万7000票あまり上回ったが、割合で見ると差はわずか1.26%。最後の最後まで賛否は拮抗した。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -422,9 +425,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

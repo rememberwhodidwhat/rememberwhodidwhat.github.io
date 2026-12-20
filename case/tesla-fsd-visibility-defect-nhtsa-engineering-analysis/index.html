@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@ NHTSAは、テスラのカメラベースのシステムが逆光・砂塵など
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.insurancejournal.com/news/national/2026/03/20/862650.htm" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.insurancejournal.com/news/national/2026/03/20/862650.htm" target="_blank" rel="noopener">NHTSA Upgrades Probe into 3.2M Teslas Over Self-Driving Crashes<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">NHTSA Upgrades Probe into 3.2M Teslas Over Self-Driving Crashes</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,12 +398,12 @@ NHTSAは、テスラのカメラベースのシステムが逆光・砂塵など
         
         <div class="source-desc">The National Highway Traffic Safety Administration on Thursday escalated its probe into 3.2 million Tesla vehicles with Full Self-Driving</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://techcrunch.com/2026/03/19/feds-intensify-investigation-into-teslas-full-self-driving-supervised-software/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://techcrunch.com/2026/03/19/feds-intensify-investigation-into-teslas-full-self-driving-supervised-software/" target="_blank" rel="noopener">Feds intensify investigation into Tesla&#39;s Full Self-Driving (Supervised) software<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Feds intensify investigation into Tesla&#39;s Full Self-Driving (Supervised) software</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -411,7 +414,7 @@ NHTSAは、テスラのカメラベースのシステムが逆光・砂塵など
         
         <div class="source-desc">The National Highway Traffic Safety Administration has upgraded its probe after finding more instances of Tesla&#39;s driving software struggling in low-visibility conditions.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

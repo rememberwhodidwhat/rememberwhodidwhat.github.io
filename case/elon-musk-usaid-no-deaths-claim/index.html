@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://baptistnews.com/article/as-worldwide-deaths-mount-musk-insists-doge-cuts-didnt-kill-anyone/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://baptistnews.com/article/as-worldwide-deaths-mount-musk-insists-doge-cuts-didnt-kill-anyone/" target="_blank" rel="noopener">As worldwide deaths mount, Musk insists DOGE cuts didn&#39;t kill anyone<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">As worldwide deaths mount, Musk insists DOGE cuts didn&#39;t kill anyone</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">The world’s richest man continues to claim his destruction of USAID one year ago last week hasn’t caused a single death worldwide.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.mediaite.com/media/news/nyt-columnist-hammers-elon-musks-claim-that-no-one-has-died-from-spending-cuts-with-accounts-of-deaths-including-children/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.mediaite.com/media/news/nyt-columnist-hammers-elon-musks-claim-that-no-one-has-died-from-spending-cuts-with-accounts-of-deaths-including-children/" target="_blank" rel="noopener">NYT Columnist Hammers Elon Musk’s Claim That ‘No One Has Died’ From Spending Cuts with Accounts of Deaths, Including Children<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">NYT Columnist Hammers Elon Musk’s Claim That ‘No One Has Died’ From Spending Cuts with Accounts of Deaths, Including Children</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,12 +416,12 @@
         
         <div class="source-desc">Nicholas Kristof offered a report on deaths of people relying on U.S. aid in response to Elon Musk saying &#34;no one has died&#34; from any such aid being cut off.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.ksjd.org/2025-05-28/aid-groups-say-usaid-cuts-are-already-having-deadly-consequences" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.ksjd.org/2025-05-28/aid-groups-say-usaid-cuts-are-already-having-deadly-consequences" target="_blank" rel="noopener">Aid groups say USAID cuts are already having deadly consequences<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Aid groups say USAID cuts are already having deadly consequences</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -429,7 +432,7 @@
         
         <div class="source-desc">Secretary of State Marco Rubio said at a hearing last week that no one has died from USAID cuts. But aid groups say abruptly shutting down those programs is having deadly consequences.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

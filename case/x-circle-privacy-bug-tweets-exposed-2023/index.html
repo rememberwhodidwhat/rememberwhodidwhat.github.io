@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://techcrunch.com/2023/04/10/twitter-circle-bug-not-private/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://techcrunch.com/2023/04/10/twitter-circle-bug-not-private/" target="_blank" rel="noopener">Twitter Circle tweets are not that private anymore<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Twitter Circle tweets are not that private anymore</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">PSA: Do not post your deepest darkest secrets on your Twitter Circle. It might surface on your Followers&#39; For You timeline.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.bleepingcomputer.com/news/security/twitter-says-security-incident-exposed-private-circle-tweets/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.bleepingcomputer.com/news/security/twitter-says-security-incident-exposed-private-circle-tweets/" target="_blank" rel="noopener">Twitter says &#39;security incident&#39; exposed private Circle tweets<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Twitter says &#39;security incident&#39; exposed private Circle tweets</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">Twitter disclosed that a &#39;security incident&#39; caused private tweets sent to Twitter Circles to show publicly to users outside of the Circle.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik20/2020-09-25/2020092515_01_1.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik20/2020-09-25/2020092515_01_1.html" target="_blank" rel="noopener">旧統一協会系団体に会費/加藤官房長官　１４年・１６年に/反社会的活動との関係　説明責任| 「しんぶん赤旗」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">旧統一協会系団体に会費/加藤官房長官　１４年・１６年に/反社会的活動との関係　説明責任| 「しんぶん赤旗」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,7 +396,7 @@
         
         <div class="source-desc">菅義偉政権で官房長官に就任した加藤勝信衆院議員が代表の自由民主党岡山県第５選挙区支部が、これまでに複数回、旧統一協会（世界平和統一家庭連合に改称）系の団体に会費を支払っていたことが政治資金収支報告書か</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

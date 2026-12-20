@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20251216112233/https://justideahotline.com/2022/08/14/babanobuyuki-scandal/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20251216112233/https://justideahotline.com/2022/08/14/babanobuyuki-scandal/" target="_blank" rel="noopener">馬場伸幸の不祥事や問題発言の一覧！暴力団からの違法献金やルッキズム問題は本当？<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">馬場伸幸の不祥事や問題発言の一覧！暴力団からの違法献金やルッキズム問題は本当？</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,7 +399,7 @@
         
         <div class="source-desc">日本維新の会の結党以来初となる代表戦が予定されており、3人の候補者が立候補していますが、現在代表を務める松井一郎氏はその中でも馬場伸幸氏を支持することを明らかにしています。馬場伸幸氏は過去不祥事や問題発言は他にもあるのでしょうか？こちらを調べたので紹介します。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

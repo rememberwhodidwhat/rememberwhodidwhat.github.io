@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sankei.com/article/20261204-GZD2LG5KQZKNVMLS2ZS42EGLYY/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sankei.com/article/20261204-GZD2LG5KQZKNVMLS2ZS42EGLYY/" target="_blank" rel="noopener">国民民主、浅野哲副代表処分へ　衆院議員会館での政治資金パーティー問題　野党に飛び火<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">国民民主、浅野哲副代表処分へ　衆院議員会館での政治資金パーティー問題　野党に飛び火</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">国民民主党の榛葉賀津也幹事長は4日の記者会見で、労働組合系の政治団体による衆院議員会館での政治資金パーティー開催を受け、利用を申請した浅野哲副代表を党として処分すると表明した。会館での政治資金パーティーは衆院内規に違反し、責任は浅野氏にあ…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sankei.com/article/20261205-VM2TJMT6TFDNDER6VDNYZUK3OI/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sankei.com/article/20261205-VM2TJMT6TFDNDER6VDNYZUK3OI/" target="_blank" rel="noopener">榛葉氏、会館パーティー「責任は全て浅野議員」　役職辞任評価、関氏に「やっていないね」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">榛葉氏、会館パーティー「責任は全て浅野議員」　役職辞任評価、関氏に「やっていないね」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">国民民主党の榛葉賀津也幹事長は4日の記者会見で、労働組合系政治団体が衆院議員会館で開いた政治資金パーティーを巡り、会場を手配した浅野哲副代表について、「どういう理由であれ、今回の責任は全て浅野議員にある」と強調した。一方、党の全役職の辞任…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

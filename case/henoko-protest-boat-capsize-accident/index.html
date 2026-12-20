@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -385,10 +388,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ja.wikipedia.org/wiki/辺野古沖抗議船転覆事故" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ja.wikipedia.org/wiki/辺野古沖抗議船転覆事故" target="_blank" rel="noopener">辺野古沖抗議船転覆事故<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">辺野古沖抗議船転覆事故</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
           2026-03-22
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://lovehenoko.org/辺野古沖での船舶転覆事故に対する謝罪と対応について/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://lovehenoko.org/辺野古沖での船舶転覆事故に対する謝罪と対応について/" target="_blank" rel="noopener">辺野古沖での船舶転覆事故に対する謝罪と対応について<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">辺野古沖での船舶転覆事故に対する謝罪と対応について</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,12 +416,12 @@
         
         <div class="source-desc">2026年3月16日の辺野古沖抗議船転覆事故を受け、運航団体であるヘリ基地反対協議会が事故当日に発表した謝罪・説明の声明。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://lovehenoko.org/事故後対応および安全管理の不備に関するお詫び/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://lovehenoko.org/事故後対応および安全管理の不備に関するお詫び/" target="_blank" rel="noopener">事故後対応および安全管理の不備に関するお詫び<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">事故後対応および安全管理の不備に関するお詫び</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -429,7 +432,7 @@
         
         <div class="source-desc">2026年5月1日ヘリ基地反対協議会　2026年3月16日に発生した船舶事故により、かけがえのない大切なお子様を亡くされたご遺族に計り知れない悲しみと苦しみをもたらしたこと、また、負傷された生徒様、保護者・学校関係者の皆様に心より深くお詫び...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

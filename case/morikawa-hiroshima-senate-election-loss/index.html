@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -378,10 +381,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.chugoku-np.co.jp/articles/-/185910" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.chugoku-np.co.jp/articles/-/185910" target="_blank" rel="noopener">森川さん、出遅れで支持広がらず　参院選広島選挙区 | 中国新聞デジタル<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">森川さん、出遅れで支持広がらず　参院選広島選挙区 | 中国新聞デジタル</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -392,12 +395,12 @@
         
         <div class="source-desc">参院選広島選挙区に立候補した日本維新の会新人の森川央さん（46）の初挑戦は実らなかった。広島県内各地で党の政策を訴えたが、支持を広げきれず、自民党と旧民主党系が改選2議席を分け合う構図を崩せなかった...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkan-gendai.com/articles/view/life/306703" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkan-gendai.com/articles/view/life/306703" target="_blank" rel="noopener">維新は京都をナメとるんか！ “スネ傷市議”森川央氏をシレっと広島で擁立のア然｜日刊ゲンダイDIGITAL<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">維新は京都をナメとるんか！ “スネ傷市議”森川央氏をシレっと広島で擁立のア然｜日刊ゲンダイDIGITAL</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,7 +411,7 @@
         
         <div class="source-desc">「維新はウチらをナメとるわ」──。京都の有権者があきれている。日本維新の会が参院選の公示ギリギリのタイミングで、広島選挙区から公認候補の擁立を発表した。　出馬を表明したのは京都市議の森川央氏（46）。10日に広島県庁で会見し、馬場伸幸・共同代表と空本誠喜・県幹事長が同席す…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://forbesjapan.com/articles/detail/77917" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://forbesjapan.com/articles/detail/77917" target="_blank" rel="noopener">マスクのAIデータセンター、発電施設から「発がん物質」放出で非難 | Forbes JAPAN 公式サイト（フォーブス ジャパン）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">マスクのAIデータセンター、発電施設から「発がん物質」放出で非難 | Forbes JAPAN 公式サイト（フォーブス ジャパン）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">イーロン・マスクの人工知能（AI）企業であるxAI（エックスエーアイ）は、米テネシー州メンフィスにある巨大データセンターColossus（コロッサス）の稼働を急ぐあまり、電力の供給を自然災害時の電力復旧に使われる天然ガス発電タービンに頼って...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://naacp.org/articles/naacp-sues-xai-illegal-pollution-data-center-power-plant" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://naacp.org/articles/naacp-sues-xai-illegal-pollution-data-center-power-plant" target="_blank" rel="noopener">NAACP Sues xAI for Illegal Pollution from Data Center Power Plant<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">NAACP Sues xAI for Illegal Pollution from Data Center Power Plant</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,12 +417,12 @@
         
         <div class="source-desc">NAACP sued xAI and its subsidiary, MZX Tech, for the tech companies’ unlawful operation of dozens of unpermitted methane gas turbines to power its Colossus 2 data center in South Memphis. The Southern Environmental Law Center and Earthjustice are representing the Mississippi State Conference of the NAACP and the national NAACP.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.route-fifty.com/management/2026/06/department-justice-sides-elon-musks-xai-southaven-lawsuit/414240/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.route-fifty.com/management/2026/06/department-justice-sides-elon-musks-xai-southaven-lawsuit/414240/" target="_blank" rel="noopener">Department of Justice sides with Elon Musk’s xAI in Southaven lawsuit<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Department of Justice sides with Elon Musk’s xAI in Southaven lawsuit</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -430,7 +433,7 @@
         
         <div class="source-desc">The lawsuit, filed by the NAACP, claims that xAI is illegally operating gas turbines to power its data centers in Southaven and Memphis.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

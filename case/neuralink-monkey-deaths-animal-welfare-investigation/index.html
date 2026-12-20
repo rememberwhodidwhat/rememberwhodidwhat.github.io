@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@ Neuralinkは2022年2月、カリフォルニア大学デービス校の霊長類
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://forbesjapan.com/articles/detail/52644" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://forbesjapan.com/articles/detail/52644" target="_blank" rel="noopener">マスクの脳デバイス企業に「動物虐待」疑惑、米当局が調査<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">マスクの脳デバイス企業に「動物虐待」疑惑、米当局が調査</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@ Neuralinkは2022年2月、カリフォルニア大学デービス校の霊長類
         
         <div class="source-desc">イーロン・マスクが運営する、人間の脳とコンピュータを接続するデバイスを開発するスタートアップ「ニューラリンク（Neuralink）」が、動物福祉法違反の疑いで連邦政府から調査を受けている。ロイターが12月5日、同社の動物実験に関するスタッフ...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.cnn.co.jp/tech/35183725.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.cnn.co.jp/tech/35183725.html" target="_blank" rel="noopener">マスク氏の脳インプラント企業、サルの死を認める　動物虐待は否定<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">マスク氏の脳インプラント企業、サルの死を認める　動物虐待は否定</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,7 +416,7 @@ Neuralinkは2022年2月、カリフォルニア大学デービス校の霊長類
         
         <div class="source-desc">米実業家イーロン・マスク氏の脳インプラント企業「ニューラルリンク」は１８日までに、同社の実験に使われたサルが死んだことを認めた。ただ、動物虐待の疑いは否定している。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

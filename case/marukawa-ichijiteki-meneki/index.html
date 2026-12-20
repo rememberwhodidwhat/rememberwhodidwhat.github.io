@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20210702034209/https://www.tokyo-np.co.jp/article/114149" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20210702034209/https://www.tokyo-np.co.jp/article/114149" target="_blank" rel="noopener">厚労省も使わない…丸川五輪担当相の「一次的な免疫」発言に批判殺到　2回目接種は必要ないの？：東京新聞 TOKYO Web<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">厚労省も使わない…丸川五輪担当相の「一次的な免疫」発言に批判殺到　2回目接種は必要ないの？：東京新聞 TOKYO Web</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">丸川珠代五輪担当相が６月２９日の記者会見で、東京五輪のボランティアに対する新型コロナウイルスのワクチン接種について「１回目の接種で、ま...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.daily.co.jp/gossip/2021/06/30/0014460213.shtml" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.daily.co.jp/gossip/2021/06/30/0014460213.shtml" target="_blank" rel="noopener">丸川五輪相「一次的な免疫」発言　専門家が完全否定「医学的には全く理解不能」/デイリースポーツ online<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">丸川五輪相「一次的な免疫」発言　専門家が完全否定「医学的には全く理解不能」/デイリースポーツ online</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">フジテレビ系「バイキングＭＯＲＥ」が３０日、丸川珠代五輪相が２９日の閣議後の定例会見の内容を取り上げ、「１回目の接種で一次的な免疫をつけていただくということ」との発言に、愛知医科大学病院感染症科・三鴨廣繁氏は「国民にわかりやすい言葉で説明さ...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

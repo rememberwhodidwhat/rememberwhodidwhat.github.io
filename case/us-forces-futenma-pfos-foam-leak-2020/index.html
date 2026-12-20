@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ryukyushimpo.jp/news/entry-1105474.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ryukyushimpo.jp/news/entry-1105474.html" target="_blank" rel="noopener">「子どもたちの体に何かあったら」　泡消火剤が普天間基地外に流出　住民から不安の声<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「子どもたちの体に何かあったら」　泡消火剤が普天間基地外に流出　住民から不安の声</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">米軍普天間飛行場内から基地外へ流出する泡消火剤＝10日午後6時11分ごろ、宜野湾市真栄原（金良孝矢撮影） 　【宜野湾】米軍普天間飛行場から有機フッ素化合物「PFOS」を含む泡消火剤が流出した10日夕、現場周辺には宜野湾市 […]</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ryukyushimpo.jp/news/entry-1185493.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ryukyushimpo.jp/news/entry-1185493.html" target="_blank" rel="noopener">泡消火剤流出、米軍のバーベキューが原因　格納庫近くで装置作動<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">泡消火剤流出、米軍のバーベキューが原因　格納庫近くで装置作動</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">米軍普天間飛行場から流出し、住宅地に迫る泡消火剤＝4月11日午前８時17分ごろ、宜野湾市大謝名（金良孝矢撮影） 　在沖米海兵隊は４日、米軍普天間飛行場で今年４月１０日に泡消火剤が流出した事故について、海兵隊員が格納庫近く […]</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

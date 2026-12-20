@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://digital.asahi.com/articles/ASV862J27V86ULFA01MM.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://digital.asahi.com/articles/ASV862J27V86ULFA01MM.html" target="_blank" rel="noopener">エース級の財務官僚が異例転出へ　官邸幹部「協力的でなかったから」：朝日新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">エース級の財務官僚が異例転出へ　官邸幹部「協力的でなかったから」：朝日新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">7日発表予定の財務省人事が波紋を呼んでいる。将来の次官候補と言われている一松（ひとつまつ）旬（じゅん）・主計局次長が東京税関長に転出する案で、エース級の財務官僚がこのポストに就くのは異例。消費減税な…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://gendai.media/articles/-/170682" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://gendai.media/articles/-/170682" target="_blank" rel="noopener">財務省エース「異例左遷」の裏に「高市応援団のドン」との確執<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">財務省エース「異例左遷」の裏に「高市応援団のドン」との確執</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">財務省主計局次長から東京税関長に異例の転出をした一松旬氏が、奈良県副知事時代の2018年に、高市早苗総理の支援団体「高市早苗総理を総理大臣にする奈良の会」の会長・安東範明氏（奈良県医師会会長）と、奈良県内に限り診療報酬を一律で引き下げる「地域別診療報酬」の導入を巡り、対立関係にあったことが『週刊現代』の取材でわかった。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

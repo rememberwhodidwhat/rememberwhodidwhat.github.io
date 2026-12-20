@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.afpbb.com/articles/-/2846228" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.afpbb.com/articles/-/2846228" target="_blank" rel="noopener">野田首相、福島第1原発の「冷温停止」を宣言<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">野田首相、福島第1原発の「冷温停止」を宣言</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">【12月16日 AFP】東京電力（TEPCO）福島第1原子力発電所の事故について、野田佳彦（Yoshihiko Noda）首相は16日、政府の原子力災害対策本部の会合で「冷温停止状態に達し、事故そのものは収束に至った」と宣言した。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.j-cast.com/2011/12/17116763.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.j-cast.com/2011/12/17116763.html" target="_blank" rel="noopener">原発事故「収束宣言」に波紋　ネット調査で9割以上「妥当ではない」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">原発事故「収束宣言」に波紋　ネット調査で9割以上「妥当ではない」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,12 +413,12 @@
         
         <div class="source-desc">政府が東京電力福島第1原子力発電所の事故について、事故収束に向けた工程表の「ステップ2」が終了し、「冷温停止状態」を宣言したことについて、世論からも異論が続出している。現時点では報道各社による世論調査の結果は発表されていないが、ネット上の調査では、実に9割以上が違和感を表明している。東京新聞社説「幕引きとはあきれ返る」野田首相の「収束宣言」に疑問の声が相次いでいる野田佳彦首相は2011年12月16</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://csmonitor.com/World/Global-News/2011/1216/Skeptics-cast-doubt-on-Fukushima-status-even-as-Japan-declares-nuclear-reactors-stable" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://csmonitor.com/World/Global-News/2011/1216/Skeptics-cast-doubt-on-Fukushima-status-even-as-Japan-declares-nuclear-reactors-stable" target="_blank" rel="noopener">Skeptics cast doubt on Fukushima status, even as Japan declares nuclear reactors &#39;stable&#39;<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Skeptics cast doubt on Fukushima status, even as Japan declares nuclear reactors &#39;stable&#39;</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -426,7 +429,7 @@
         
         <div class="source-desc">Japan&#39;s government declared that the damaged reactors from the Fukushima disaster were &#39;stable.&#39; Not everyone is convinced.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

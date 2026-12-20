@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -391,10 +394,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.yahoo.co.jp/articles/021fcab1abfa11c93d7e6a013757a48594f432ac" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.yahoo.co.jp/articles/021fcab1abfa11c93d7e6a013757a48594f432ac" target="_blank" rel="noopener">陸自部隊のロゴに批判、使用中止　生成AIで作成（共同通信）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">陸自部隊のロゴに批判、使用中止　生成AIで作成（共同通信）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -405,12 +408,12 @@
         
         <div class="source-desc">陸上自衛隊第1師団の第1普通科連隊（東京都練馬区）がX（旧ツイッター）に公開した部隊の新たなロゴに「好戦的」「悪趣味」などと批判が相次ぎ、使用を中止したことが3日分かった。迷彩服を着たゾウが小銃を持</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jprime.jp/articles/-/41936" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jprime.jp/articles/-/41936" target="_blank" rel="noopener">陸上自衛隊が公開した“新ロゴ”に「殺意丸出し」「禍々しくて気持ち悪い」批判殺到、衝撃の“ドクロ”デザイン《2026年5月choice》<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">陸上自衛隊が公開した“新ロゴ”に「殺意丸出し」「禍々しくて気持ち悪い」批判殺到、衝撃の“ドクロ”デザイン《2026年5月choice》</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -421,7 +424,7 @@
         
         <div class="source-desc">ホルムズ海峡の封鎖をめぐり、未だ緊迫した状態が続く中東情勢。アメリカのドナルド・トランプ大統領が日本に対して自衛隊の艦船派遣を求めたことも話題になったが、ネット上ではそんな“国を守る組織”のとある発信が物議を醸している《2026年5月choice》。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

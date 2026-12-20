@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.cnn.co.jp/tech/35117481.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.cnn.co.jp/tech/35117481.html" target="_blank" rel="noopener">フェイスブックのザッカーバーグＣＥＯ、議会証言で謝罪へ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">フェイスブックのザッカーバーグＣＥＯ、議会証言で謝罪へ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">米フェイスブックのザッカーバーグ最高経営責任者（ＣＥＯ）が１０、１１の両日、個人情報流出問題などについて米議会で証言する。下院エネルギー・商業委員会が９日に公表した証言の草稿によると、同氏は問題の責任を認めて謝罪し、再発防止策を示す構えだ。 - (1/2)</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXMZO29242870R10C18A4000000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXMZO29242870R10C18A4000000/" target="_blank" rel="noopener">フェイスブックCEO「私の過ち」　米議会で謝罪 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">フェイスブックCEO「私の過ち」　米議会で謝罪 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,7 +417,7 @@
         
         <div class="source-desc">【ワシントン=中西豊紀、シリコンバレー=白石武志】米フェイスブックのマーク・ザッカーバーグ最高経営責任者（CEO）は10日、偽ニュースのまん延や個人情報の不正流出問題にからみ米上院の委員会で証言した。スーツにネクタイ姿で臨んだ同氏は冒頭で「（サイトの）悪用について十分な手を打てていなかった」と説明。そのうえで「私の過ちだ。申し訳ない」と謝罪した。米上院の司法委員会と商業科学運輸委員会が合同で開</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

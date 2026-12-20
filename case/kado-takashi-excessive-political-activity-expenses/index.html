@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kobe-np.co.jp/news/society/202607/0020549255.shtml" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kobe-np.co.jp/news/society/202607/0020549255.shtml" target="_blank" rel="noopener">門県議、レンタカー無許可営業　選挙運動用の車などを党公認候補に有償貸し出し　兵庫維新が調査<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">門県議、レンタカー無許可営業　選挙運動用の車などを党公認候補に有償貸し出し　兵庫維新が調査</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">日本維新の会に所属する門隆志・兵庫県議（５９）＝宝塚市選出＝が代表を務めていた会社が、国土交通省と警察署から必要な許可を得ずに違法な状態でレンタカー事業を営んでいたことが３日、関係者などへの取材で分かった。選挙運動用自動車などを党公認候補に有償で貸し出していたとみられる。門氏は県議会の政務活動費（政活費）を過大に受け取った疑いもあり、維新の県組織・兵庫維新の会が調査している。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/3788" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/3788" target="_blank" rel="noopener">門 兵庫県議 政務活動費受給に疑義 受け取り事務所に自身の会社を登録<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">門 兵庫県議 政務活動費受給に疑義 受け取り事務所に自身の会社を登録</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">兵庫県議会維新の会の門隆志県議が、政務活動費の事務所費として本来25%までしか充当できない私的活動混在の事務所に50%を適用し受給していた問題と、県議団による約190万円の返還請求への経緯をまとめた記事。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -423,9 +426,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

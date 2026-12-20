@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jiji.com/jc/article?k=2025101300052&amp;g=pol" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jiji.com/jc/article?k=2025101300052&amp;g=pol" target="_blank" rel="noopener">「ワーク・ライフ・バランス」行方は　高市氏、労働規制緩和に意欲―自民党：時事ドットコム<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「ワーク・ライフ・バランス」行方は　高市氏、労働規制緩和に意欲―自民党：時事ドットコム</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">自民党の高市早苗総裁の「ワーク・ライフ・バランスを捨てる」との発言が波紋を広げている。重責を担う「強い覚悟を感じた」との評価がある一方、働き方改革の逆行につながるとの懸念も喚起。高市氏は総裁選で、労働時間規制の緩和に意欲を示しており、首相に就任した場合、大きな論点となる可能性もある。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://president.jp/articles/-/103323" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://president.jp/articles/-/103323" target="_blank" rel="noopener">高市早苗氏の｢ワークライフバランス捨てます｣発言は絶妙…反論の声の裏で｢よく言った!｣の声が続出した理由 いまだに根強い｢仕事至上主義｣<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">高市早苗氏の｢ワークライフバランス捨てます｣発言は絶妙…反論の声の裏で｢よく言った!｣の声が続出した理由 いまだに根強い｢仕事至上主義｣</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">自民党新総裁に高市早苗氏が就任した。就任決定直後の「ワークライフバランスを捨てて働く」という主旨の発言が議論を呼んでいる。経営学者の舟津昌平氏は「日本には未だに『全身全霊でなければ成果をあげられないのではないか』という“強迫観念”がはびこっている」という――。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

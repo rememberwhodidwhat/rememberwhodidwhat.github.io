@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://go2senkyo.com/articles/2017/10/27/33306.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://go2senkyo.com/articles/2017/10/27/33306.html" target="_blank" rel="noopener">セクハラ疑惑で党員資格停止処分。立憲民主党・青山雅幸（あおやま まさゆき）氏の人柄・学歴・経歴は？<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">セクハラ疑惑で党員資格停止処分。立憲民主党・青山雅幸（あおやま まさゆき）氏の人柄・学歴・経歴は？</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,7 +399,7 @@
         
         <div class="source-desc">先週末に行われた衆議院選挙で比例東海ブロックより当選した立憲民主党の青山雅幸（あおやま まさゆき）氏が、元秘書に性的な嫌がらせをしたなどと報じられ、これに対し立憲民主党は10月26日の執行役員会で、青山氏の無期限党員資格停止処分と会派入りを認めない方針を固めました。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

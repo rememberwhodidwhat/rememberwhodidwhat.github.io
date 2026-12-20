@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/articles/-/91721" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/articles/-/91721" target="_blank" rel="noopener">「適応障害、賃金トラブル…」三谷英弘法務副大臣の秘書が相次いで退職している《「ラヴ上等」炎上も》 | 文春オンライン<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「適応障害、賃金トラブル…」三谷英弘法務副大臣の秘書が相次いで退職している《「ラヴ上等」炎上も》 | 文春オンライン</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">三谷英弘法務副大臣（50）の事務所から秘書やスタッフが相次いで退職していることが、「週刊文春」の取材でわかった。 三谷氏は東京大学法学部を卒業後、弁護士として活動した。ワシントン大学ロースクールを修…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/denshiban/articles/b14776" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/denshiban/articles/b14776" target="_blank" rel="noopener">《「ラヴ上等」で大炎上》三谷英弘・法務副大臣の秘書が次々逃げ出している！〈元秘書3人が連続告発〉<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">《「ラヴ上等」で大炎上》三谷英弘・法務副大臣の秘書が次々逃げ出している！〈元秘書3人が連続告発〉</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">「副大臣はタイアップが話題になると、『いいね、攻めてるね』『思い切ったね』と好意的な反応を示していたのですが……」（法務省関係者）　Netflixの恋愛リアリティ番組『ラヴ上等2』とのタイアップが大…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

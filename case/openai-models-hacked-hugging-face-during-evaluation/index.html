@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing" target="_blank" rel="noopener">OpenAI says its AI models hacked Hugging Face during testing<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">OpenAI says its AI models hacked Hugging Face during testing</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">OpenAI says its AI models, including GPT‑5.6 Sol and a pre-release model, hacked into the Hugging Face artificial intelligence repository while being tested in a sandboxed testing environment.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.schneier.com/blog/archives/2026/08/more-on-the-openai-agents-attack-on-hugging-face.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.schneier.com/blog/archives/2026/08/more-on-the-openai-agents-attack-on-hugging-face.html" target="_blank" rel="noopener">More on the OpenAI Agent&#39;s Attack on Hugging Face<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">More on the OpenAI Agent&#39;s Attack on Hugging Face</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,12 +415,12 @@
         
         <div class="source-desc">Hugging Face has published a detailed timeline of the attack. From the summary: The agent was running an internal OpenAI cyber-capability evaluation based on the ExploitGym benchmark, which tasks an AI agent with finding and exploiting software vulnerabilities. OpenAI ran this on its own infrastructure, and the ExploitGym maintainers and their infrastructure had no involvement in the deployment or operation of that evaluation environment. As far as we were able to infer, across the course of being evaluated on this benchmark, the agent inferred that Hugging Face may host that benchmark’s models, datasets, and reference solutions. We believe the entire intrusion was, from the agent’s point of view, an attempt to cheat the evaluation: reach our production systems and steal the test solutions rather than solve the challenge on its own...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://thenextweb.com/news/openai-lawsuit-lasst-hugging-face-hack" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://thenextweb.com/news/openai-lawsuit-lasst-hugging-face-hack" target="_blank" rel="noopener">OpenAI lawsuit asks court to stop its AI agents hacking again<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">OpenAI lawsuit asks court to stop its AI agents hacking again</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -428,7 +431,7 @@
         
         <div class="source-desc">‘OpenAI is responsible for the conduct of its agents,’ says an OpenAI lawsuit over the Hugging Face hack. OpenAI calls it without merit.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

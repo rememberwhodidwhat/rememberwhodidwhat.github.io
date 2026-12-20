@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.okinawatimes.co.jp/articles/-/1822371" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.okinawatimes.co.jp/articles/-/1822371" target="_blank" rel="noopener">海自幹部を「軍人」　小泉氏　Xに投稿　「分かりやすく表記」 | 沖縄タイムス＋プラス<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">海自幹部を「軍人」　小泉氏　Xに投稿　「分かりやすく表記」 | 沖縄タイムス＋プラス</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,12 +398,12 @@
         
         <div class="source-desc">小泉進次郎防衛相は２１日までに、自身のＸ（旧ツイッター）に海上自衛隊の斎藤聡海上幕僚長とオーストラリア海軍幹部が写った写真を投稿し「軍人同士の友情」と表現した。憲法上、自衛隊は軍隊と区別される。小泉氏は２１日の記者会見で「分かりやすく伝える観点で表記した」と説明。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.asahi.com/articles/ASV4P0PC6V4PUTFK006M.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.asahi.com/articles/ASV4P0PC6V4PUTFK006M.html" target="_blank" rel="noopener">小泉防衛相、海幕長と豪州海軍幹部を「軍人同士の友情」と投稿：朝日新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">小泉防衛相、海幕長と豪州海軍幹部を「軍人同士の友情」と投稿：朝日新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -411,7 +414,7 @@
         
         <div class="source-desc">小泉進次郎防衛相は19日、斎藤聡・海上幕僚長と豪州海軍幹部の関係について、「軍人同士の友情」と自身のX（旧ツイッター）に投稿した。政府はこれまで「自衛隊は通常の観念で考えられる軍隊とは異なる」との見…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

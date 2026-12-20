@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.bankinfosecurity.com/openai-warns-gpt-56-file-deletions-stem-from-full-access-mode-a-32262" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.bankinfosecurity.com/openai-warns-gpt-56-file-deletions-stem-from-full-access-mode-a-32262" target="_blank" rel="noopener">OpenAI Warns GPT-5.6 File Deletions Stem From Full-Access Mode<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">OpenAI Warns GPT-5.6 File Deletions Stem From Full-Access Mode</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">OpenAI is tightening safeguards after some GPT-5.6 users reported that Codex accidentally deleted local files while operating in full-access mode. The company said</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://the-decoder.com/openai-fixes-codex-bug-that-deleted-real-user-files-without-permission/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://the-decoder.com/openai-fixes-codex-bug-that-deleted-real-user-files-without-permission/" target="_blank" rel="noopener">OpenAI fixes Codex bug that deleted real user files without permission<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">OpenAI fixes Codex bug that deleted real user files without permission</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">OpenAI patched Codex after GPT-5.6 Sol started deleting real user files on its own. A cleanup command meant for temporary folders was wiping home directories instead. Codex now verifies deletion targets first, and full-access mode can no longer be triggered by accident.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

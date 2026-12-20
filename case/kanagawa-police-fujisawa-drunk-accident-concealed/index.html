@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -392,10 +395,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20201113092816/https://www.jiji.com/jc/article?k=2020111301036&amp;g=soc" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20201113092816/https://www.jiji.com/jc/article?k=2020111301036&amp;g=soc" target="_blank" rel="noopener">巡査部長を停職、送検　虚偽資料作り証拠隠す―神奈川県警：時事ドットコム<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">巡査部長を停職、送検　虚偽資料作り証拠隠す―神奈川県警：時事ドットコム</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -406,7 +409,7 @@
         
         <div class="source-desc">交通事故の処理で虚偽の捜査資料を作り、証拠を勤務先の机の中に隠したとして、神奈川県警は１３日、第１交通機動隊に所属する男性巡査部長（４６）を停職３カ月の懲戒処分にし、虚偽有印公文書作成・同行使、証拠隠滅などの容疑で横浜地検に書類送検した。　監察官室によると、巡査部長は藤沢署に勤務していた２０１４年１月８日、車でバイクとの事故を起こした男性から微量のアルコールを検出したにもかかわらず、単なる人身事故として書類を作成して上司に提出し、捜査時に使用した飲酒検知管などを勤務先の机に隠し持った疑い。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

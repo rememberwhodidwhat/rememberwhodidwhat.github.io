@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@ Metaはコミュニティ基準に準拠した公開写真を表示しており�
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://gigazine.net/news/20250922-parents-outraged-meta-uses-photos-schoolgirls/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://gigazine.net/news/20250922-parents-outraged-meta-uses-photos-schoolgirls/" target="_blank" rel="noopener">親がInstagramに投稿した中学生の娘の顔写真や名前をMetaが30代男性向けの「エサ」としてThreads宣伝に利用していた<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">親がInstagramに投稿した中学生の娘の顔写真や名前をMetaが30代男性向けの「エサ」としてThreads宣伝に利用していた</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@ Metaはコミュニティ基準に準拠した公開写真を表示しており�
         
         <div class="source-desc">Metaが運営する短文投稿SNSのThreadsを30代男性に向けて宣伝するため、「親がInstagramに投稿した13歳程度の制服姿の娘の写真」が利用されていることが判明しました。保護者らは、未成年の子どもの写真を勝手に宣伝に使ったMetaの行為について、言語道断で嫌悪感を覚えると強く非難しています。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://petapixel.com/2025/09/22/meta-accused-of-using-photos-of-13-year-old-schoolgirls-to-promote-threads" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://petapixel.com/2025/09/22/meta-accused-of-using-photos-of-13-year-old-schoolgirls-to-promote-threads" target="_blank" rel="noopener">Meta Accused of Using Photos of 13-Year-Old Schoolgirls to Promote Threads<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Meta Accused of Using Photos of 13-Year-Old Schoolgirls to Promote Threads</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@ Metaはコミュニティ基準に準拠した公開写真を表示しており�
         
         <div class="source-desc">Meta is under scrutiny after it used parents’ photos of schoolgirls as young as 13 to advertise its Threads platform to adult men.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

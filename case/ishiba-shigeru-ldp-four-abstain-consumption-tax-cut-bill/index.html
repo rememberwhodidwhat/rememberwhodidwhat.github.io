@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -422,10 +425,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXZQOUA064YF0W6A101C2000000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXZQOUA064YF0W6A101C2000000/" target="_blank" rel="noopener">消費税減税法案、石破茂・小渕優子氏ら4人が採決退席　衆院本会議 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">消費税減税法案、石破茂・小渕優子氏ら4人が採決退席　衆院本会議 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -436,12 +439,12 @@
         
         <div class="source-desc">自民党の石破茂前首相ら4人は6日、衆院本会議を途中退席し、消費税減税関連法案の採決に加わらなかった。同法案に慎重な立場を明確にするためとみられる。石破氏のほか小渕優子元選挙対策委員長、古川禎久元法相、船田元・元経済企画庁長官が途中退席した。小渕氏は消費税に関し「自民党の先輩方が少子・高齢化社会に対応するため相当な苦労と犠牲を払ってつくった制度だ」と指摘した。「決められた期間とはいえ減税に賛成</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://mainichi.jp/articles/20261106/k00/00m/010/329000c" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://mainichi.jp/articles/20261106/k00/00m/010/329000c" target="_blank" rel="noopener">読む政治：「議員辞職ものだ」　消費減税法案「造反」4氏に執行部怒気<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">読む政治：「議員辞職ものだ」　消費減税法案「造反」4氏に執行部怒気</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -452,12 +455,12 @@
         
         <div class="source-desc">消費税率を1％に引き下げることなどを盛り込んだ消費税減税関連法案が6日、衆院を通過した。衆院の審議で政府は2027年4月の減税と同時に始める所得に連動した新たな給付制度の対象の「参考値」を示したが、詳細な制度設計は曖昧なままだ。減税の財源も明らかにならないなど、多くの課題が参院に持ち越しとなった。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.yahoo.co.jp/articles/4f4c795649b53f56b6952a0081646647e959516c" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.yahoo.co.jp/articles/4f4c795649b53f56b6952a0081646647e959516c" target="_blank" rel="noopener">石破前総理ら退席理由など説明 執行部夕方にも処分決定（テレビ朝日系（ANN））<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">石破前総理ら退席理由など説明 執行部夕方にも処分決定（テレビ朝日系（ANN））</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -468,12 +471,12 @@
         
         <div class="source-desc">消費減税関連法案の採決を棄権した自民党の石破前総理大臣ら4人は、理由などについて説明する文書を党幹部に提出しました。自民党 石破前総理大臣「社会保障を必要としている人たちにとって国民全体にとって代替</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://mainichi.jp/articles/20261109/k00/00m/010/080000c" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://mainichi.jp/articles/20261109/k00/00m/010/080000c" target="_blank" rel="noopener">古川元法相「的確に支援届かず」　消費税法案採決退席理由を提出<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">古川元法相「的確に支援届かず」　消費税法案採決退席理由を提出</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -484,12 +487,12 @@
         
         <div class="source-desc">消費税減税関連法案を採決した6日の衆院本会議を途中退席した自民党の古川禎久元法相は9日、党本部に対し、退席理由を記した文書を提出した。この中では、物価高対策として「家計の負担を確実に軽くすることが政治の責任だが、今回の法案ではその責任を十分に果たせると判断できなかった」とした。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://mainichi.jp/articles/20261109/k00/00m/010/094000c" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://mainichi.jp/articles/20261109/k00/00m/010/094000c" target="_blank" rel="noopener">石破前首相「自民らしさ失うな」　消費税法案採決退席に言及<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">石破前首相「自民らしさ失うな」　消費税法案採決退席に言及</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -500,12 +503,12 @@
         
         <div class="source-desc">自民党の石破茂前首相は9日、消費税減税関連法案の採決前に石破氏ら4氏が退席したことへの党内処分を党執行部が検討していることを巡り、「執行部の判断だ」としつつ、「不人気でも国のために必要なことをあえてやるのが自民党の輝かしい伝統だ。総裁を務めた者であればこそ、自民党らしさや国民への責任が失われてはな</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.asahi.com/articles/ASVC9161NVC9UTFK008M.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.asahi.com/articles/ASVC9161NVC9UTFK008M.html" target="_blank" rel="noopener">消費減税法案に棄権の4議員が自民に回答「代替財源が見いだせない」：朝日新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">消費減税法案に棄権の4議員が自民に回答「代替財源が見いだせない」：朝日新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -516,12 +519,12 @@
         
         <div class="source-desc">消費減税・支援金法案をめぐり、衆院本会議で採決を棄権した自民党議員4人が9日、党執行部から求められていた事実確認の文書に回答した。党幹部が明らかにした。　6日の衆院本会議で採決直前に退席したのは、石…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.web.nhk/newsweb/na/nd-20261112de75073" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.web.nhk/newsweb/na/nd-20261112de75073" target="_blank" rel="noopener">自民 石破前首相 定数31削減法案“考え方としてどうか”<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">自民 石破前首相 定数31削減法案“考え方としてどうか”</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -532,7 +535,7 @@
         
         <div class="source-desc">【NHK】自民党の石破前総理大臣は、党が日本維新の会、国民民主党とともに国会に提出した衆議院議員の定数を比例代表で31議席削減するなどとした法案について「少数意見を尊重するために入れた比例代表を削るというのは考</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -543,9 +546,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

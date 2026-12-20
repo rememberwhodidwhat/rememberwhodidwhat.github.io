@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@ xAIは記事執筆時点で具体的な対応策を発表しておらず、OpenA
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.vice.com/en/article/grok-chats-showing-up-google-search/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.vice.com/en/article/grok-chats-showing-up-google-search/" target="_blank" rel="noopener">Whoops. Grok Just Leaked 370,000 User Chats to Google.<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Whoops. Grok Just Leaked 370,000 User Chats to Google.</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@ xAIは記事執筆時点で具体的な対応策を発表しておらず、OpenA
         
         <div class="source-desc">Grok users weren&#39;t aware that when they click the share button on chats, their chat records became searchable by search engines.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://fortune.com/2025/08/22/xai-grok-chats-public-on-google-search-elon-musk/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://fortune.com/2025/08/22/xai-grok-chats-public-on-google-search-elon-musk/" target="_blank" rel="noopener">Thousands of Grok conversations have been made public on Google Search<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Thousands of Grok conversations have been made public on Google Search</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,7 +417,7 @@ xAIは記事執筆時点で具体的な対応策を発表しておらず、OpenA
         
         <div class="source-desc">More than 370,000 Grok chats have been indexed by search engines, exposing hundreds of sensitive queries.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

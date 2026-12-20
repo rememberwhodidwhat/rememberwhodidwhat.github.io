@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.tokyo-sports.co.jp/entame/news/1603155/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.tokyo-sports.co.jp/entame/news/1603155/" target="_blank" rel="noopener">愛知・大村知事の「明確にヘイト」発言に竹田恒泰氏「お前がいうな！」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">愛知・大村知事の「明確にヘイト」発言に竹田恒泰氏「お前がいうな！」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,7 +396,7 @@
         
         <div class="source-desc">日本第一党の桜井誠氏が企画した対抗展示（ライダイハン像や「犯罪者はいつも韓国人」等の展示物を含む）を大村秀章愛知県知事が「明確にヘイトにあたる」と評したことに対し、竹田恒泰氏が「お前がいうな」とツイートして反論した件を報じる記事。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

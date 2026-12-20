@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -394,10 +397,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sankei.com/article/20211115-YIXXVM4WLJN6VF762W3J53CTD4/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sankei.com/article/20211115-YIXXVM4WLJN6VF762W3J53CTD4/" target="_blank" rel="noopener">吉村氏も文通費１００万円寄付へ　６年前の議員辞職時に受給<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">吉村氏も文通費１００万円寄付へ　６年前の議員辞職時に受給</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,12 +411,12 @@
         
         <div class="source-desc">日本維新の会の吉村洋文副代表（大阪府知事）は１５日、先の衆院選で当選した議員に１０月分の文書通信交通滞在費（文通費）１００万円が支給されたことについて「領収書のいらない経費が日割りでなく、１００万円まるごと支給されることがおかしい」と述べ…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkan-gendai.com/articles/view/life/297699" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkan-gendai.com/articles/view/life/297699" target="_blank" rel="noopener">橋下徹氏が維新の文通費“移し替え”追及が緩い理由 寄付された一部から講演料支出の可能性｜日刊ゲンダイDIGITAL<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">橋下徹氏が維新の文通費“移し替え”追及が緩い理由 寄付された一部から講演料支出の可能性｜日刊ゲンダイDIGITAL</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -424,12 +427,12 @@
         
         <div class="source-desc">今まで何度もムダが指摘されていたにもかかわらず放置され続け、今回、やっと見直し議論が出始めたのが、国会議員1人当たりに月額100万円が支給されている文書通信交通滞在費（文通費）問題。問題提起のきっかけを作り、一躍、存在感を発揮しているのが、「日本維新の会」だろう。　副代…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.excite.co.jp/news/article/Litera_litera_12121/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.excite.co.jp/news/article/Litera_litera_12121/" target="_blank" rel="noopener">吉村知事「1日で文通費100万円、記憶ない」は嘘！当時、橋下相手に「もうちょっと内緒に」「第2の財布」と発言、違法疑いの横流し記録も発見 - エキサイトニュース<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">吉村知事「1日で文通費100万円、記憶ない」は嘘！当時、橋下相手に「もうちょっと内緒に」「第2の財布」と発言、違法疑いの横流し記録も発見 - エキサイトニュース</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -440,7 +443,7 @@
         
         <div class="source-desc">案の定と言うべきか。日本維新の会副代表の吉村洋文・大阪府知事が火付け役となった「文書通信交通滞在費」（文通費）の問題で、昨日、本サイトでお伝えしたように、吉村知事も衆院議員時代、月の在職日数が1日しか...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -451,9 +454,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik23/2023-07-09/2023070902_01_0.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik23/2023-07-09/2023070902_01_0.html" target="_blank" rel="noopener">主張／ＰＦＡＳ漏出／基地の立ち入り調査が不可欠<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">主張／ＰＦＡＳ漏出／基地の立ち入り調査が不可欠</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,7 +399,7 @@
         
         <div class="source-desc">在日米軍が横田基地で2010〜12年にPFASを含む泡消火剤の漏出事故が3件あったことを初めて公式に認めた問題を論じた赤旗の主張。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

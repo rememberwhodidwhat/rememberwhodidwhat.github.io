@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20250502134755/https://news.yahoo.co.jp/articles/527d0862649f423f7a080bc9385522ebe1e1246f" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20250502134755/https://news.yahoo.co.jp/articles/527d0862649f423f7a080bc9385522ebe1e1246f" target="_blank" rel="noopener">万博来場者数「関係者含む発表は“水増し”」指摘に吉村知事「内訳示していれば問題ない。水増しにならない」（FNNプライムオンライン）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">万博来場者数「関係者含む発表は“水増し”」指摘に吉村知事「内訳示していれば問題ない。水増しにならない」（FNNプライムオンライン）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
 
 このことについて、大阪府の吉村知事は4月30日の定例記者会見で、「インターネット上で、水増しし</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://president.jp/articles/-/95675" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://president.jp/articles/-/95675" target="_blank" rel="noopener">吉村･大阪府知事は否定するが…公表数字に「水増し」疑惑 万博はGWの来場者数も想定以下<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">吉村･大阪府知事は否定するが…公表数字に「水増し」疑惑 万博はGWの来場者数も想定以下</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">ゴールデンウイーク期間中の5月4日、朝から快晴の大阪・関西万博を訪れた。会場全体はそれほど混雑した様子ではないが、いくつかの人気パビリオンには長蛇の列ができていた。アメリカパビリオンでは、予約がない人…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -423,9 +426,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

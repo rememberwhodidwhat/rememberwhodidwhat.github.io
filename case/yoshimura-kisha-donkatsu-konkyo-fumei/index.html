@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1795" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1795" target="_blank" rel="noopener">吉村知事、囲みで場当たり的な言動を指摘され、新聞記者を恫喝していた<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">吉村知事、囲みで場当たり的な言動を指摘され、新聞記者を恫喝していた</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">吉村知事、囲みで場当たり的な言動を指摘され、新聞記者を恫喝していた</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://lite-ra.com/2022/02/post-6165.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://lite-ra.com/2022/02/post-6165.html" target="_blank" rel="noopener">死者最多の大阪・吉村知事が「高齢者の生活圏がー」論の根拠を会見で追及され逆ギレ なら何も言わないと会見拒否ちらつかせ - 本と雑誌のニュースサイト／リテラ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">死者最多の大阪・吉村知事が「高齢者の生活圏がー」論の根拠を会見で追及され逆ギレ なら何も言わないと会見拒否ちらつかせ - 本と雑誌のニュースサイト／リテラ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,7 +416,7 @@
         
         <div class="source-desc">再び増加傾向に転じる可能性が指摘されるなど、まったく収束の見込みが立っていない新型コロナ第6波。とりわけ、全国トップの死亡者を出している大阪府は、22日に過去最多となる63人の死亡者数となり、昨日26日も49人と最悪の状況がつづいている。　だが、そんななかで最高責任者である吉村洋文知事は…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -424,9 +427,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

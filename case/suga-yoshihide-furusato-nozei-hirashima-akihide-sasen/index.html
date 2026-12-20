@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -390,10 +393,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/articles/-/40260" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/articles/-/40260" target="_blank" rel="noopener">「菅義偉さん、やっぱりあなたは間違っている」…“左遷”された総務省元局長が実名告発【全文公開】 | 文春オンライン<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「菅義偉さん、やっぱりあなたは間違っている」…“左遷”された総務省元局長が実名告発【全文公開】 | 文春オンライン</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -404,12 +407,12 @@
         
         <div class="source-desc">菅義偉氏が自民党新総裁に選出された。岸田文雄氏89票、石破茂氏68票に対して、377票という圧勝。9月16日からの臨時国会での首班指名選挙を経て、菅氏は第99代内閣総理大臣に就任する。 菅氏が実績と…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kanaloco.jp/special/kikaku/identity/article-263174.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kanaloco.jp/special/kikaku/identity/article-263174.html" target="_blank" rel="noopener">異論に耳傾ける度量を 元総務官僚・平嶋彰英さん 時代の正体 菅政治考 | カナロコ by 神奈川新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">異論に耳傾ける度量を 元総務官僚・平嶋彰英さん 時代の正体 菅政治考 | カナロコ by 神奈川新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -420,7 +423,7 @@
         
         <div class="source-desc">菅氏は「地方分権」の推進を公約に掲げ、「地方に理解がある」との印象が広がる。だが、平嶋さんは首をかしげる。「そんなことはない。私が最初に会った菅さんは、明らかに地元の秋田について『努力が足りない』とおっしゃっていた」２００５年６月２１日。…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -431,9 +434,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

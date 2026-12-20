@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/163" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/163" target="_blank" rel="noopener">橋下市長（当時）の議会招集拒否は地方自治法違反。違法・脱法を多用する維新的政治手法<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">橋下市長（当時）の議会招集拒否は地方自治法違反。違法・脱法を多用する維新的政治手法</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">橋下徹氏は大阪市長時代の2014年、野党からの臨時市議会招集要求を拒否しました。 定数4分の1以上の議員が要求すれば、市長は20日以内に議会を招集しなければならず、要求拒否は地方自治法違反です。しかし橋下徹氏は「形式上違反でも、首長判断」と居直り、議会を招集することはありませんでした。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.livedoor.com/article/detail/9032994/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.livedoor.com/article/detail/9032994/" target="_blank" rel="noopener">橋下大阪市長、野党の臨時議会招集要求を拒否 - ライブドアニュース<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">橋下大阪市長、野党の臨時議会招集要求を拒否 - ライブドアニュース</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">橋下徹大阪市長は2014年7月9日、大阪都構想で対立する市議会の臨時会招集要求を拒否することを記者団の前で明らかにした。野党4会派は1日に召集要求を提出していたが、橋下氏は「形式上法違反になったとしても、それ</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -423,9 +426,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

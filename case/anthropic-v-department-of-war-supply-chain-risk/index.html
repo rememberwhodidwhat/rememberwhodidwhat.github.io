@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -389,10 +392,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.washingtontechnology.com/companies/2026/08/judge-rules-anthropic-supply-chain-risk-designation-was-illegal-and-baseless/415710/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.washingtontechnology.com/companies/2026/08/judge-rules-anthropic-supply-chain-risk-designation-was-illegal-and-baseless/415710/" target="_blank" rel="noopener">Judge rules Anthropic supply chain risk designation was ‘illegal and baseless’<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Judge rules Anthropic supply chain risk designation was ‘illegal and baseless’</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -403,12 +406,12 @@
         
         <div class="source-desc">A Northern California judge found that the AI company’s products did not represent a meaningful threat to national security, making the Pentagon’s desig...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nextgov.com/acquisition/2026/09/anthropic-lawsuit-supply-chain-risk/416255/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nextgov.com/acquisition/2026/09/anthropic-lawsuit-supply-chain-risk/416255/" target="_blank" rel="noopener">Anthropic loses legal fight to shed DOD&#39;s designation as a &#39;supply-chain risk&#39;<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Anthropic loses legal fight to shed DOD&#39;s designation as a &#39;supply-chain risk&#39;</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -419,7 +422,7 @@
         
         <div class="source-desc">The label is more typically assigned to companies suspected of ties to adversarial governments.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

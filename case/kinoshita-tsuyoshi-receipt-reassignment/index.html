@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -410,10 +413,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik26/2026-12-09/2026120911_01_0.php" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik26/2026-12-09/2026120911_01_0.php" target="_blank" rel="noopener">首相の２団体　刑事告発/上脇教授　政治資金規正法違反疑い | しんぶん赤旗｜日本共産党<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">首相の２団体　刑事告発/上脇教授　政治資金規正法違反疑い | しんぶん赤旗｜日本共産党</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -424,12 +427,12 @@
         
         <div class="source-desc">高市早苗首相の資金管理団体「新時代政策研究会」と政治団体「高市早苗連合後援会」が領収書をつけ替え、虚偽の政治資金収支報告書を作成・提出した行為は政治資金規正法違反の疑いがあるとして、神戸学院大学の上脇博之教授（政治資金オンブズマン代表）が８日までに、高市氏と同後援会の代表、両団</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/articles/-/89810" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/articles/-/89810" target="_blank" rel="noopener">“高市首相の右腕”木下剛志秘書が「事実無根の陰謀論」を語っていた 《中国と「週刊文春」の関係を…》 | 文春オンライン<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">“高市首相の右腕”木下剛志秘書が「事実無根の陰謀論」を語っていた 《中国と「週刊文春」の関係を…》 | 文春オンライン</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -440,7 +443,7 @@
         
         <div class="source-desc">高市早苗首相の公設第一秘書・木下剛志氏が、中国との関係に関して事実無根の内容を持論として語っていたことが、「週刊文春」の取材でわかった。 高市陣営が昨年10月の総裁選や今年2月の衆院選で、他候補を中…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

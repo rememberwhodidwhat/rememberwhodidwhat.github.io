@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -385,10 +388,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ryukyushimpo.jp/news/entry-2530058.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ryukyushimpo.jp/news/entry-2530058.html" target="_blank" rel="noopener">日本側の自粛要請に米軍応じず　政府、3度目の申し入れへ　オスプレイが飛行継続　松野官房長官「情報には接している」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">日本側の自粛要請に米軍応じず　政府、3度目の申し入れへ　オスプレイが飛行継続　松野官房長官「情報には接している」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -399,12 +402,12 @@
         
         <div class="source-desc">【東京】鹿児島県屋久島沖での米空軍CV22オスプレイの墜落事故を受けて、日本政府が「安全が確認されてからの飛行再開」を要請して以降も、米軍がオスプレイの飛行を続けていることについて、松野博一官房長官は30日午後4時から […]</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.aviationwire.jp/?p=289604" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.aviationwire.jp/?p=289604" target="_blank" rel="noopener">米軍、オスプレイ全機の運用停止　機体不具合の可能性も<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">米軍、オスプレイ全機の運用停止　機体不具合の可能性も</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,12 +416,12 @@
           2023-12-07
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.mod.go.jp/j/press/news/2023/12/06a.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.mod.go.jp/j/press/news/2023/12/06a.pdf" target="_blank" rel="noopener">屋久島沖で発生した米空軍ＣＶ-２２オスプレイの墜落事故を受けた木原大臣による弔意書簡の発出について<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">屋久島沖で発生した米空軍ＣＶ-２２オスプレイの墜落事故を受けた木原大臣による弔意書簡の発出について</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -429,7 +432,7 @@
         
         <div class="source-desc">防衛省は、屋久島沖の米空軍CV-22オスプレイ墜落事故で8名の乗員が死亡したことを受け、木原稔防衛大臣がオースティン国防長官らに弔意書簡を発出したと発表した。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

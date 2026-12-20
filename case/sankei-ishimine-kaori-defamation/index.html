@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ryukyushimpo.jp/news/entry-1669909.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ryukyushimpo.jp/news/entry-1669909.html" target="_blank" rel="noopener">産経新聞社に記事削除と賠償命令　元宮古島市議を巡る記事、名誉毀損認定　東京地裁「真実相当性認められない」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">産経新聞社に記事削除と賠償命令　元宮古島市議を巡る記事、名誉毀損認定　東京地裁「真実相当性認められない」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">【東京】元宮古島市議の石嶺香織さんが、産経新聞の記事で名誉を傷つけられたとして、産経新聞社（東京）に220万円の損害賠償を求めていた訴訟の判決で、東京地裁（古庄研裁判長）は28日、名誉毀損を認め、同社にインターネットの […]</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sankei.com/article/20230919-PC6ZXFBQQFNMFCKQ6WXWWPSYFM/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sankei.com/article/20230919-PC6ZXFBQQFNMFCKQ6WXWWPSYFM/" target="_blank" rel="noopener">元市議の名誉毀損　本社の敗訴確定　記事を削除<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">元市議の名誉毀損　本社の敗訴確定　記事を削除</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">産経新聞社のニュースサイト「産経ニュース」の記事で名誉を毀損（きそん）されたとして、沖縄県宮古島市の石嶺香織元市議が２２０万円の損害賠償などを求めた訴訟の控訴審判決が、１９日までに確定した。原告側、被告側双方から上告がなかった。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

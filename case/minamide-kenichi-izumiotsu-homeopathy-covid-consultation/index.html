@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://times.abema.tv/articles/-/10108420" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://times.abema.tv/articles/-/10108420" target="_blank" rel="noopener">市のコロナ相談で「ホメオパシー」さまざまな代替療法も 「信頼性があると誤認の可能性」専門家に聞く問題点<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">市のコロナ相談で「ホメオパシー」さまざまな代替療法も 「信頼性があると誤認の可能性」専門家に聞く問題点</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">大阪府泉大津市が実施する新型コロナ後遺症・ワクチン副反応のオンライン相談事業で、担当医師の一部が「ホメオパシー」をアピールしていることがSNS上で波紋を呼んでいると報じる記事。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jmedj.co.jp/journal/paper/detail.php?id=23528" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jmedj.co.jp/journal/paper/detail.php?id=23528" target="_blank" rel="noopener">【識者の眼】「地方自治体が統合医療を推奨することの是非」大野 智<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">【識者の眼】「地方自治体が統合医療を推奨することの是非」大野 智</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,7 +417,7 @@
         
         <div class="source-desc">島根大学医学部附属病院臨床研究センター長・大野智氏が、大阪府泉大津市の新型コロナ後遺症オンライン相談事業で担当医師がホメオパシーをアピールしている問題を「健康被害」「経済被害」「機会損失」の観点から論じるオピニオン記事。事業予算約1600万円にも言及。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

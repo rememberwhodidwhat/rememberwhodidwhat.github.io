@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -410,10 +413,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sankei.com/article/20221109-THDYWRRWGFNQ5HQKGZV6Q5EE6Y/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sankei.com/article/20221109-THDYWRRWGFNQ5HQKGZV6Q5EE6Y/" target="_blank" rel="noopener">立民２議員「寄稿記事で名誉毀損」、本紙に賠償命令<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">立民２議員「寄稿記事で名誉毀損」、本紙に賠償命令</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -424,12 +427,12 @@
         
         <div class="source-desc">森友学園に関する財務省の決裁文書改竄（かいざん）問題を巡り、産経新聞に掲載された作家の門田隆将氏の寄稿記事で名誉を毀損（きそん）されたとして、立憲民主党の小西洋之参院議員と杉尾秀哉参院議員が産経新聞社と門田氏に計８８０万円の損害賠償などを…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.asahi.com/articles/ASS3G5RHQS3GUTIL028.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.asahi.com/articles/ASS3G5RHQS3GUTIL028.html" target="_blank" rel="noopener">産経新聞と門田氏への賠償命令が確定　森友学園めぐる寄稿で：朝日新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">産経新聞と門田氏への賠償命令が確定　森友学園めぐる寄稿で：朝日新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -440,7 +443,7 @@
         
         <div class="source-desc">学校法人森友学園への国有地売却をめぐる財務省の公文書改ざん問題を取り上げた産経新聞の寄稿記事で名誉を傷つけられたとして、立憲民主党の小西洋之、杉尾秀哉両参院議員が、産経新聞社と記事を寄稿したジャーナ…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

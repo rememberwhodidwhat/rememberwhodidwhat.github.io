@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -389,10 +392,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sakigake.jp/news/article/20261002CO0087/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sakigake.jp/news/article/20261002CO0087/" target="_blank" rel="noopener">中国外務省、高市早苗と呼び捨て　９月３０日の記者会見、意図的か｜秋田魁新報電子版<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">中国外務省、高市早苗と呼び捨て　９月３０日の記者会見、意図的か｜秋田魁新報電子版</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -403,7 +406,7 @@
         
         <div class="source-desc">【北京共同】香港紙、星島日報は２日、中国外務省の郭嘉昆副報道局長が９月３０日の記者会見で高市政権を批判した際、「日本首相」の肩書を付けずに「高市早苗」と呼び捨てにしたと報じた。呼び捨ては異例で、同紙…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -435,10 +438,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://kumanichi.com/articles/1173475" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kumanichi.com/articles/1173475" target="_blank" rel="noopener">「総理2800、すがっち500、幹事長3300、甘利100」…19年参院選の買収原資、安倍氏ら提供か　河井元法相宅からメモ｜熊本日日新聞社<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「総理2800、すがっち500、幹事長3300、甘利100」…19年参院選の買収原資、安倍氏ら提供か　河井元法相宅からメモ｜熊本日日新聞社</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -449,12 +452,12 @@
         
         <div class="source-desc">2019年7月の参院選広島選挙区を巡る大規模買収事件で、検察当局が20年1月に河井克行元法相（60）＝服役中＝の自宅を家宅捜索した際、当時の安倍晋三首相をはじめ安倍政権の幹部4人から現金計6700万円を受け取った疑いを示すメモを発見し、押</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkan-gendai.com/articles/view/news/328802" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkan-gendai.com/articles/view/news/328802" target="_blank" rel="noopener">中国新聞スクープ！ 河井元法相の大規模買収事件で検察が「安倍、菅、二階、甘利」各氏の資金提供うかがわせるメモ入手と報道｜日刊ゲンダイDIGITAL<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">中国新聞スクープ！ 河井元法相の大規模買収事件で検察が「安倍、菅、二階、甘利」各氏の資金提供うかがわせるメモ入手と報道｜日刊ゲンダイDIGITAL</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -465,7 +468,7 @@
         
         <div class="source-desc">ジャニー喜多川氏（2019年死去）の性加害問題をめぐるジャニーズ事務所の初会見ニュースばかりが報じられる中、中国新聞（広島市）が大スクープを放った。　2019年7月の参院選広島選挙区の大規模買収事件で、安倍晋三首相（2022年死去）や菅義偉官房長官（74）、二階俊博幹事…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -476,9 +479,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

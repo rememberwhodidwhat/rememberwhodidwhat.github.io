@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20261020205901/https://news.yahoo.co.jp/articles/2d63d49b2351f6f2c831a8740ab4dba5bee272ab" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20261020205901/https://news.yahoo.co.jp/articles/2d63d49b2351f6f2c831a8740ab4dba5bee272ab" target="_blank" rel="noopener">自民県議団長の埼玉県議が別の県議に「ばか」と発言　謝罪し発言撤回（朝日新聞）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">自民県議団長の埼玉県議が別の県議に「ばか」と発言　謝罪し発言撤回（朝日新聞）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">埼玉県議会で自民党県議団長を務める田村琢実県議（55）が16日、議会運営委員会で「ばかという言葉を発したことは（中略）極めて不適切な発言でありました」と述べ、14日の別の委員会での自身の発言について</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://kumanichi.com/articles/2047595" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kumanichi.com/articles/2047595" target="_blank" rel="noopener">埼玉議会が異例の翌朝閉会　自民県議団長やじ巡り空転（共同通信）｜熊本日日新聞社<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">埼玉議会が異例の翌朝閉会　自民県議団長やじ巡り空転（共同通信）｜熊本日日新聞社</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,7 +416,7 @@
         
         <div class="source-desc">埼玉県議会定例会最終日の１６日、自民党県議団長の田村琢実県議（５５）が１４日の特別委員会で別の県議の質疑中に「そんなわけないだろ、ばか」などとやじを飛ばしたことをきっかけに、双方の県議への懲罰や処分を巡って議会運営が空転し、１７日午前６時</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

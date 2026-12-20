@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.tokyo-sports.co.jp/articles/-/242259" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.tokyo-sports.co.jp/articles/-/242259" target="_blank" rel="noopener">岸田首相〝ＫＹ批判〟モノともせず長男を秘書官にした２つの理由<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">岸田首相〝ＫＹ批判〟モノともせず長男を秘書官にした２つの理由</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">岸田文雄首相（６５）が迷走している。岸田首相は首相秘書官に長男の翔太郎氏（３１）を起用...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kobe-np.co.jp/news/akashi/202210/sp/0015700077.shtml" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kobe-np.co.jp/news/akashi/202210/sp/0015700077.shtml" target="_blank" rel="noopener">明石市長、ツイッターで首相長男の秘書官起用を批判「自分の子どもだけを大切に、と言ったつもりは…」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">明石市長、ツイッターで首相長男の秘書官起用を批判「自分の子どもだけを大切に、と言ったつもりは…」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">岸田文雄首相が長男翔太郎氏を首相秘書官に起用した人事について、子育て支援を看板政策とする兵庫県明石市の泉房穂市長が５日、「自分の子どもだけを大切に、と言ったつ</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -420,9 +423,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

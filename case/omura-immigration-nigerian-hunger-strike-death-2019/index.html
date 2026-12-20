@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -394,10 +397,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXMZO50457410R01C19A0CR8000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXMZO50457410R01C19A0CR8000/" target="_blank" rel="noopener">収容外国人ハンストで死亡　入管施設で初、報告書公表 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">収容外国人ハンストで死亡　入管施設で初、報告書公表 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,12 +411,12 @@
         
         <div class="source-desc">出入国在留管理庁は1日、長崎県大村市の大村入国管理センターで6月、収容中の40代ナイジェリア人男性が死亡したのは、ハンガーストライキが原因とする調査報告書を公表した。入管施設でのハンストによる死亡は初めて。男性は2015年11月、施設へ収容され、長期にわたる拘束に抗議していた。入管庁は男性が食事や治療を拒否し、強制的な治療も困難だったとして、対応は「不相当だったとは言えない」と結論付けた。男</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.newsweekjapan.jp/articles/-/33973" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.newsweekjapan.jp/articles/-/33973" target="_blank" rel="noopener">法務省に入国拒否され長期収容の27人がハンスト　長崎では死者も | ニューズウィーク日本版 オフィシャルサイト<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">法務省に入国拒否され長期収容の27人がハンスト　長崎では死者も | ニューズウィーク日本版 オフィシャルサイト</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -424,7 +427,7 @@
         
         <div class="source-desc">出入国在留管理庁が管轄する収容施設、東日本入国管理センター（茨城県牛久市）で、27人の被収容者が長期収容に抗議してハンガーストライキを行っていることが26日、関係者への取材で分かった。 支援団体による</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

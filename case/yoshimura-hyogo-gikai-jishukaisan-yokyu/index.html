@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -391,10 +394,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/2799" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/2799" target="_blank" rel="noopener">百条委員会を止めるため？大阪府知事の吉村氏が「兵庫県議会の自主解散」「職員の政治活動を制限する条例制定」を求める提案<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">百条委員会を止めるため？大阪府知事の吉村氏が「兵庫県議会の自主解散」「職員の政治活動を制限する条例制定」を求める提案</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -405,12 +408,12 @@
         
         <div class="source-desc">斎藤氏の兵庫県知事選の再選を受け、大阪府知事であり、日本維新の会代表である吉村氏は **県政混乱の再発防止策を講じる案** として、 「兵庫県議会の自主解散に向けて動く」 「職員の政治活動を制限する条例」を提案。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kobe-np.co.jp/news/society/202411/0018375881.shtml" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kobe-np.co.jp/news/society/202411/0018375881.shtml" target="_blank" rel="noopener">斎藤知事再選「自主解散も検討を」　吉村氏が兵庫県議会巡り言及　兵庫維新が会合、片山氏は代表辞任へ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">斎藤知事再選「自主解散も検討を」　吉村氏が兵庫県議会巡り言及　兵庫維新が会合、片山氏は代表辞任へ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -421,7 +424,7 @@
         
         <div class="source-desc">兵庫県議会の不信任決議で失職した斎藤元彦知事が出直し選で再選したのを受け、日本維新の会の吉村洋文共同代表は２４日、「不信任となった斎藤知事を県民が信任した。議会の自主解散を含め、維新が取るべき方向性を示す必要がある」との考えを述べた。県組織「兵庫維新の会」が神戸市内で開いた会議に出席後、報道陣の取材に応じた。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -432,9 +435,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -389,10 +392,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20181202070737/https://www3.nhk.or.jp/news/html/20181130/k10011730111000.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20181202070737/https://www3.nhk.or.jp/news/html/20181130/k10011730111000.html" target="_blank" rel="noopener">うその捜査報告書 警察官６人が作成容疑「実績あげたくて」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">うその捜査報告書 警察官６人が作成容疑「実績あげたくて」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -403,12 +406,12 @@
         
         <div class="source-desc">神奈川県警の川崎警察署の警部補や巡査部長ら６人が、事件の関係先の捜索令状を裁判所に請求するために、うその内容の捜査報告書…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kanaloco.jp/news/social/entry-39893.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kanaloco.jp/news/social/entry-39893.html" target="_blank" rel="noopener">虚偽の捜査報告書作成した疑いで警部補ら書類送検 県警 | 社会 | カナロコ by 神奈川新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">虚偽の捜査報告書作成した疑いで警部補ら書類送検 県警 | 社会 | カナロコ by 神奈川新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -419,7 +422,7 @@
         
         <div class="source-desc">県警は３０日、銃刀法違反事件の捜査で虚偽の報告書を作成、行使したとして、虚偽有印公文書作成・同行使の疑いで、川崎署の男性警部補（３５）を書類送検した。警部補が同署の２９～３５歳の巡査部長や巡査長計５人に作成を指示していた。県警は同日、警部…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

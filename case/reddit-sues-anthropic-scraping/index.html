@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://the-decoder.com/reddit-sues-anthropic-for-scraping-site-content-to-train-claude/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://the-decoder.com/reddit-sues-anthropic-for-scraping-site-content-to-train-claude/" target="_blank" rel="noopener">Reddit sues Anthropic for scraping site content to train Claude<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Reddit sues Anthropic for scraping site content to train Claude</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">Reddit has filed a lawsuit against Anthropic in Superior Court in San Francisco, accusing the AI startup of systematically scraping Reddit posts to train its Claude language models without permission.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://abc7news.com/post/reddit-sues-ai-company-anthropic-allegedly-scraping-user-comments-train-chatbot-claude/16658542/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://abc7news.com/post/reddit-sues-ai-company-anthropic-allegedly-scraping-user-comments-train-chatbot-claude/16658542/" target="_blank" rel="noopener">Reddit sues AI company Anthropic for allegedly &#39;scraping&#39; user comments to train chatbot Claude<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Reddit sues AI company Anthropic for allegedly &#39;scraping&#39; user comments to train chatbot Claude</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">Reddit sued AI company Anthropic, alleging that it is illegally &#34;scraping&#34; the comments of millions of Reddit users to train its chatbot Claude.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

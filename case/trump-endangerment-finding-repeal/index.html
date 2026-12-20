@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://kumanichi.com/articles/1956961" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kumanichi.com/articles/1956961" target="_blank" rel="noopener">トランプ氏、車の排ガス規制廃止　オバマ政権の健康影響認定を撤回（共同通信）｜熊本日日新聞社<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">トランプ氏、車の排ガス規制廃止　オバマ政権の健康影響認定を撤回（共同通信）｜熊本日日新聞社</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">【ワシントン共同】トランプ米大統領は１２日、温室効果ガスが人の健康を害すると科学的に認定したオバマ政権時代の「危険性認定」を正式に取り消すと発表した。この認定を根拠にした自動車の排ガス規制も廃止する。「史上最大の詐欺」と非難する気候変動対</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.hawaiinewsnow.com/2026/02/12/trumps-epa-revokes-scientific-finding-that-underpinned-us-fight-against-climate-change/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.hawaiinewsnow.com/2026/02/12/trumps-epa-revokes-scientific-finding-that-underpinned-us-fight-against-climate-change/" target="_blank" rel="noopener">Trump’s EPA revokes scientific finding that underpinned US fight against climate change<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Trump’s EPA revokes scientific finding that underpinned US fight against climate change</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,12 +417,12 @@
         
         <div class="source-desc">The Environmental Protection Agency has revoked a key scientific finding that supported U.S. regulations on greenhouse gas emissions.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.cbsnews.com/news/trump-epa-endangerment-finding-greenhouse-gases-climate-change" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.cbsnews.com/news/trump-epa-endangerment-finding-greenhouse-gases-climate-change" target="_blank" rel="noopener">Trump&#39;s EPA revokes the &#34;endangerment finding&#34; on greenhouse gases, a major reversal in climate policy. Here&#39;s what to know.<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Trump&#39;s EPA revokes the &#34;endangerment finding&#34; on greenhouse gases, a major reversal in climate policy. Here&#39;s what to know.</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -430,7 +433,7 @@
         
         <div class="source-desc">The Trump administration says greenhouse gases emitted from sources like cars, trucks and power plants will no longer be regulated by the federal government.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

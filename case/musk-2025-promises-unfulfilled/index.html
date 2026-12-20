@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://yamdas.hatenablog.com/entry/20260105/elon-musk-failed-to-deliver-on-2025" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://yamdas.hatenablog.com/entry/20260105/elon-musk-failed-to-deliver-on-2025" target="_blank" rel="noopener">イーロン・マスクが2025年に実現すると約束した（が実現しなかった）こと一覧<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">イーロン・マスクが2025年に実現すると約束した（が実現しなかった）こと一覧</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">mashable.comタイトルの通り、イーロン・マスクが2025年に実現すると約束し、けれども実現しなかったことを Mashable がまとめている。つまりはイーロン・マスクを「楽観的」というのは甘くて、ヤツは「bullshit artist」だよということで、2011年のウォール・ストリート・ジャーナルのインタビューで、10年以内に人類を火星に送ると言ったのは悪名高いが、その2025年版は以下の通り。 2025年までに火星に人類を送る：前述のウォール・ストリート・ジャーナルのインタビューとは別に、2016年にも左記のことを言っている Tesla の自動運転タクシーは米国人口の半分をカバーす…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://insideevs.com/news/783157/musk-promises-2025-eoy-robotaxis/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://insideevs.com/news/783157/musk-promises-2025-eoy-robotaxis/" target="_blank" rel="noopener">Tesla&#39;s Big Robotaxi Promises Fall Flat As 2025 Comes To A Close<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Tesla&#39;s Big Robotaxi Promises Fall Flat As 2025 Comes To A Close</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">From Robotaxis to Full Self-Driving, more and more of Tesla&#39;s promises around autonomous cars failed to materialize this year.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

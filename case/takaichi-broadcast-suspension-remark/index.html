@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.tokyo-np.co.jp/article/436344" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.tokyo-np.co.jp/article/436344" target="_blank" rel="noopener">〈動画あり〉女性初の自民党総裁を目指す高市早苗氏、波紋を呼んだ過去も　テレビ局「電波停止」に言及、「文書ねつ造」発言：東京新聞デジタル<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">〈動画あり〉女性初の自民党総裁を目指す高市早苗氏、波紋を呼んだ過去も　テレビ局「電波停止」に言及、「文書ねつ造」発言：東京新聞デジタル</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">自民党の高市早苗・前経済安全保障担当相（64）が19日、党総裁選（22日告示、10月4日投開票）への立候補を表明した。総裁選に挑戦する...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://kokkai.ndl.go.jp/txt/119004601X00920160317/25" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kokkai.ndl.go.jp/txt/119004601X00920160317/25" target="_blank" rel="noopener">高市早苗総務大臣答弁（第190回国会 衆議院総務委員会 2016年3月17日）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">高市早苗総務大臣答弁（第190回国会 衆議院総務委員会 2016年3月17日）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,7 +416,7 @@
         
         <div class="source-desc">高市早苗総務大臣が衆議院総務委員会で、自身の「電波停止発言」報道について、電波をとめると言ったことは一度もないと説明した答弁。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -424,13 +427,13 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/cardgame1/">カードゲーム第一弾</a></div>
-      </div>
+      <a class="source-card" href="../../column/cardgame1/">
+        <div class="source-title">カードゲーム第一弾</div>
+      </a>
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

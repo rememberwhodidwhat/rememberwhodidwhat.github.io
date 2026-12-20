@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -385,10 +388,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.aichiishin.com/2021/10/02/%E5%87%A6%E5%88%86%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E4%BB%A4%E5%92%8C2%E5%B9%B4%E5%BA%A6%E5%88%86/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.aichiishin.com/2021/10/02/%E5%87%A6%E5%88%86%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E4%BB%A4%E5%92%8C2%E5%B9%B4%E5%BA%A6%E5%88%86/" target="_blank" rel="noopener">処分のお知らせ(令和2年度分)<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">処分のお知らせ(令和2年度分)</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -399,7 +402,7 @@
         
         <div class="source-desc">平素より当会へのご理解、ご支援誠に有難うございます。 当会の一般党員であった杉江秀一氏(後日党員未登録判明)と一般党員安井興紹氏の処分についてお知らせいたします。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -410,9 +413,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -389,10 +392,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://scan.netsecurity.ne.jp/article/2010/05/26/25240.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://scan.netsecurity.ne.jp/article/2010/05/26/25240.html" target="_blank" rel="noopener">ホームページ作成会社の社長、自作プログラムで図書館にDoS攻撃（愛知県警察）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">ホームページ作成会社の社長、自作プログラムで図書館にDoS攻撃（愛知県警察）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -403,12 +406,12 @@
         
         <div class="source-desc">愛知県警察は5月25日、岡崎市内の図書館に大量の閲覧リクエストを送信し、業務を妨害したとして、ホームページ作成会社の社長である中川圭右容疑者（38歳）を業務妨害の疑いで逮捕したと発表した。同容疑者は4月2日から同月15日までの間、知立市内の自宅等のPCから約3万</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://internet.watch.impress.co.jp/docs/news/388862.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://internet.watch.impress.co.jp/docs/news/388862.html" target="_blank" rel="noopener">岡崎市立中央図書館事件、カーリル運営会社が「大変遺憾」と見解<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">岡崎市立中央図書館事件、カーリル運営会社が「大変遺憾」と見解</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -417,12 +420,12 @@
           2010-08-23
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://webtan.impress.co.jp/e/2010/08/24/8655" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://webtan.impress.co.jp/e/2010/08/24/8655" target="_blank" rel="noopener">岡崎市立図書館は相手が国外だったらどうするつもりだったのだろうか | 初代編集長ブログ―安田英久<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">岡崎市立図書館は相手が国外だったらどうするつもりだったのだろうか | 初代編集長ブログ―安田英久</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -433,7 +436,7 @@
         
         <div class="source-desc">【Web担】不出来なシステムを棚に上げて逮捕者まで出した岡崎市立図書館の事件から</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

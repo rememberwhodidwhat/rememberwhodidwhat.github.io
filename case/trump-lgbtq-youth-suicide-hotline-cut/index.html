@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@ LGBTQの自殺防止に取り組むNPO「ザ・トレバー・プロジェクト
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.buzzfeed.com/jp/kaitotakashima/lgbtq-youth-suicide-prevention-open-letter" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.buzzfeed.com/jp/kaitotakashima/lgbtq-youth-suicide-prevention-open-letter" target="_blank" rel="noopener">トランプ政権、LGBTQの自殺防止に関わる予算廃止へ。「『命を救う必要がない』とメッセージを送ることになる」著名人から反発の声<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">トランプ政権、LGBTQの自殺防止に関わる予算廃止へ。「『命を救う必要がない』とメッセージを送ることになる」著名人から反発の声</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@ LGBTQの自殺防止に取り組むNPO「ザ・トレバー・プロジェクト
         
         <div class="source-desc">2025年4月、米トランプ政権が、LGBTQの自殺防止のためのホットラインへの連邦予算を10月から廃止する可能性があると報道された。これを受け、NPO団体は資金継続を求めて「公開書簡」を発表。多くの著名人の賛同が集まっている。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://fairs-fair.org/news/lgbtqnews2025" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://fairs-fair.org/news/lgbtqnews2025" target="_blank" rel="noopener">2025年「LGBTQニュース」まとめ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">2025年「LGBTQニュース」まとめ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,7 +416,7 @@ LGBTQの自殺防止に取り組むNPO「ザ・トレバー・プロジェクト
         
         <div class="source-desc">一般社団法人fairによる2025年の性的マイノリティ関連ニュース（法制度・政治中心）の月別まとめ。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

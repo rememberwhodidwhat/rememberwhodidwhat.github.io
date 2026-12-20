@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.asahi.com/articles/ASV1X1SP7V1XUTFL024M.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.asahi.com/articles/ASV1X1SP7V1XUTFL024M.html" target="_blank" rel="noopener">参政・神谷氏「CO2で気候変動、言ってるのは日本だけ」→「誤り」：朝日新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">参政・神谷氏「CO2で気候変動、言ってるのは日本だけ」→「誤り」：朝日新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">■ファクトチェック対象　「日本だけですよ、CO2（二酸化炭素）で地球の気候が変動するなんて言ってるのは。地球の気候なんてね、ずっと変動しまくってんです」　（参政党の公式ユーチューブチャンネルで公開され…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://sanseito.jp/news/n6947/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://sanseito.jp/news/n6947/" target="_blank" rel="noopener">朝日新聞による報道について | 参政党 -sanseito-<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">朝日新聞による報道について | 参政党 -sanseito-</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,12 +417,12 @@
         
         <div class="source-desc">投票したい政党がないから、自分たちでゼロからつくる。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://sanseito.jp/nppoj/wp-content/uploads/質問状（朝日新聞）-1.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://sanseito.jp/nppoj/wp-content/uploads/質問状（朝日新聞）-1.pdf" target="_blank" rel="noopener">質問状（朝日新聞ファクトチェック取材班から参政党へ・参政党公開）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">質問状（朝日新聞ファクトチェック取材班から参政党へ・参政党公開）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -430,7 +433,7 @@
         
         <div class="source-desc">朝日新聞ファクトチェック取材班が参政党に送った質問状（参政党が公開）。神谷宗幣党首が1月27日14時からの新宿駅前の街頭演説で行った気候変動をめぐる発言について見解を尋ねている。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

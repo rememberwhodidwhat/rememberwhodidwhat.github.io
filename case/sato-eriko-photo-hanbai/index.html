@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.saitama-np.co.jp/articles/37105" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.saitama-np.co.jp/articles/37105" target="_blank" rel="noopener">下着姿の写真販売、女性市議…次期選挙は非公認に　ファンサービス、結果的に迷惑｜埼玉新聞｜埼玉の最新ニュース・スポーツ・地域の話題<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">下着姿の写真販売、女性市議…次期選挙は非公認に　ファンサービス、結果的に迷惑｜埼玉新聞｜埼玉の最新ニュース・スポーツ・地域の話題</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">埼玉県唯一の県紙「埼玉新聞」のニュースサイト。さいたま、川口、川越、熊谷、春日部、越谷、秩父など埼玉県内の事件事故、政治行政、経済、スポーツ、話題を発信。夏の高校野球や浦和レッズ、大宮アルディージャの情報も充実しています。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/2023/https://bunshun.jp/articles/-/64427" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/2023/https://bunshun.jp/articles/-/64427" target="_blank" rel="noopener">《写真入手》「#童貞を殺すセーター」「“手ブラ”で、下半身はショーツ1枚…」維新女性市議（37）がSNSで“セクシー写真”を販売していた！「党は公認見送り処分を発表」 | 文春オンライン<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">《写真入手》「#童貞を殺すセーター」「“手ブラ”で、下半身はショーツ1枚…」維新女性市議（37）がSNSで“セクシー写真”を販売していた！「党は公認見送り処分を発表」 | 文春オンライン</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">「日本維新の会」の佐藤恵理子（えりい）上尾市議（37 ）が、SNSを通じて露出が目立つ自身の写真を販売していたことが、「週刊文春」の取材でわかった。佐藤氏が7月16日、取材に対し、事実関係を認めた。そ…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -420,9 +423,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

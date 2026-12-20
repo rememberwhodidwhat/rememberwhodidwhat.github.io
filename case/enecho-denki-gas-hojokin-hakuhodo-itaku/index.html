@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -391,10 +394,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.yomiuri.co.jp/national/20241106-OYT1T50178/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.yomiuri.co.jp/national/20241106-OYT1T50178/" target="_blank" rel="noopener">博報堂が電気・ガス補助金を高額で業務委託、資源エネルギー庁が不十分な審査で承認…費用増大か<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">博報堂が電気・ガス補助金を高額で業務委託、資源エネルギー庁が不十分な審査で承認…費用増大か</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -405,12 +408,12 @@
         
         <div class="source-desc">【読売新聞】　電気・ガス料金の負担を軽減する補助金事業を巡り、広告大手「博報堂」（東京）が高額の業務委託を繰り返していたにもかかわらず、資源エネルギー庁が必要な審査をせずに承認していたことが会計検査院の調べでわかった。総額約３７０億</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://gendai.media/articles/-/171882" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://gendai.media/articles/-/171882" target="_blank" rel="noopener">私たちの税金はムダになっているのか…注目されない「多額の繰越」「多重委託構造」の実態<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">私たちの税金はムダになっているのか…注目されない「多額の繰越」「多重委託構造」の実態</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -421,7 +424,7 @@
         
         <div class="source-desc">私たちの税金はどのように使われているのか？ 注目の新刊『税金はどこへ行くのか』では、前会計検査院長が謎に包まれた「お金の流れ」を解き明かしている。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -432,9 +435,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

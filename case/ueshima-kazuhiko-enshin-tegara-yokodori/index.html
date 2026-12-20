@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/2663" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/2663" target="_blank" rel="noopener">箕面までのメトロ延伸は上島氏の実績？手柄を横取りして大阪箕面市長選を戦う上島氏<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">箕面までのメトロ延伸は上島氏の実績？手柄を横取りして大阪箕面市長選を戦う上島氏</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">2008年、前市長の倉田氏は「北大阪急行の箕面までの延伸」を公約に掲げて当選。 20年間進んでいなかった計画を、2011年に延伸の確認書を締結、国の交付金を得るなど一気に前進させた。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://mainichi.jp/articles/20240825/k00/00m/010/166000c" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://mainichi.jp/articles/20240825/k00/00m/010/166000c" target="_blank" rel="noopener">大阪・箕面市長選　維新公認の現職敗北　万博失言だけではない理由<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">大阪・箕面市長選　維新公認の現職敗北　万博失言だけではない理由</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,12 +417,12 @@
         
         <div class="source-desc">首長選で初ケース 　任期満了に伴い、25日投開票された大阪府箕面市長選は、大阪維新の会の現職、上島一彦氏（66）が無所属で元自民党府議の新人、原田亮氏（38）に再選を阻まれた。維新公認の現職が首長選で敗れるのは初めてで、次期衆院選や党勢への影響は必至とみられる。投票率は49・98％（前回49・34％</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ja.wikipedia.org/wiki/%E5%80%89%E7%94%B0%E5%93%B2%E9%83%8E" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ja.wikipedia.org/wiki/%E5%80%89%E7%94%B0%E5%93%B2%E9%83%8E" target="_blank" rel="noopener">倉田哲郎<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">倉田哲郎</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -428,12 +431,12 @@
           2008-08-25
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.city.minoh.lg.jp/kitakyu/ayumi.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.city.minoh.lg.jp/kitakyu/ayumi.html" target="_blank" rel="noopener">北大阪急行線延伸：これまでのあゆみ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">北大阪急行線延伸：これまでのあゆみ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -442,12 +445,12 @@
           
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20131219014200/http://www.asahi.com/articles/ASF0OSK201312190002.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20131219014200/http://www.asahi.com/articles/ASF0OSK201312190002.html" target="_blank" rel="noopener">北大阪急行延伸、年度内合意へ　箕面市が３００億円負担：朝日新聞デジタル<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">北大阪急行延伸、年度内合意へ　箕面市が３００億円負担：朝日新聞デジタル</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -458,12 +461,12 @@
         
         <div class="source-desc">大阪府の松井一郎知事は１８日の記者会見で、北大阪急行（北急＝江坂―千里中央）の延伸計画を事業化することで箕面市と年度内に合意する考えを示した。建設費は箕面市が２００億円弱、府が１００億円程度を負担す</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20140328202225/http://sankei.jp.msn.com/west/west_affairs/news/140328/waf14032807320003-n1.htm" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20140328202225/http://sankei.jp.msn.com/west/west_affairs/news/140328/waf14032807320003-n1.htm" target="_blank" rel="noopener">「北大阪急行」延伸、３１日に合意書調印　大阪府と箕面市など「３２年度開業目標」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「北大阪急行」延伸、３１日に合意書調印　大阪府と箕面市など「３２年度開業目標」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -474,12 +477,12 @@
         
         <div class="source-desc">北大阪急行（北急）を千里中央（豊中市）から新箕面（箕面市）まで延伸（約２・５キロ）する計画について、大阪府と沿線の箕面市のほか、北急と親会社の阪急電鉄が費用の負…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://kaz-u.com/katsudou/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kaz-u.com/katsudou/" target="_blank" rel="noopener">上島一彦公式サイト 大阪府議会議員時代の主な実績<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">上島一彦公式サイト 大阪府議会議員時代の主な実績</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -490,12 +493,12 @@
         
         <div class="source-desc">上島一彦の公式サイトの府議時代の実績ページ。2013年9月に松井一郎知事に直談判し、大阪府が北大阪急行線延伸に100億円を負担する決断をしたとする。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://kaz-u.com/seisaku/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kaz-u.com/seisaku/" target="_blank" rel="noopener">上島一彦公式サイト 政策<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">上島一彦公式サイト 政策</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -506,12 +509,12 @@
         
         <div class="source-desc">上島一彦・箕面市長（当時）の公式サイトの政策ページ。北大阪急行線の延伸開業を掲げ、倉田哲郎・元箕面市長が上島を応援しているとする。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.ktv.jp/news/feature/240826-ishin/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.ktv.jp/news/feature/240826-ishin/" target="_blank" rel="noopener">『維新公認の現職首長が初の敗戦』大阪・箕面市長選　背景に斎藤兵庫県知事の疑惑も　国政選挙への影響は | 特集 | ニュース | 関西テレビ放送 カンテレ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">『維新公認の現職首長が初の敗戦』大阪・箕面市長選　背景に斎藤兵庫県知事の疑惑も　国政選挙への影響は | 特集 | ニュース | 関西テレビ放送 カンテレ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -522,7 +525,7 @@
         
         <div class="source-desc">関西テレビのニュースサイト。政治・経済・社会など最新情報を記事や動画で「いち早く」「正確に」お届け！特集や取材記者のコラムも。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -533,9 +536,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

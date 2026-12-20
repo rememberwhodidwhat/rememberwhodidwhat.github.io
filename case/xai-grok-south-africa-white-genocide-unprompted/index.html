@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@ xAIは翌15日夜、Grokのシステムプロンプトに対する「不正な�
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.cnbc.com/2025/05/15/musks-xai-grok-white-genocide-posts-violated-core-values.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.cnbc.com/2025/05/15/musks-xai-grok-white-genocide-posts-violated-core-values.html" target="_blank" rel="noopener">Musk’s xAI says Grok&#39;s &#39;white genocide&#39; posts resulted from change that violated &#39;core values&#39;<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Musk’s xAI says Grok&#39;s &#39;white genocide&#39; posts resulted from change that violated &#39;core values&#39;</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@ xAIは翌15日夜、Grokのシステムプロンプトに対する「不正な�
         
         <div class="source-desc">Elon Musk&#39;s xAI said an &#34;unauthorized modification&#34; to its Grok chatbot led to unprompted responses about &#34;white genocide&#34; in South Africa.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://techcrunch.com/2025/05/15/xai-blames-groks-obsession-with-white-genocide-on-an-unauthorized-modification" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://techcrunch.com/2025/05/15/xai-blames-groks-obsession-with-white-genocide-on-an-unauthorized-modification" target="_blank" rel="noopener">xAI blames Grok&#39;s obsession with white genocide on an &#39;unauthorized modification&#39;<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">xAI blames Grok&#39;s obsession with white genocide on an &#39;unauthorized modification&#39;</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,7 +417,7 @@ xAIは翌15日夜、Grokのシステムプロンプトに対する「不正な�
         
         <div class="source-desc">xAI blamed an &#39;unauthorized modification&#39; for a bug in its AI-powered Grok chatbot that caused Grok to repeatedly refer to &#34;white genocide in South Africa&#34; when invoked in certain contexts on X.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

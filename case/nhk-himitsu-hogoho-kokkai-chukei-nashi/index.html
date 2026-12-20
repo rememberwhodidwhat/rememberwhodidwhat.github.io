@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@ NHKの視聴者センターはジャーナリストの神田敏晶の取材に�
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.yahoo.co.jp/expert/articles/497e54f6d53eaa3877411998638ef50f80138801" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.yahoo.co.jp/expert/articles/497e54f6d53eaa3877411998638ef50f80138801" target="_blank" rel="noopener">秘密保護法案を国会生中継しないNHK（神田敏晶） - エキスパート<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">秘密保護法案を国会生中継しないNHK（神田敏晶） - エキスパート</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@ NHKの視聴者センターはジャーナリストの神田敏晶の取材に�
         
         <div class="source-desc">NHKでは本日の国会生中継はなし。スタジオパークからこんにちはを放送予定秘密保護法案、今国会成立へ…参院委で５日採決http://headlines.yahoo.co.jp/hl?a=20131204</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkan-gendai.com/articles/view/geino/146139" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkan-gendai.com/articles/view/geino/146139" target="_blank" rel="noopener">戦前回帰「秘密保護法」審議を中継しないＮＨＫの“神経”｜日刊ゲンダイDIGITAL<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">戦前回帰「秘密保護法」審議を中継しないＮＨＫの“神経”｜日刊ゲンダイDIGITAL</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@ NHKの視聴者センターはジャーナリストの神田敏晶の取材に�
         
         <div class="source-desc">安倍政権が年内発足を目指す「国家安全保障会議」（日本版ＮＳＣ）。設置法案に対する参院の国家安全保障特別委の参考人質疑が２１日行われ、沖縄返還をめぐる日米両政府の密約を報じて逮捕された元毎日新聞記者の西山太吉氏らが参考人として出席した。　西山氏は質疑で、ＮＳＣの必要性は一…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -421,9 +424,9 @@ NHKの視聴者センターはジャーナリストの神田敏晶の取材に�
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

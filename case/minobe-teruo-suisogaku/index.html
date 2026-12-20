@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.city.osaka.lg.jp/shikai/page/0000236931.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.city.osaka.lg.jp/shikai/page/0000236931.html" target="_blank" rel="noopener">美延映夫議長に対する不信任決議<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">美延映夫議長に対する不信任決議</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,7 +396,7 @@
         
         <div class="source-desc">平成25年9月26日可決　美延議長が、今年8月末、自身の後援会の主催する政治資金パーティーにおいて大阪市立高校の吹奏楽部に演奏をさせていたことが明るみになった。同校による吹奏楽部の演奏は、昨年6月と12月の支援者会合でもあったとのことであ..</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -404,9 +407,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

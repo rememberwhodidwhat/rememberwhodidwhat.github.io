@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://forbesjapan.com/articles/detail/70222" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://forbesjapan.com/articles/detail/70222" target="_blank" rel="noopener">テスラが「自動運転中の死亡事故」に関する裁判で遺族と和解<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">テスラが「自動運転中の死亡事故」に関する裁判で遺族と和解</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">テスラは米国時間4月8日、同社の自動運転機能を使用中の事故で死亡したモデルXの所有者の遺族が起こした訴訟で和解した。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nbcnews.com/business/business-news/tesla-settles-lawsuit-autopilot-crash-killed-apple-engineer-rcna146995" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nbcnews.com/business/business-news/tesla-settles-lawsuit-autopilot-crash-killed-apple-engineer-rcna146995" target="_blank" rel="noopener">Tesla settles lawsuit over Autopilot crash that killed Apple engineer<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Tesla settles lawsuit over Autopilot crash that killed Apple engineer</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">Tesla has settled a wrongful death lawsuit brought by the family of Walter Huang, an Apple engineer and father of two who died after his Model X SUV, with Autopilot features switched on, crashed into a highway barrier near Mountain View, California, in 2018.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

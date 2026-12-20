@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.city.sakai.lg.jp/shigikai/koho/gikai_houkoku/df_filename_7.files/4houkoku.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.city.sakai.lg.jp/shigikai/koho/gikai_houkoku/df_filename_7.files/4houkoku.pdf" target="_blank" rel="noopener">第4回 堺市議会 議会報告会 記録<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">第4回 堺市議会 議会報告会 記録</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">2014年11月24日の堺市議会議会報告会の記録。冒頭で議長が、北野礼一議員が政務活動費の不適正使用を受けて過去3年間の政務活動費1050万円を全額返還し、9月30日付で辞職したことを報告している。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik16/2016-06-30/2016063004_05_1.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik16/2016-06-30/2016063004_05_1.html" target="_blank" rel="noopener">おおさか維新「身を切る」というが…/議員の不正支出が続々<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">おおさか維新「身を切る」というが…/議員の不正支出が続々</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">「身を切る改革」を掲げるおおさか維新の会の母体、大阪維新の会の議員による政務活動費の不正支出として、北野礼一元堺市議のゴルフコンペ景品代など約1050万円の支出などを挙げた記事。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -420,9 +423,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

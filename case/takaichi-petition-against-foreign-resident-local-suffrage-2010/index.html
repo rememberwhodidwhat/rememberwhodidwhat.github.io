@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.shugiin.go.jp/internet/itdb_seigan.nsf/html/seigan/1740978.htm" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.shugiin.go.jp/internet/itdb_seigan.nsf/html/seigan/1740978.htm" target="_blank" rel="noopener">第174回国会 978 外国人への地方参政権付与反対に関する請願<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">第174回国会 978 外国人への地方参政権付与反対に関する請願</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
           
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.ndl.go.jp/jp/diet/publication/document/2008/20080128.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.ndl.go.jp/jp/diet/publication/document/2008/20080128.pdf" target="_blank" rel="noopener">外国人参政権をめぐる論点（国立国会図書館 総合調査「人口減少社会の外国人問題」）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">外国人参政権をめぐる論点（国立国会図書館 総合調査「人口減少社会の外国人問題」）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">国立国会図書館調査及び立法考査局の佐藤令による、外国人参政権をめぐる学説と論点の整理。北欧諸国が1970年代から外国人に地方参政権を認め、EU加盟国が加盟国出身者に地方参政権を相互に認めていること、韓国が2005年に永住資格取得後3年以上の外国人に地方選挙権を付与したことなど、諸外国の付与状況を付表にまとめている。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

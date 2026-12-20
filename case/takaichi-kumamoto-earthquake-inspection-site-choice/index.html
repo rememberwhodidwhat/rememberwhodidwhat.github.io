@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://tanakaryusaku.jp/2026/08/00033801" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://tanakaryusaku.jp/2026/08/00033801" target="_blank" rel="noopener">【熊本発】高市総理のイカサマ視察、暴露します<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">【熊本発】高市総理のイカサマ視察、暴露します</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -391,12 +394,12 @@
           
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://kumanichi.com/articles/2022316" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kumanichi.com/articles/2022316" target="_blank" rel="noopener">首相の被災地熊本視察動画に批判　「避難所３分間」、Ｘに情報拡散（共同通信）｜熊本日日新聞社<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">首相の被災地熊本視察動画に批判　「避難所３分間」、Ｘに情報拡散（共同通信）｜熊本日日新聞社</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -407,7 +410,7 @@
         
         <div class="source-desc">熊本地震の被災地をヘリコプターから視察する高市早苗首相の写真や、ＢＧＭ入りで視察を振り返る動画を官邸側がＸ（旧ツイッター）に投稿したところ、「首相のプロモーション動画だ」などとの批判がＸ上で相次いだ。避難所視察が「３分間だった」といった情</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

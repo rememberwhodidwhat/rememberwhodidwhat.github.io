@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.shimotsuke.co.jp/articles/-/1436406" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.shimotsuke.co.jp/articles/-/1436406" target="_blank" rel="noopener">簗農相、8年前にも疑われた「政治介入」　矢板市事業を巡り環境省に接触　「予算カット」発言と重なる構図《無料公開》｜下野新聞デジタル<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">簗農相、8年前にも疑われた「政治介入」　矢板市事業を巡り環境省に接触　「予算カット」発言と重なる構図《無料公開》｜下野新聞デジタル</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,7 +396,7 @@
         
         <div class="source-desc">衆院栃木３区を地盤とする簗和生（やなかずお）農相（比例代表北関東ブロック、６期）が、那須烏山市と那珂川町の道路予算を削減したと発言した問題。簗氏は発言を撤回したが、国土交通省への働き掛けについては一貫して否定している。だが、簗氏は2018年にも地元事業への「不自然な関与」が疑われたことがあった。選挙区内の矢板市の事業を巡り、簗氏が所管する環境省に接触し、市議会から「政治介入」と反発されていた。当時の市長は簗氏と政治的に対立関係にあり、「予算カット」発言の構図とも重なる。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

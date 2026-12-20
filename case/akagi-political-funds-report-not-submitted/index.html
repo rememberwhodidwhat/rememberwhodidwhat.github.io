@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ja.wikipedia.org/wiki/赤木正幸" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ja.wikipedia.org/wiki/赤木正幸" target="_blank" rel="noopener">赤木正幸<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">赤木正幸</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -391,12 +394,12 @@
           2021-11-01
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20211228085312/https://www3.nhk.or.jp/news/html/20211228/k10013407941000.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20211228085312/https://www3.nhk.or.jp/news/html/20211228/k10013407941000.html" target="_blank" rel="noopener">維新と立民 計3支部で締め切り後も政治資金収支報告書提出せず<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">維新と立民 計3支部で締め切り後も政治資金収支報告書提出せず</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -407,7 +410,7 @@
         
         <div class="source-desc">【NHK】政治資金収支報告書は毎年、提出することが法律で義務づけられていますが、去年分について日本維新の会の2つの支部と立憲民主党…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -418,9 +421,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

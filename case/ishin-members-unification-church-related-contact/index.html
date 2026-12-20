@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -469,10 +472,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.asahi.com/articles/ASQ830JG4Q82UTFK012.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.asahi.com/articles/ASQ830JG4Q82UTFK012.html" target="_blank" rel="noopener">旧統一教会と接点ある国会議員は　維新が13人、立憲も新たに3人：朝日新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">旧統一教会と接点ある国会議員は　維新が13人、立憲も新たに3人：朝日新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -483,12 +486,12 @@
         
         <div class="source-desc">宗教法人「世界平和統一家庭連合（旧統一教会）」との関係をめぐり、日本維新の会、立憲民主党が2日、それぞれ党所属国会議員に調査した結果を公表した。維新は接点が認められた13人、立憲も新たに3人の国会議…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.tokyo-sports.co.jp/articles/-/233355" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.tokyo-sports.co.jp/articles/-/233355" target="_blank" rel="noopener">維新　国会議員１３人が旧統一教会と接点…藤田幹事長「自民党も調査をしたほうがいい」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">維新　国会議員１３人が旧統一教会と接点…藤田幹事長「自民党も調査をしたほうがいい」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -499,7 +502,7 @@
         
         <div class="source-desc">日本維新の会・藤田文武幹事長（４１）は２日、国会内で会見を開き、世界平和統一家庭連合（旧統一教会）との関わりについて調査結果をまとめ、衆参国会議員１３人の名前を公表した。　同党は旧統一教会や関...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -510,9 +513,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

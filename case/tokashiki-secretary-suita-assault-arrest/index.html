@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -409,10 +412,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.suitaweb.net/articles/%E3%81%A8%E3%81%8B%E3%81%97%E3%81%8D%E8%A1%86%E9%99%A2%E8%AD%B0%E5%93%A1%E3%81%AE%E7%A7%98%E6%9B%B8%E3%82%92%E9%80%AE%E6%8D%95%E3%80%80jr%E5%90%B9%E7%94%B0%E9%A7%85%E5%89%8D%E3%81%A7%E6%9A%B4%E8%A1%8C/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.suitaweb.net/articles/%E3%81%A8%E3%81%8B%E3%81%97%E3%81%8D%E8%A1%86%E9%99%A2%E8%AD%B0%E5%93%A1%E3%81%AE%E7%A7%98%E6%9B%B8%E3%82%92%E9%80%AE%E6%8D%95%E3%80%80jr%E5%90%B9%E7%94%B0%E9%A7%85%E5%89%8D%E3%81%A7%E6%9A%B4%E8%A1%8C/" target="_blank" rel="noopener">とかしき衆院議員の秘書を逮捕　JR吹田駅前で暴行<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">とかしき衆院議員の秘書を逮捕　JR吹田駅前で暴行</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -423,12 +426,12 @@
         
         <div class="source-desc">渡嘉敷衆院議員の秘書ら逮捕、酔って男子高校生に暴行 - 読売新聞 　２２日午後１１時ごろ、大阪府吹田市朝日町のＪＲ吹田駅前の路上で、府立高校３年の男子生徒（１８）が男２人から投げ倒されたり、頭をけられたりしているのを、通行人が見つけた。通報</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://kio9.blogspot.com/2008/03/blog-post_24.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kio9.blogspot.com/2008/03/blog-post_24.html" target="_blank" rel="noopener">執拗に女性を見ることを注意した男子高校生を暴行、渡嘉敷公設秘書<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">執拗に女性を見ることを注意した男子高校生を暴行、渡嘉敷公設秘書</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -439,7 +442,7 @@
         
         <div class="source-desc">民間の会社なら、内容が内容だけにクビじゃないの？ 相手がまったく悪くないんだし 渡嘉敷衆院議員の秘書、酔って高校生に暴行 http://osaka.yomiuri.co.jp/news/20080324p301.htm 　２２日午後１１時ごろ、大阪府吹田市朝日町のＪＲ吹田駅前の路...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

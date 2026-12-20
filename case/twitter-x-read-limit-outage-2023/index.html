@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.aljazeera.com/news/2023/7/2/elon-musk-says-twitter-will-limit-how-many-tweets-users-can-read" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.aljazeera.com/news/2023/7/2/elon-musk-says-twitter-will-limit-how-many-tweets-users-can-read" target="_blank" rel="noopener">Elon Musk says Twitter will limit how many tweets users can read<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Elon Musk says Twitter will limit how many tweets users can read</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">Verified users will be limited to reading 10,000 tweets per day while unverified accounts can only access 1,000 posts.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://techcrunch.com/2023/07/01/twitter-imposes-limits-on-the-number-of-tweets-users-can-read-amid-extended-outage/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://techcrunch.com/2023/07/01/twitter-imposes-limits-on-the-number-of-tweets-users-can-read-amid-extended-outage/" target="_blank" rel="noopener">Twitter limits the number of tweets users can read amid extended outage<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Twitter limits the number of tweets users can read amid extended outage</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,12 +413,12 @@
         
         <div class="source-desc">Twitter is putting limits on how many tweets its users can read as the Elon Musk–owned service suffers extended outage.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.tpr.org/technology-entrepreneurship/2023-07-01/twitter-users-report-problems-accessing-the-site-as-musk-sets-temporary-viewing-limits" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.tpr.org/technology-entrepreneurship/2023-07-01/twitter-users-report-problems-accessing-the-site-as-musk-sets-temporary-viewing-limits" target="_blank" rel="noopener">Twitter users report problems accessing the site as Musk sets temporary viewing limits<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Twitter users report problems accessing the site as Musk sets temporary viewing limits</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -426,7 +429,7 @@
         
         <div class="source-desc">Many people who tried to access content on the platform were met with error messages. Twitter CEO Elon Musk says &#39;extreme levels of data scraping&#39; are affecting user experience on the site.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

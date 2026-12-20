@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -378,10 +381,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.cnbc.com/2026/07/10/apple-openai-lawsuit-trade-secrets.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.cnbc.com/2026/07/10/apple-openai-lawsuit-trade-secrets.html" target="_blank" rel="noopener">Apple sues OpenAI alleging trade secret theft, says scheme was &#39;at every level&#39;<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Apple sues OpenAI alleging trade secret theft, says scheme was &#39;at every level&#39;</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -392,12 +395,12 @@
         
         <div class="source-desc">The two companies entered into a high-profile partnership in 2024 when ChatGPT was integrated into the iPhone&#39;s operating system.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://androidauthority.com/apple-sues-openai-over-trade-secret-theft-3686592/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://androidauthority.com/apple-sues-openai-over-trade-secret-theft-3686592/" target="_blank" rel="noopener">Apple accuses OpenAI of stealing secrets to fast-track its hardware ambitions<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Apple accuses OpenAI of stealing secrets to fast-track its hardware ambitions</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,7 +411,7 @@
         
         <div class="source-desc">Apple just slapped OpenAI with a massive lawsuit, claiming the ChatGPT maker poached former employees to steal secret hardware blueprints.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

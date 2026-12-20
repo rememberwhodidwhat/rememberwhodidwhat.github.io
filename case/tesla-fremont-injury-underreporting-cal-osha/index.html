@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -390,10 +393,10 @@ Cal/OSHAは2019年12月の覚書で、テスラが社内記録にある負傷を
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://fortune.com/2020/03/06/tesla-incomplete-worker-safety-injury-reports-factory-california-regulator/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://fortune.com/2020/03/06/tesla-incomplete-worker-safety-injury-reports-factory-california-regulator/" target="_blank" rel="noopener">Tesla sent incomplete worker safety injury reports, California regulator says<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Tesla sent incomplete worker safety injury reports, California regulator says</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -404,12 +407,12 @@ Cal/OSHAは2019年12月の覚書で、テスラが社内記録にある負傷を
         
         <div class="source-desc">New documents from California’s Division of Occupational Safety and Health allege Tesla omitted hundreds of reports of injuries at its factory from annual summary data sent to the government.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.cnbc.com/2018/04/15/reveal-report-tesla-cut-corners-on-safety-at-fremont-factory.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.cnbc.com/2018/04/15/reveal-report-tesla-cut-corners-on-safety-at-fremont-factory.html" target="_blank" rel="noopener">Tesla under-counted worker injuries to make its safety record appear better, report alleges<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Tesla under-counted worker injuries to make its safety record appear better, report alleges</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -420,12 +423,12 @@ Cal/OSHAは2019年12月の覚書で、テスラが社内記録にある負傷を
         
         <div class="source-desc">RevealNews.org reports that Tesla mislabeled and under-counted worker injuries, to make its safety record look good.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kqed.org/news/11662641/tesla-says-its-factory-is-safer-but-it-left-injuries-off-the-books" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kqed.org/news/11662641/tesla-says-its-factory-is-safer-but-it-left-injuries-off-the-books" target="_blank" rel="noopener">Tesla Says Its Factory Is Safer, but It Left Injuries Off the Books<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Tesla Says Its Factory Is Safer, but It Left Injuries Off the Books</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -436,7 +439,7 @@ Cal/OSHAは2019年12月の覚書で、テスラが社内記録にある負傷を
         
         <div class="source-desc">Undercounting injuries is a symptom of a bigger problem: Tesla has put electric car manufacturing above safety concerns, former safety experts say.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

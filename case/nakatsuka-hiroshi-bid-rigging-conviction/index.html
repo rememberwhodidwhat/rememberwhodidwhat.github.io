@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXNASDG0604A_W3A200C1CC1000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXNASDG0604A_W3A200C1CC1000/" target="_blank" rel="noopener">元枚方市長の有罪確定へ　談合事件で最高裁決定 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">元枚方市長の有罪確定へ　談合事件で最高裁決定 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">大阪府枚方市発注の清掃工場建設工事を巡る談合事件で、談合罪に問われた元市長、中司宏被告（56）の上告審で、最高裁第1小法廷（金築誠志裁判長）は6日までに、中司被告側の上告を棄却する決定をした。懲役1年6月、執行猶予3年とした一、二審の有罪判決が確定する。決定は4日付。中司被告は捜査段階でいったん自白したが、公判では無罪を主張。一審・大阪地裁判決は自白</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://kumanichi.com/articles/2039438" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kumanichi.com/articles/2039438" target="_blank" rel="noopener">中司氏、金銭授受疑惑否定　一部報道受け（共同通信）｜熊本日日新聞社<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">中司氏、金銭授受疑惑否定　一部報道受け（共同通信）｜熊本日日新聞社</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">中司宏規制改革担当相は２５日の閣議後記者会見で、大阪府枚方市長在任中の談合事件の関係者から、金銭を受領したとの疑惑が一部で報じられたことを受け「２０年前のことだが（記事に）記載されているような事実はない」と否定した。中司氏はこの事件で２０</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -423,13 +426,13 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

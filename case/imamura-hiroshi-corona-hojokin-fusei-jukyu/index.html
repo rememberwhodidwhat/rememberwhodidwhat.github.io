@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/2756" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/2756" target="_blank" rel="noopener">また維新…元衆院議員が、国のコロナ補助金１.６億円を不正に受け取り、「業者が意図的に作成」と釈明。元議員の指示なく水増しなどあり得るか？<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">また維新…元衆院議員が、国のコロナ補助金１.６億円を不正に受け取り、「業者が意図的に作成」と釈明。元議員の指示なく水増しなどあり得るか？</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">日本維新の会の元衆院議員が、納入していない新型コロナ対応の納品書で補助金を申請。 不正に１億６千万円の補助金を受け取っていた。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik24/2024-11-17/2024111711_01_0.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik24/2024-11-17/2024111711_01_0.html" target="_blank" rel="noopener">自民・裏金元議員院長の病院/コロナ補助金　過大請求/虚偽の納品書・領収書で１．６億円超| 「しんぶん赤旗」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">自民・裏金元議員院長の病院/コロナ補助金　過大請求/虚偽の納品書・領収書で１．６億円超| 「しんぶん赤旗」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,12 +415,12 @@
         
         <div class="source-desc">自民党の元衆院議員の今村洋史氏が院長を務める精神科「いまむら病院」（愛知県一宮市）が１６日までに、新型コロナウイルス関連交付金の過大受給を会計検査院から指摘されていたことが分かりました。虚偽の納品書の</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/articles/-/83597" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/articles/-/83597" target="_blank" rel="noopener">〈裏金で“出禁”〉佐藤啓・官房副長官がコロナ補助金不正受給団体から献金を受けていた | 文春オンライン<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">〈裏金で“出禁”〉佐藤啓・官房副長官がコロナ補助金不正受給団体から献金を受けていた | 文春オンライン</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -428,7 +431,7 @@
         
         <div class="source-desc">派閥の裏金事件の影響で、参院議院運営委員会などを“出禁”になっている佐藤啓官房副長官（46）。佐藤氏が代表を務める政治団体が、コロナ対策の補助金を不正受給していた団体から献金を受けていたことが「週刊…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -439,9 +442,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

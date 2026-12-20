@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/125" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/125" target="_blank" rel="noopener">大阪城公園で樹木1,200本を伐採。市民への周知も不十分なままコンビニなど商業施設を建設<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">大阪城公園で樹木1,200本を伐採。市民への周知も不十分なままコンビニなど商業施設を建設</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">2015年度から2017年度にかけて、「クールジャパンパーク大阪」、「ミライザ大阪」、「ジョー・テラス・オオサカ」などの商業施設を建てるために、公園内の樹木約1,200本が伐採された。指定管理者制度（PMO型）のもとで商業化が進む。 市民との話し合いの場も設けられず、木を伐ったあとで詳細を知らせる、</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://shinsho-plus.shueisha.co.jp/column/sekai_no_toshi/36377/3" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://shinsho-plus.shueisha.co.jp/column/sekai_no_toshi/36377/3" target="_blank" rel="noopener">日本全国で失われる「都市の森」大阪編 - 集英社新書プラス<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">日本全国で失われる「都市の森」大阪編 - 集英社新書プラス</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">大規模な樹木伐採が問題となっているのは、神宮外苑だけではない。日本の全国各地で、貴重...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -420,9 +423,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

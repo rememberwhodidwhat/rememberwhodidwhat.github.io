@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXDASDG0302H_T00C11A9CR8000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXDASDG0302H_T00C11A9CR8000/" target="_blank" rel="noopener">野田首相、外国人から献金　01～03年　規正法の時効成立 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">野田首相、外国人から献金　01～03年　規正法の時効成立 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">野田佳彦首相の資金管理団体、未来クラブ（千葉県）が2001～03年、在日韓国人の男性から計15万8千円の献金を受け取っていたことが3日、男性の関係者の話などで分かった。政治資金規正法の公訴時効（3年）は既に成立している。政治資金収支報告書によると、男性は同県船橋市の会社役員で、日本名で献金していた。関係者によると、男性は在日本大韓民国民団（民団）の支部役員も務めている。首相の地元事務所の担当</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXNASFS3101U_R31C11A0000000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXNASFS3101U_R31C11A0000000/" target="_blank" rel="noopener">首相、外国人2人から計47万円献金　26日に返金 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">首相、外国人2人から計47万円献金　26日に返金 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,12 +413,12 @@
         
         <div class="source-desc">野田佳彦首相は31日の衆院代表質問で、自らの資金管理団体「未来クラブ」が2人の外国人から合計47万1千円の献金を受け取っていた事実を明らかにした。ともに日本人名での献金だったとし「2人が外国籍であることは全く知らなかった。寄付をもらっていたこと自体、認識していなかった」と述べた。献金は26日に全額を返金したとも説明した。自民党の谷垣禎一総裁への答弁。献金の内訳は1人から2006年までの7年間に</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.j-cast.com/2011/11/01111869.html?p=all" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.j-cast.com/2011/11/01111869.html?p=all" target="_blank" rel="noopener">野田首相、外国人献金を陳謝　47万円全額返金<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">野田首相、外国人献金を陳謝　47万円全額返金</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -426,12 +429,12 @@
         
         <div class="source-desc">野田佳彦首相の資金管理団体への在日外国人による献金問題で、野田首相は2011年10月31日の衆院本会議で、献金の事実を初めて認め陳謝した。在日外国人2人から計約47万円の献金を受け、10月26日に全額返金したと説明した。外国人からの献金については、政治資金規正法で禁じられている。野田首相は「（2人が）外国籍とは知らなかった」と釈明した。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXNASDG2104R_R21C12A1CC1000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXNASDG2104R_R21C12A1CC1000/" target="_blank" rel="noopener">野田首相が427万円返金　在日韓国人の献金など - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">野田首相が427万円返金　在日韓国人の献金など - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -442,7 +445,7 @@
         
         <div class="source-desc">野田佳彦首相の資金管理団体「未来クラブ」と関連政治団体「野田よしひこ後援会」が、問題企業や在日韓国人から過去に受け取った献金など計427万1千円を返金していたことが21日、千葉県選挙管理委員会が公開した2011年分の政治資金収支報告書で分かった。報告書によると、未来クラブの返金額は347万1千</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

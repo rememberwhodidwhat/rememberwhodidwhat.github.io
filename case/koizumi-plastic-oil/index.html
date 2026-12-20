@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.yahoo.co.jp/expert/articles/a100ee42d271c1d77c041ebe10f0b9c6a387e1df" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.yahoo.co.jp/expert/articles/a100ee42d271c1d77c041ebe10f0b9c6a387e1df" target="_blank" rel="noopener">小泉進次郎大臣「プラスチックの原料って石油なんです」発言が炎上→とあるアンケートでは16％が知らない<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">小泉進次郎大臣「プラスチックの原料って石油なんです」発言が炎上→とあるアンケートでは16％が知らない</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,7 +398,7 @@
         
         <div class="source-desc">小泉進次郎環境相がJ-WAVE『JAM THE WORLD』にて、使い捨てプラスチック削減について「プラスチックの原料って石油なんですよね。意外にこれ知られてないんですけど」と発言したことが話題となった件を、篠原修司氏が分析した記事。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

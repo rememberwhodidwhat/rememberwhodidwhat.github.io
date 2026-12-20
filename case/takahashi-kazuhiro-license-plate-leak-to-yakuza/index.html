@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -385,10 +388,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20240501092402/https://www.jiji.com/jc/article?k=2024042500861" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20240501092402/https://www.jiji.com/jc/article?k=2024042500861" target="_blank" rel="noopener">暴力団幹部に情報漏えい容疑　４９歳警部補を逮捕―神奈川県警：時事ドットコム<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">暴力団幹部に情報漏えい容疑　４９歳警部補を逮捕―神奈川県警：時事ドットコム</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -399,7 +402,7 @@
         
         <div class="source-desc">捜査で知り合った暴力団幹部に車の所有者情報を漏らしたとして、神奈川県警は２５日、地方公務員法（守秘義務）違反などの疑いで、川崎署刑事第２課の警部補、高橋一大容疑者（４９）＝横浜市南区＝ら２人を逮捕した。県警は認否を明らかにしていない。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

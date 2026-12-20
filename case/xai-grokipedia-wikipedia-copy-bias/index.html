@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@ Grokは議論の多いテーマについて回答を形成する際にマスク�
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://winbuzzer.com/2025/10/28/elon-musk-launches-grokipedia-with-copied-wikipedia-pages-and-right-leaning-bias-xcxwbn/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://winbuzzer.com/2025/10/28/elon-musk-launches-grokipedia-with-copied-wikipedia-pages-and-right-leaning-bias-xcxwbn/" target="_blank" rel="noopener">Elon Musk Launches Grokipedia With Copied Wikipedia Pages and Right-Leaning Bias<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Elon Musk Launches Grokipedia With Copied Wikipedia Pages and Right-Leaning Bias</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@ Grokは議論の多いテーマについて回答を形成する際にマスク�
         
         <div class="source-desc">Elon Musk&#39;s Grokipedia, touted as a Wikipedia rival, launches with articles copied verbatim from its competitor and a clear right-leaning ideological slant.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nbcnews.com/tech/tech-news/elon-musk-launches-grokipedia-alternative-woke-wikipedia-rcna240171" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nbcnews.com/tech/tech-news/elon-musk-launches-grokipedia-alternative-woke-wikipedia-rcna240171" target="_blank" rel="noopener">Elon Musk launches Grokipedia as an alternative to &#39;woke&#39; Wikipedia<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Elon Musk launches Grokipedia as an alternative to &#39;woke&#39; Wikipedia</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,7 +417,7 @@ Grokは議論の多いテーマについて回答を形成する際にマスク�
         
         <div class="source-desc">Tech billionaire Elon Musk on Monday launched an online encyclopedia, named Grokipedia, that he said was fueled by artificial intelligence and designed to be closer to his conservative political views than the leading alternative, Wikipedia</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

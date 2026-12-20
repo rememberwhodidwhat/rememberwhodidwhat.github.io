@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -394,10 +397,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik22/2023-01-16/2023011601_01_0.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik22/2023-01-16/2023011601_01_0.html" target="_blank" rel="noopener">高市経済安保相　領収書差し替え疑惑/パーティー券購入者不記載/刑事告発後に不可解な説明| 「しんぶん赤旗」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">高市経済安保相　領収書差し替え疑惑/パーティー券購入者不記載/刑事告発後に不可解な説明| 「しんぶん赤旗」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,7 +411,7 @@
         
         <div class="source-desc">２０万円超の政治資金パーティー券購入者を政治資金収支報告書に記載しなかった―。政治資金規正法違反（不記載）の疑いで昨年１１、１２月、高市早苗経済安全保障担当相らが奈良地検に刑事告発されました。その告発</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

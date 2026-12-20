@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -385,10 +388,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/articles/-/74189" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/articles/-/74189" target="_blank" rel="noopener">《証拠入手》維新・岬麻紀（55）が“ライバルのポスターはがし”を秘書に指示か「邪魔ね」「若い女性候補が目の敵に…」〈器物損壊罪の疑いも〉 | 文春オンライン<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">《証拠入手》維新・岬麻紀（55）が“ライバルのポスターはがし”を秘書に指示か「邪魔ね」「若い女性候補が目の敵に…」〈器物損壊罪の疑いも〉 | 文春オンライン</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -399,12 +402,12 @@
         
         <div class="source-desc">衆院選で愛知5区から出馬している日本維新の会所属の岬麻紀氏（55）が、公設第一秘書に命じて、他陣営のポスター剥がしを行っていたことが「週刊文春」の取材で分かった。 事務所関係者が語る。「代議士は事務…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/2732" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/2732" target="_blank" rel="noopener">維新・岬麻紀氏が“ライバルのポスターはがし”を秘書に指示か「邪魔ね」「若い女性候補が目の敵に…」（器物損壊罪の疑いも）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">維新・岬麻紀氏が“ライバルのポスターはがし”を秘書に指示か「邪魔ね」「若い女性候補が目の敵に…」（器物損壊罪の疑いも）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -415,7 +418,7 @@
         
         <div class="source-desc">2024年10月の衆議院議員選挙に愛知5区から出馬している日本維新の会所属の岬麻紀氏が、公設第一秘書に銘じて他陣営のポスター剥がしを行っていたことがわかった。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -426,9 +429,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

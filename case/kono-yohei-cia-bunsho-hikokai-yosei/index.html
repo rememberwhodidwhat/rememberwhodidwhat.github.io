@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@ CIA東京支局が1996年3月26日に本部へ送った電報によると、河�
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.archives.gov/files/research/jfk/releases/2025/0318/104-10326-10050.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.archives.gov/files/research/jfk/releases/2025/0318/104-10326-10050.pdf" target="_blank" rel="noopener">EYES ONLY - FOR C/EA/J - OFFICIAL ACKNOWLEDGEMENT OF TOKYO STATION（CIA東京支局電報 1996年3月26日、NARA 104-10326-10050）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">EYES ONLY - FOR C/EA/J - OFFICIAL ACKNOWLEDGEMENT OF TOKYO STATION（CIA東京支局電報 1996年3月26日、NARA 104-10326-10050）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,7 +397,7 @@ CIA東京支局が1996年3月26日に本部へ送った電報によると、河�
         
         <div class="source-desc">CIA東京支局が本部に送った1996年3月26日付の電報。JFK暗殺記録審査委員会への説明用に、日本にCIA支局が存在することの公式確認に反対する理由を挙げ、CIAの自民党への資金提供について、当時の河野洋平外相・自民党総裁がモンデール駐日大使に関係文書を公開しないよう直接求めたと記している。2025年3月にJFK暗殺記録法に基づき公開された。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -405,9 +408,9 @@ CIA東京支局が1996年3月26日に本部へ送った電報によると、河�
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

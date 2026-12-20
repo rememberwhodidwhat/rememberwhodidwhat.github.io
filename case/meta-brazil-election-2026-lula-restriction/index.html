@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@ Metaは技術的な障害や不正対策によるものとして政治的偏向�
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.news4jax.com/news/world/2026/10/16/meta-denies-accusation-of-anti-lula-political-bias-in-brazil-after-electoral-court-ruling/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.news4jax.com/news/world/2026/10/16/meta-denies-accusation-of-anti-lula-political-bias-in-brazil-after-electoral-court-ruling/" target="_blank" rel="noopener">Meta denies accusation of anti-Lula political bias in Brazil after electoral court ruling<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Meta denies accusation of anti-Lula political bias in Brazil after electoral court ruling</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@ Metaは技術的な障害や不正対策によるものとして政治的偏向�
         
         <div class="source-desc">Tech giant Meta has denied accusations it has acted with political bias during Brazil’s presidential campaign.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.aljazeera.com/economy/2026/10/16/meta-employees-say-lulas-accounts-restricted-in-brazil-election-report" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.aljazeera.com/economy/2026/10/16/meta-employees-say-lulas-accounts-restricted-in-brazil-election-report" target="_blank" rel="noopener">Meta employees say Lula’s accounts restricted in Brazil election: Report<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Meta employees say Lula’s accounts restricted in Brazil election: Report</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@ Metaは技術的な障害や不正対策によるものとして政治的偏向�
         
         <div class="source-desc">The messages, reported by a Brazilian daily, say the platform recommended Bolsonaro’s profile and his WhatsApp channel.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

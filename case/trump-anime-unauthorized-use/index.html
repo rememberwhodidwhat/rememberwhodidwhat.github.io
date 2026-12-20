@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.bbc.com/japanese/articles/c2ly98x5y9po" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.bbc.com/japanese/articles/c2ly98x5y9po" target="_blank" rel="noopener">「ナルト」や「遊戯王」、「ポケモン」も……日本発のキャラクターをトランプ氏がSNS投稿に使用、反発高まる<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「ナルト」や「遊戯王」、「ポケモン」も……日本発のキャラクターをトランプ氏がSNS投稿に使用、反発高まる</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">アメリカのトランプ大統領やホワイトハウスが、日本の人気アニメや漫画のキャラクターを使用した動画や画像をソーシャルメディアに度々投稿している。このことに、日本では反発が高まっている。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://kotaku.com/trump-administration-social-media-pokemon-naruto-memes-japanese-government-response-2000722196" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kotaku.com/trump-administration-social-media-pokemon-naruto-memes-japanese-government-response-2000722196" target="_blank" rel="noopener">Japanese Officials Keep Lobbying Trump To Stop Posting Political Memes That Involve Franchises Like Mario, Pokémon, And Naruto<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Japanese Officials Keep Lobbying Trump To Stop Posting Political Memes That Involve Franchises Like Mario, Pokémon, And Naruto</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,12 +415,12 @@
         
         <div class="source-desc">The Japanese Ministry of Foreign Affairs is worried the memes are damaging the IP</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.ctvnews.ca/world/article/japan-petition-takes-aim-at-trump-manga-anime-posts/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.ctvnews.ca/world/article/japan-petition-takes-aim-at-trump-manga-anime-posts/" target="_blank" rel="noopener">Japan petition takes aim at Trump manga, anime posts<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Japan petition takes aim at Trump manga, anime posts</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -428,7 +431,7 @@
         
         <div class="source-desc">Almost 20,000 people have signed an online petition in Japan to protest against U.S. President Donald Trump and the White House using manga and anime characters in posts on social media.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

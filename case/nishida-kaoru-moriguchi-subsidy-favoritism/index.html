@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -395,10 +398,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.city.moriguchi.osaka.jp/material/files/group/71/tokubetuiinnkaityousahoukoku.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.city.moriguchi.osaka.jp/material/files/group/71/tokubetuiinnkaityousahoukoku.pdf" target="_blank" rel="noopener">社会教育関係団体補助金に関する事務調査特別委員会 委員長報告（守口市議会）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">社会教育関係団体補助金に関する事務調査特別委員会 委員長報告（守口市議会）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,12 +412,12 @@
         
         <div class="source-desc">守口市議会の社会教育関係団体補助金に関する事務調査特別委員会（地方自治法第100条の調査権付与）の委員長報告。補助金増額の経緯と予算編成過程の疑義について調査結果を報告し、瀬野市長の資質に重大な疑問を抱くと結論づけた。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sankei.com/article/20241223-SJQSBBKAUROUXIW4WBTSQG6FWM/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sankei.com/article/20241223-SJQSBBKAUROUXIW4WBTSQG6FWM/" target="_blank" rel="noopener">大阪・守口市長に辞職勧告、市長は続投意向　補助金交付で「不適切」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">大阪・守口市長に辞職勧告、市長は続投意向　補助金交付で「不適切」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -425,7 +428,7 @@
         
         <div class="source-desc">大阪府守口市の文化や芸術事業のために支出する「社会教育関係団体補助金」が議会への事前説明がないまま増額された問題をめぐり、同市議会は23日、瀬野憲一市長への辞職勧告決議案を賛成多数で可決した。決議に法的拘束力はない。瀬野氏は「真摯（しんし…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -436,9 +439,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

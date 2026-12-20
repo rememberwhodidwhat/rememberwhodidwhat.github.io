@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.yahoo.co.jp/articles/6a610770f4d5f43beed6ea7aa16e010913c2a3ed" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.yahoo.co.jp/articles/6a610770f4d5f43beed6ea7aa16e010913c2a3ed" target="_blank" rel="noopener">農水相に起用…小泉進次郎氏「コメ担当大臣という思い」　過去に「農政改革進まず」批判も<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">農水相に起用…小泉進次郎氏「コメ担当大臣という思い」　過去に「農政改革進まず」批判も</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,12 +398,12 @@
         
         <div class="source-desc">前任の江藤拓農水相が「コメを買ったことがない」などの発言で辞任したことを受け、石破首相は小泉進次郎氏を後任に起用。小泉氏は就任にあたり記者団に「コメ担当大臣だというような、そういった思いで集中して取り組んでいきたい」と述べた。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://diamond.jp/articles/-/365652" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://diamond.jp/articles/-/365652" target="_blank" rel="noopener">「コメ担当大臣」だけでいいのか？小泉進次郎氏が農政改革で本当に協力すべき人々とは<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「コメ担当大臣」だけでいいのか？小泉進次郎氏が農政改革で本当に協力すべき人々とは</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -411,7 +414,7 @@
         
         <div class="source-desc">農水相就任にあたり「コメ担当大臣」を自任した小泉進次郎氏に対し、コメ価格だけに焦点を当てた対応では農政全体の課題（漁業・林業を含む一次産業の構造問題）の解決にならないと指摘する記事。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

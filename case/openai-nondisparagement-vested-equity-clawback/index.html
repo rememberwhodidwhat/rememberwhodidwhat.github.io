@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -378,10 +381,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://gizmodo.com/openai-sam-altman-chatgpt-employee-dissent-ndas-1851496211" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://gizmodo.com/openai-sam-altman-chatgpt-employee-dissent-ndas-1851496211" target="_blank" rel="noopener">How OpenAI Used Equity to Silence Dissent<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">How OpenAI Used Equity to Silence Dissent</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -392,12 +395,12 @@
         
         <div class="source-desc">As former OpenAI employees speak out, leaked documents reveal that senior executives reportedly signed off on restrictive non-disparagement agreements.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.gigazine.net/gsc_news/en/20240523-openai-nondisparagement-obligations" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.gigazine.net/gsc_news/en/20240523-openai-nondisparagement-obligations" target="_blank" rel="noopener">OpenAI CEO Altman apologizes after internal documents reveal &#39;aggressive tactics&#39; used against departing employees<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">OpenAI CEO Altman apologizes after internal documents reveal &#39;aggressive tactics&#39; used against departing employees</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,7 +411,7 @@
         
         <div class="source-desc">by steamXO It was reported that OpenAI had asked former employees to sign a document requesting that they &#39;not criticize OpenAI,&#39; and that if they refused to sign, they would be forced to give up their existing shares. In response to this report, CEO Sam Altman and other executives apologized, and OpenAI has begun to improve the situation. OpenAI NDAs: Leaked documents reveal aggressive tactics toward former employees - Vox https://www.vox.com/future-perfect/351132/openai-vested-equity-nda-sam-altman-documents-employees  aestas_reduced.pdf (PDF file) https://s3.documentcloud.org/documents/24679729/aestas_reduced.pdf  On May 18, 2024, the foreign media Vox reported that the document that employees leaving OpenAI were required to sign contained a clause &#39;prohibiting slander against the company.&#39; The document obtained by Vox stated that &#39;if a departing employee refuses to sign this document or criticizes OpenAI in violation of the document, he or she will lose all vested interests acquired during his or her tenure.&#39; Daniel Kokotajuro, a former employee of OpenAI&amp;#39;s Super Alignment team, said in an Internet forum, &#39;To be clear, I&amp;#39;m not yet completely free to speak (confidentiality obligations remain) because I signed it when I joined the company, but I didn&amp;#39;t have any additional obligations when I left. I don&amp;#39;t know how much the shares I gave up were valued at, but I think it was at least about 85% of my family&amp;#39;s net worth. But we&amp;#39;re doing well, so please don&amp;#39;t worry.&#39; He further said, &#39;I wanted to maintain the ability to criticize the company in the future,&#39; revealing that he refused to sign the documents when he left.  In response to this report, CEO Altman said on X (formerly Twitter), &#39;We have never taken back anyone&amp;#39;s vested interests, and we will not do so if they do not sign a separation agreement or agree to a non-disparagement clause. Vested interests are vested interests and that&amp;#39;s it. Our previous separation documents had a clause about the possibility of revoking stock. We did not take anything back, but that should not have been stated in any document,&#39; and apologized after acknowledging the existence of the reported documents. Furthermore, he called on former employees who signed such documents to contact him. in regards to recent stuff about how openai handles equity: We have never clawed back anyone&amp;#39;s vested equity, nor will we do that if people do not sign a separation agreement (or don&amp;#39;t agree to a non-disparagement agreement). Vested equity is vested equity, full stop. there was… — Sam Altman (@sama) May 18, 2024  In a message to employees, OpenAI&amp;#39;s chief strategy officer (CSO) Jason Kwon said, &#39;The non-disparagement clause was added to the departure documents around 2019, but the team only found out about it about a month ago. It&amp;#39;s my fault that it took us so long to figure this out.&#39; However, Vox criticized Altman and Kwon&amp;#39;s apology for not doing enough to remedy the situation, and pointed out that Altman could not have been unaware of the situation. According to Vox, the resignation documents in question were signed by Kwon, CSO, and Diane Yun, OpenAI&amp;#39;s vice president of human resources. In addition, the incorporation document for the holding company that will manage OpenAI&amp;#39;s shares includes a statement that &#39;it gives the company the power to collect shares from former employees or block the sale of shares,&#39; and this incorporation document was signed by Altman on April 10, 2023. For this reason, Vox calls into question the claims by Altman and Kwon that they were unaware of the non-disparagement clause into doubt.  OpenAI then sent a statement to Vox saying, &#39;We are making important updates to our resignation process. We do not and will not take away any vested interests if you do not sign resignation papers. We are removing non-disparagement clauses from our general resignation documents and will release former employees from any existing obligations unless a non-disparagement clause is mutually agreed upon. We will convey this message to former employees. This matter does not reflect our values or the type of company we aspire to be.&#39; The statement also revealed that it has already contacted former employees. Vox said that OpenAI&amp;#39;s clarification of the specific measures was a big step forward from when CEO Altman and CSO Kwon apologized. However, they also argued that in order to fundamentally resolve the issue, management needs to acknowledge responsibility for the policy and promise not to repeat the same mistake again.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.alterna.co.jp/11858/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.alterna.co.jp/11858/" target="_blank" rel="noopener">速報）山本太郎参院議員、天皇直訴の内容は「原発問題、子どもの被ばく」 - オルタナ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">速報）山本太郎参院議員、天皇直訴の内容は「原発問題、子どもの被ばく」 - オルタナ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">山本太郎・参院議員が、31日午後に開かれた「秋の園遊会」で天皇陛下に手渡した手紙の内容は、「原発問題や子どもの</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ja.wikipedia.org/wiki/天皇直訴事件" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ja.wikipedia.org/wiki/天皇直訴事件" target="_blank" rel="noopener">天皇直訴事件<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">天皇直訴事件</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -407,12 +410,12 @@
           
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jimin.jp/news/statement/128495.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jimin.jp/news/statement/128495.html" target="_blank" rel="noopener">山本太郎参議院議員の園遊会での行為に関する見解 | 党声明 | ニュース<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">山本太郎参議院議員の園遊会での行為に関する見解 | 党声明 | ニュース</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -423,7 +426,7 @@
         
         <div class="source-desc">参議院自由民主党幹事長　脇  雅史１０月３１日(木)に開催された園遊会において、天皇陛下に手紙を手渡すという極めて非常識な行為を山本太郎参議院議員が行った。そのことについて、１１月８日(</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -389,10 +392,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://kokkai.ndl.go.jp/txt/119005262X00120160224/148" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kokkai.ndl.go.jp/txt/119005262X00120160224/148" target="_blank" rel="noopener">足立康史衆院議員の質疑（第190回国会 衆議院予算委員会公聴会 2016年2月24日）郷原信郎公述人に対して<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">足立康史衆院議員の質疑（第190回国会 衆議院予算委員会公聴会 2016年2月24日）郷原信郎公述人に対して</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -403,12 +406,12 @@
         
         <div class="source-desc">おおさか維新の会の足立康史衆院議員が予算委員会中央公聴会で、民主党推薦とみられる郷原信郎公述人に出席の理由を問いただし、府知事選出馬の打診を巡る報道を挙げて「専門家じゃないんです、政治家なんです」と述べた質疑（発言番号148〜157。一部の発言は会議録から削除）。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://nobuogohara.com/2016/02/26/%E7%9C%8B%E9%81%8E%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E9%87%8D%E5%A4%A7%E3%81%AA%E5%9B%BD%E4%BC%9A%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%97%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%82%B9%E5%95%8F/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://nobuogohara.com/2016/02/26/%E7%9C%8B%E9%81%8E%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E9%87%8D%E5%A4%A7%E3%81%AA%E5%9B%BD%E4%BC%9A%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%97%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%82%B9%E5%95%8F/" target="_blank" rel="noopener">看過できない重大な「国会のコンプライアンス問題」（郷原信郎が斬る 2016年2月26日）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">看過できない重大な「国会のコンプライアンス問題」（郷原信郎が斬る 2016年2月26日）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -419,12 +422,12 @@
         
         <div class="source-desc">２月２４日の衆院予算委員会中央公聴会で公述人として招かれた私に対して、おおさか維新の会の足立康史議員が「郷原さ…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkan-gendai.com/articles/view/news/176345" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkan-gendai.com/articles/view/news/176345" target="_blank" rel="noopener">公述人に暴言 おおさか維新・足立議員のデタラメ政治資金｜日刊ゲンダイDIGITAL<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">公述人に暴言 おおさか維新・足立議員のデタラメ政治資金｜日刊ゲンダイDIGITAL</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -435,7 +438,7 @@
         
         <div class="source-desc">言っていることもやっていることもデタラメだ。２月２４日の衆院予算委の公聴会で、公述人として出席した元検事の郷原信郎弁護士に対し、「専門家ではなく政治屋だ。予算委の場で売名行為をした」と暴言を浴びせ、民主、維新両党から微罰動議を提出された「おおさか維新の会」の足立康史衆院議員。騒…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -446,9 +449,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20240618220148/https://www.khb-tv.co.jp/news/15307561" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20240618220148/https://www.khb-tv.co.jp/news/15307561" target="_blank" rel="noopener">宮城維新の会の軽ワゴン車が横転する事故　電気設備に衝突し周辺で停電発生<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">宮城維新の会の軽ワゴン車が横転する事故　電気設備に衝突し周辺で停電発生</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,7 +396,7 @@
         
         <div class="source-desc">１６日午前仙台市若林区土樋で車の単独事故がありました。事故の影響で周辺の地域で停電が発生しています。 消防によりますと１６日午前１０時ごろ、若林区土樋で車が横転する単独事故があり、運転していた５０代の男性が市内の病院に搬送されました。会話は…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -404,9 +407,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

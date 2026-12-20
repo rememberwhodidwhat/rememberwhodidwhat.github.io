@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://lewissilkin.com/insights/2025/01/14/openai-faces-15-million-fine-as-the-italian-garante-strikes-again-102jtqc" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://lewissilkin.com/insights/2025/01/14/openai-faces-15-million-fine-as-the-italian-garante-strikes-again-102jtqc" target="_blank" rel="noopener">OpenAI faces €15 million fine as the Italian Garante strikes again<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">OpenAI faces €15 million fine as the Italian Garante strikes again</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">Summary&amp;nbsp; Once again, OpenAI finds itself under intense scrutiny from the Italian data protection authority, Garante Per La Protezione Dei...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.euronews.com/2024/12/20/italys-privacy-watchdog-fines-openai-15-million-after-probe-into-chatgpt-data-collection" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.euronews.com/2024/12/20/italys-privacy-watchdog-fines-openai-15-million-after-probe-into-chatgpt-data-collection" target="_blank" rel="noopener">Italy hands OpenAI €15 million fine after ChatGPT data privacy probe<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Italy hands OpenAI €15 million fine after ChatGPT data privacy probe</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">The Italian Data Protection Authority found OpenAI used personal data to train their AI without &#34;an adequate legal basis&#34; for doing so.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

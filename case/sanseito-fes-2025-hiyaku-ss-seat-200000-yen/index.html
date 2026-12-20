@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://sanseito.jp/2025_0517fes/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://sanseito.jp/2025_0517fes/" target="_blank" rel="noopener">参政党FES 2025飛躍<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">参政党FES 2025飛躍</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">2025年5月17日開催。参政党FES 2025飛躍</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://gendai.media/articles/-/155572" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://gendai.media/articles/-/155572" target="_blank" rel="noopener">まるでマルチ商法…参政党に「裏金疑惑」浮上<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">まるでマルチ商法…参政党に「裏金疑惑」浮上</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">タウンミーティングやフェスで年13億円稼ぎ出す参政党。身銭を切り、党に貢献する熱狂的な支持者はどう生み出されるのか。背景にあるのが感情に訴え、「真実」を共有し、仲間意識を高める手法だ。参政党の元公認候補・太田勝規氏は「マルチ商法に似ていると言われていた」と語る。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.yahoo.co.jp/expert/articles/17a697f5bdbf6a94932c3f7e3a65ae4f60d3b128" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.yahoo.co.jp/expert/articles/17a697f5bdbf6a94932c3f7e3a65ae4f60d3b128" target="_blank" rel="noopener">X（Twitter）に投稿した外部リンクから「見出し」消える　その狙いとは？（山口健太） - エキスパート<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">X（Twitter）に投稿した外部リンクから「見出し」消える　その狙いとは？（山口健太） - エキスパート</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">日本時間で10月5日の早朝から、X（Twitter）に投稿した外部リンクから「見出し」が消えているとの報告が相次ぎ、話題になっています。Xのユーザーに対する見え方が変わることで、Webサイトへの流入や</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://techcrunch.com/2023/10/05/x-cuts-headlines-from-link-previews-as-musk-wants-users-posting-directly-on-the-platform/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://techcrunch.com/2023/10/05/x-cuts-headlines-from-link-previews-as-musk-wants-users-posting-directly-on-the-platform/" target="_blank" rel="noopener">X cuts headlines from link previews as Musk wants users posting directly on the platform<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">X cuts headlines from link previews as Musk wants users posting directly on the platform</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,12 +413,12 @@
         
         <div class="source-desc">X, formerly Twitter, has started cutting headlines from link cards on the iOS app and on the web. This means you will see just an image with the domain</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nbcnewyork.com/news/national-international/x-removes-article-headlines-in-latest-platform-update-widening-a-rift-with-news-media/4743367/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nbcnewyork.com/news/national-international/x-removes-article-headlines-in-latest-platform-update-widening-a-rift-with-news-media/4743367/" target="_blank" rel="noopener">X removes article headlines in latest platform update, widening a rift with news media<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">X removes article headlines in latest platform update, widening a rift with news media</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -426,7 +429,7 @@
         
         <div class="source-desc">X, formerly known as Twitter, has stopped showing headlines on articles shared on the platform, causing more strain in the world of news media.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

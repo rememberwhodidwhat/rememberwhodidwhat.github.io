@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -378,10 +381,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.cnbc.com/2026/10/14/openai-sued-by-8-states-over-chatgpt-safety-concerns-.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.cnbc.com/2026/10/14/openai-sued-by-8-states-over-chatgpt-safety-concerns-.html" target="_blank" rel="noopener">OpenAI sued by 8 states over ChatGPT safety concerns<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">OpenAI sued by 8 states over ChatGPT safety concerns</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -392,12 +395,12 @@
         
         <div class="source-desc">OpenAI is facing mounting scrutiny over its safety and security practices, including around how the company is working to protect children.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.wafb.com/2026/10/15/states-sue-ai-giant-openai-saying-chatgpt-is-hurting-children-deceiving-adults/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.wafb.com/2026/10/15/states-sue-ai-giant-openai-saying-chatgpt-is-hurting-children-deceiving-adults/" target="_blank" rel="noopener">States sue OpenAI, saying ChatGPT is hurting children and deceiving adults<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">States sue OpenAI, saying ChatGPT is hurting children and deceiving adults</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,7 +411,7 @@
         
         <div class="source-desc">t least eight states are suing artificial intelligence giant OpenAI, saying the company’s popular chatbot model violated state consumer protection laws by hurting children and deceiving adults.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

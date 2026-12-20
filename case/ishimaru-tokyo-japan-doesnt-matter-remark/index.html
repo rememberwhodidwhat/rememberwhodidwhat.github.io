@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.yahoo.co.jp/articles/9b2871d9e730ac30e44f9e84a32623f108f121c0" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.yahoo.co.jp/articles/9b2871d9e730ac30e44f9e84a32623f108f121c0" target="_blank" rel="noopener">「東京がどうなろうと困らない」石丸伸二氏　生配信で語った“本音”に「都知事選はいったい何だったのか」と疑問の声…一部で擁護の意見も（女性自身）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「東京がどうなろうと困らない」石丸伸二氏　生配信で語った“本音”に「都知事選はいったい何だったのか」と疑問の声…一部で擁護の意見も（女性自身）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,7 +398,7 @@
         
         <div class="source-desc">5月31日、ABEMAの恋愛リアリティ番組「恋愛病院」に出演していた前安芸高田市長の石丸伸二氏（43）が、自身のYouTubeチャンネルの生配信で暴露した“本音”が波紋を広げている。【写真あり】小池</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

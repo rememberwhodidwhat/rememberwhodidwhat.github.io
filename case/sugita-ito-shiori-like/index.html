@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -389,10 +392,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ja.wikipedia.org/wiki/Twitter%E4%B8%AD%E5%82%B7%E6%8A%95%E7%A8%BF%E3%80%8C%E3%81%84%E3%81%84%E3%81%AD%E3%80%8D%E8%A8%B4%E8%A8%9F" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ja.wikipedia.org/wiki/Twitter%E4%B8%AD%E5%82%B7%E6%8A%95%E7%A8%BF%E3%80%8C%E3%81%84%E3%81%84%E3%81%AD%E3%80%8D%E8%A8%B4%E8%A8%9F" target="_blank" rel="noopener">Twitter中傷投稿「いいね」訴訟<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Twitter中傷投稿「いいね」訴訟</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -401,12 +404,12 @@
           
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20240209225130/https://www.tokyo-np.co.jp/article/308408" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20240209225130/https://www.tokyo-np.co.jp/article/308408" target="_blank" rel="noopener">杉田水脈氏が最高裁でも敗訴　伊藤詩織さんを中傷するSNS投稿に「いいね」は違法　55万円の賠償確定：東京新聞 TOKYO Web<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">杉田水脈氏が最高裁でも敗訴　伊藤詩織さんを中傷するSNS投稿に「いいね」は違法　55万円の賠償確定：東京新聞 TOKYO Web</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -417,7 +420,7 @@
         
         <div class="source-desc">性暴力被害を公表したジャーナリスト伊藤詩織さん（34）が、自身を中傷するツイッター（現X）の投稿に「いいね」を押され名誉感情を傷つけら...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -392,10 +395,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://kumanichi.com/articles/2017372" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kumanichi.com/articles/2017372" target="_blank" rel="noopener">暴力団に情報漏らした疑い　神奈川県警警部補を停職（共同通信）｜熊本日日新聞社<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">暴力団に情報漏らした疑い　神奈川県警警部補を停職（共同通信）｜熊本日日新聞社</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -406,12 +409,12 @@
         
         <div class="source-desc">神奈川県警は２４日、暴力団組員に薬物事件に関する捜査情報を漏らしたとして、地方公務員法違反の疑いで、川崎署に所属する男性警部補（５２）を書類送検し、停職６カ月の懲戒処分とした。容疑を認め、「捜査情報を教えることで、暴力団との立場の優位性を</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kanaloco.jp/news/social/case/article-1291766.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kanaloco.jp/news/social/case/article-1291766.html" target="_blank" rel="noopener">暴力団組員に捜査情報漏えいか 川崎署員を書類送検「優位性保ちたかった」 | カナロコ by 神奈川新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">暴力団組員に捜査情報漏えいか 川崎署員を書類送検「優位性保ちたかった」 | カナロコ by 神奈川新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -422,7 +425,7 @@
         
         <div class="source-desc">暴力団組員に捜査情報を漏らしたとして、県警は２４日、地方公務員法（守秘義務）違反の疑いで、川崎署の男性警部補（５２）を書類送検した。監察官室によると、容疑を認め「捜査情報を教えることによって、暴力団に対して立場の優位性を保ちたかった」とい…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20240615223252/https://www.tokyo-np.co.jp/article/333854" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20240615223252/https://www.tokyo-np.co.jp/article/333854" target="_blank" rel="noopener">「7つのゼロ」小池百合子都政8年で達成したのは何？　一つ一つ状況をチェックすると〈検証小池都政〉：東京新聞 TOKYO Web<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「7つのゼロ」小池百合子都政8年で達成したのは何？　一つ一つ状況をチェックすると〈検証小池都政〉：東京新聞 TOKYO Web</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">20日告示の東京都知事選に向け、3選出馬を表明した小池百合子知事が2016年の初当選時に掲げた公約「7つのゼロ」が注目を浴びている。出...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.businessinsider.jp/article/214573/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.businessinsider.jp/article/214573/" target="_blank" rel="noopener">【検証】小池都知事、4年前の公約「7つのゼロ」いくつ達成できた？（都知事選）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">【検証】小池都知事、4年前の公約「7つのゼロ」いくつ達成できた？（都知事選）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">小池百合子都知事が、7月の都知事選で再選を目指すと表明しました。小池氏が4年前に掲げた公約「7つのゼロ」がいくつ達成できたのか検証します。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

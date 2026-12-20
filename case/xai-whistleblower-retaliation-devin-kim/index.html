@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -394,10 +397,10 @@ Kimは2026年6月、この解雇が内部告発への報復であるとしてxAI
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://techcrunch.com/2026/06/10/xai-fired-an-engineer-who-raised-alarms-about-grok-safety-new-lawsuit-claims/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://techcrunch.com/2026/06/10/xai-fired-an-engineer-who-raised-alarms-about-grok-safety-new-lawsuit-claims/" target="_blank" rel="noopener">xAI fired an engineer who raised alarms about Grok safety, new lawsuit claims<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">xAI fired an engineer who raised alarms about Grok safety, new lawsuit claims</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,12 +411,12 @@ Kimは2026年6月、この解雇が内部告発への報復であるとしてxAI
         
         <div class="source-desc">A former xAI engineer is suing the company and SpaceX, alleging he was fired for raising AI safety concerns about Grok days before SpaceX&#39;s historic IPO.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://sanfordheisler.com/press-releases/sanford-heisler-sharp-mcknight-files-lawsuit-against-xai-and-spacex-on-behalf-of-former-xai-engineer-fired-for-raising-ai-safety-concerns/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://sanfordheisler.com/press-releases/sanford-heisler-sharp-mcknight-files-lawsuit-against-xai-and-spacex-on-behalf-of-former-xai-engineer-fired-for-raising-ai-safety-concerns/" target="_blank" rel="noopener">Ex-xAI Engineer Sues xAI, SpaceX Over AI Safety Firing<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Ex-xAI Engineer Sues xAI, SpaceX Over AI Safety Firing</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -424,7 +427,7 @@ Kimは2026年6月、この解雇が内部告発への報復であるとしてxAI
         
         <div class="source-desc">Whistleblower Devin Kim filed suit alleging xAI and SpaceX fired him in retaliation for repeatedly raising AI safety concerns about Grok with company leaders.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

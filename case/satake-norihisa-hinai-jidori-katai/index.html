@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -386,10 +389,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.okinawatimes.co.jp/articles/-/1016713" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.okinawatimes.co.jp/articles/-/1016713" target="_blank" rel="noopener">「比内地鶏は硬い」発言を釈明　秋田知事「新品種育成を提案」 | 沖縄タイムス＋プラス<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「比内地鶏は硬い」発言を釈明　秋田知事「新品種育成を提案」 | 沖縄タイムス＋プラス</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -400,12 +403,12 @@
         
         <div class="source-desc">秋田県の佐竹敬久知事は３１日、県のブランド鶏「比内地鶏」を「硬い。値段は（一般鶏の）３倍だが、３倍うまいかは分からない」などと指摘した自らの発言について「言い方やタイミングが悪かった」と釈明した。県庁で記者団の取材に答えた。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://president.jp/articles/-/75643" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://president.jp/articles/-/75643" target="_blank" rel="noopener">｢四国の料理は貧乏くさい｣秋田県･佐竹敬久知事のトンデモ発言から見える地方政治の根本課題 問題発言を批判されても｢謝らない｣ワケ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">｢四国の料理は貧乏くさい｣秋田県･佐竹敬久知事のトンデモ発言から見える地方政治の根本課題 問題発言を批判されても｢謝らない｣ワケ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -416,7 +419,7 @@
         
         <div class="source-desc">秋田県の佐竹敬久知事が四国地方の料理について「貧乏くさい」などと述べ、批判を集めている。神戸学院大学の鈴木洋仁准教授は「佐竹知事は、これまでにも耳を疑うような失言が多く、言葉をなりわいとする政治家として不適格なのではないかと疑わせる。一方、問題発言や不祥事が発生したときにしか話題にならない地方政治の現状には課題がある」という――。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

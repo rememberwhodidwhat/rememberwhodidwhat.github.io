@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -389,10 +392,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1853" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1853" target="_blank" rel="noopener">空飛ぶクルマの商用飛行は絶望的。吉村知事が「自転車のようにグルグル回る」とアピールしたのは2か月前だが…<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">空飛ぶクルマの商用飛行は絶望的。吉村知事が「自転車のようにグルグル回る」とアピールしたのは2か月前だが…</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -403,12 +406,12 @@
         
         <div class="source-desc">「万博時は、自転車のように空飛ぶクルマがグルグル回る」 と、2023年8月6日開催の関西コレクション登壇時に発言していた吉村知事。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1929" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1929" target="_blank" rel="noopener">空飛ぶクルマは万博で移動手段として人が乗れると吉村知事が発言。量産体制は前提ではないと横山市長は発言していたのに…<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">空飛ぶクルマは万博で移動手段として人が乗れると吉村知事が発言。量産体制は前提ではないと横山市長は発言していたのに…</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -419,12 +422,12 @@
         
         <div class="source-desc">[10月13日、横山大阪市長は「元々万博で目指しているのは**二地点間運航** 。万博時点で量産体制が実現されてることを前提とした、この間協議を進めていたわけではないという認識（つまりグルグル回るわけではない）」と発言](https://ishinpedia.com/archives/1853)して</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.pref.osaka.lg.jp/energy/evtol/proposal2022_3.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.pref.osaka.lg.jp/energy/evtol/proposal2022_3.html" target="_blank" rel="noopener">令和4年度「空飛ぶクルマ映像コンテンツ制作業務」に係る企画提案公募について<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">令和4年度「空飛ぶクルマ映像コンテンツ制作業務」に係る企画提案公募について</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -433,7 +436,7 @@
           
         </div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -444,9 +447,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

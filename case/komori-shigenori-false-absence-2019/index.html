@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://s-ishin.jp/news_all/news/471/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://s-ishin.jp/news_all/news/471/" target="_blank" rel="noopener">所属議員の処分に関するお詫びとご報告 | 日本維新の会 埼玉県総支部<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">所属議員の処分に関するお詫びとご報告 | 日本維新の会 埼玉県総支部</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,7 +399,7 @@
         
         <div class="source-desc">【所属議員の処分に関するお詫びとご報告】●処分のご報告この度令和元年10月1日付で、埼玉維新の会所属であった草加市議会議員の小森重紀氏に対して、「埼玉維新の会　党紀規則」に基づき「除名」及び「公職の辞任勧告」の処分を行ったことをご報告致します。また、処分の執行に際して同規則に基づき小森氏には、9月30日まで不服申し立てが可能な旨を通知しておりましたが、申し立てが無かったことを併せてご報告致します。 ●処分理由小森氏が7月10日と7月18日に行わ</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -407,9 +410,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

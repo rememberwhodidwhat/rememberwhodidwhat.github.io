@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://kumanichi.com/articles/2047590" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://kumanichi.com/articles/2047590" target="_blank" rel="noopener">高市首相、靖国神社に真榊奉納　秋季例大祭、城内氏参拝（共同通信）｜熊本日日新聞社<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">高市首相、靖国神社に真榊奉納　秋季例大祭、城内氏参拝（共同通信）｜熊本日日新聞社</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">高市早苗首相は１７日、東京・九段北の靖国神社で始まった秋季例大祭に合わせ「内閣総理大臣　高市早苗」名で「真榊」と呼ばれる供物を奉納した。首相周辺によると、１９日までの期間中の参拝は見送る方向だ。中国や韓国との間で外交問題化するのを避ける狙</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.web.nhk/newsweb/na/nd-20261017de60815" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.web.nhk/newsweb/na/nd-20261017de60815" target="_blank" rel="noopener">靖国神社秋の例大祭 高市首相が「真榊」 城内成長戦略相ら参拝<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">靖国神社秋の例大祭 高市首相が「真榊」 城内成長戦略相ら参拝</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -417,7 +420,7 @@
 
 東</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

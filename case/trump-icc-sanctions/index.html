@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.hrw.org/ja/news/2025/02/07/us-trump-authorizes-international-criminal-court-sanctions" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.hrw.org/ja/news/2025/02/07/us-trump-authorizes-international-criminal-court-sanctions" target="_blank" rel="noopener">米国：トランプ大統領、国際刑事裁判所（ICC）制裁を承認<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">米国：トランプ大統領、国際刑事裁判所（ICC）制裁を承認</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,12 +398,12 @@
         
         <div class="source-desc">国際刑事裁判所（ICC）に対する米国政府の制裁は、最悪の犯罪に対する国際的なアカウンタビリティ（真相究明と説明責任）の追及を損ない、世界中の被害者が法の下の正義を得る機会を奪うことになる。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.pbs.org/newshour/world/trump-orders-sanctions-on-international-criminal-court-for-investigating-israel" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.pbs.org/newshour/world/trump-orders-sanctions-on-international-criminal-court-for-investigating-israel" target="_blank" rel="noopener">Trump orders sanctions on International Criminal Court for investigating Israel<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Trump orders sanctions on International Criminal Court for investigating Israel</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -411,12 +414,12 @@
         
         <div class="source-desc">The order says the U.S. will impose “tangible and significant consequences” on those responsible for the ICC&#39;s “transgressions.” Actions may include blocking property and assets and not allowing ICC officials, employees and relatives to enter the United States</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.hrw.org/news/2025/02/07/us-trump-authorizes-international-criminal-court-sanctions" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.hrw.org/news/2025/02/07/us-trump-authorizes-international-criminal-court-sanctions" target="_blank" rel="noopener">US: Trump Authorizes International Criminal Court Sanctions<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">US: Trump Authorizes International Criminal Court Sanctions</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -427,7 +430,7 @@
         
         <div class="source-desc">US government sanctions targeting the International Criminal Court (ICC) would undermine international accountability for the worst crimes and deprive victims around the globe of justice.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

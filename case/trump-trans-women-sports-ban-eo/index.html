@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://mainichi.jp/articles/20250206/k00/00m/030/048000c" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://mainichi.jp/articles/20250206/k00/00m/030/048000c" target="_blank" rel="noopener">トランプ氏、トランス女性の学生スポーツ参加を禁止　ビザも規制<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">トランプ氏、トランス女性の学生スポーツ参加を禁止　ビザも規制</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">トランプ米大統領は5日、出生時の性別は男性だが、女性だと自認するトランスジェンダーが女性の学生スポーツ競技に参加するのを禁止する大統領令に署名した。多様性を尊重すべきだとの意見がある一方で、体格や筋力の差を問題視する声もあり、トランプ氏は署名式典で「今回の大統領令で、女性スポーツを巡る戦争は終わっ</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://fairs-fair.org/news/lgbtqnews2025" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://fairs-fair.org/news/lgbtqnews2025" target="_blank" rel="noopener">2025年「LGBTQニュース」まとめ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">2025年「LGBTQニュース」まとめ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">一般社団法人fairによる2025年の性的マイノリティ関連ニュース（法制度・政治中心）の月別まとめ。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

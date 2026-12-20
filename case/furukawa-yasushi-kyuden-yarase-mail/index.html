@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.alterna.co.jp/6531/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.alterna.co.jp/6531/" target="_blank" rel="noopener">古川知事「やらせメール」の責任否定 - オルタナ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">古川知事「やらせメール」の責任否定 - オルタナ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">佐賀県の古川康知事は２４日の定例記者会見で、九州電力幹部と面談した際の発言が「やらせメール」を誘発させたとされ</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.j-cast.com/2011/10/13109922.html?p=all" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.j-cast.com/2011/10/13109922.html?p=all" target="_blank" rel="noopener">「やらせメール」知事要請あったのか　第3者委「ある」に九電が徹底抗戦<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「やらせメール」知事要請あったのか　第3者委「ある」に九電が徹底抗戦</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,7 +416,7 @@
         
         <div class="source-desc">九州電力による「やらせメール」に古川康・佐賀県知事からの要請はあったのか――「あった」とする第3者委員会と、「なかった」とする九電との見解の対立が、最終局面になっても続いている。九電は2011年10月14日にも、九電設置の第3者委が9月末に九電へ出した報告書をもとに、経済産業省へ最終報告書を提出する予定だ。肝心の知事要請をめぐっては、九電は同委の「要請はあった」との見解を否定する方向という。委員長</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kanaloco.jp/news/government/electiondata/article-1244833.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kanaloco.jp/news/government/electiondata/article-1244833.html" target="_blank" rel="noopener">参政党の先沖氏、自閉症巡り根拠欠く発言 専門家は批判「差別意識が根底」 衆議院選挙２０２６ | カナロコ by 神奈川新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">参政党の先沖氏、自閉症巡り根拠欠く発言 専門家は批判「差別意識が根底」 衆議院選挙２０２６ | カナロコ by 神奈川新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,12 +398,12 @@
         
         <div class="source-desc">衆院選に神奈川１４区から出馬している参政党新人の先沖仁志氏（４９）が公示日の１月２７日、相模原市緑区で行った第一声で「（子どもの）自閉症の原因はお母さんが長く接しているかが関わっているという研究結果がある」と述べ、自閉症の原因が母親の育て…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://x.com/h_sakioki/status/2018507863510159682" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://x.com/h_sakioki/status/2018507863510159682" target="_blank" rel="noopener">Post by @h_sakioki on X<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Post by @h_sakioki on X</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -411,7 +414,7 @@
         
         <div class="source-desc">この度は、私の根拠のない発言で不快な思いやご迷惑、ご心配をおかけしましたことを深くお詫び申し上げます。 また選挙期間中という大切なときに、有権者の皆様に誤解を与えてしまいましたこと重ねてお詫び申し上げます。 今後は自身の発言に細心の注意を払い、2度とこのようなことがないよう改善、</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -422,9 +425,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

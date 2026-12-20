@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -390,10 +393,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik17/2018-01-20/2018012001_02_1.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik17/2018-01-20/2018012001_02_1.html" target="_blank" rel="noopener">官房機密費　一部開示命じる/最高裁　“つかみ金”の実態に風穴| 「しんぶん赤旗」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">官房機密費　一部開示命じる/最高裁　“つかみ金”の実態に風穴| 「しんぶん赤旗」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -404,12 +407,12 @@
         
         <div class="source-desc">大阪の市民団体「政治資金オンブズマン」が内閣官房機密費（報償費）の支出について情報公開を求めた裁判で、最高裁第２小法廷（山本庸幸裁判長）は１９日、一部文書の開示を認め、国の不開示処分を取り消しました。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://gendai.media/articles/-/55986" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://gendai.media/articles/-/55986" target="_blank" rel="noopener">官房機密費「支出先文書は5年で廃棄」「9割が領収書不要」の実態<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">官房機密費「支出先文書は5年で廃棄」「9割が領収書不要」の実態</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -420,12 +423,12 @@
         
         <div class="source-desc">2018年1月19日、最高裁は、内閣官房機密費（以下、「機密費」）の支出に関する行政文書の一部の公開を命じる判決を出した。それまで総額（2018年度予算では約12億円）しかわからなかった機密費のごく一端が、情報公開されることになった。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkan-gendai.com/articles/view/news/223132" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkan-gendai.com/articles/view/news/223132" target="_blank" rel="noopener">最高裁判決を無視 安倍政権は「官房機密費文書」開示せず｜日刊ゲンダイDIGITAL<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">最高裁判決を無視 安倍政権は「官房機密費文書」開示せず｜日刊ゲンダイDIGITAL</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -436,7 +439,7 @@
         
         <div class="source-desc">近代立憲主義の根幹をなす「三権分立」さえも、安倍政権は知らぬ存ぜぬだ。最高裁第２小法廷で１月１９日、内閣官房報償費（官房機密費）の関連文書の一部開示を命じる初の判決が出てから３週間余り。長い間、ブラックボックスだった領収書のいらない「掴みガネ」の扉を開ける端緒になるかも――と注…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -447,9 +450,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

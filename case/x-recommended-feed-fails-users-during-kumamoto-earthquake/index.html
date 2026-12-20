@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.itmedia.co.jp/news/article/2607/28/2000000249/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.itmedia.co.jp/news/article/2607/28/2000000249/" target="_blank" rel="noopener">「Xが情報収集に役立たない……」熊本地震で不満の声続出　「Twitterを返して」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「Xが情報収集に役立たない……」熊本地震で不満の声続出　「Twitterを返して」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">令和8年熊本地震でXの「おすすめ」欄が情報収集に役立たないとの不満が続出。X社日本法人代表は「フォロー中」タイムラインの利用を呼び掛けた。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.j-cast.com/2026/08/03516813.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.j-cast.com/2026/08/03516813.html" target="_blank" rel="noopener">「Twitterを返して」熊本地震の重要情報が埋もれるXがダメすぎ　デマ止まらずインプレゾンビが拡散する始末<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「Twitterを返して」熊本地震の重要情報が埋もれるXがダメすぎ　デマ止まらずインプレゾンビが拡散する始末</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">2026年7月28日、最大震度7を観測した令和8年熊本地震。被災地の様子を追おうとX（旧Twitter）を開いた人々の口から漏れたのは、「Twitterを返して」という嘆きだった。東日本大震災のときには、ライフラインが寸断されるなか、安否や交通・電力の情報、行政の発信、被災地の生の声がTwitter上を駆けめぐり、防災インフラの一部として働いていたのに......という嘆きである。東日本大震災のと</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ameblo.jp/shibatatakumi/entry-12823461310.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ameblo.jp/shibatatakumi/entry-12823461310.html" target="_blank" rel="noopener">柴田巧『呉松福一氏に反論す』<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">柴田巧『呉松福一氏に反論す』</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,12 +398,12 @@
         
         <div class="source-desc">呉松福一射水市議のブログに私並びに維新の会について記述がありました。あまりにも正しくないので、反論します。 　まず、呉松氏は「10月4日に離党した」と述べて…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://pcfukukazu1.exblog.jp/38595834" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://pcfukukazu1.exblog.jp/38595834" target="_blank" rel="noopener">私の富山維新の会の除名無効確認等の請求事案の富山地裁判決です。 | 呉松福一の日記Ⅱ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">私の富山維新の会の除名無効確認等の請求事案の富山地裁判決です。 | 呉松福一の日記Ⅱ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -411,7 +414,7 @@
         
         <div class="source-desc">●２０２６年４月２７日（月）午後１時１０分頃、富山地裁の裁判官から私に言われました。これで私が２０2４年７月１８日に訴えました判決が出た事になりました。１...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

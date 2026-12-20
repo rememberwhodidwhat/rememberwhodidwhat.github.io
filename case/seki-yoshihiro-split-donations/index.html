@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -387,10 +390,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/articles/-/94326" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/articles/-/94326" target="_blank" rel="noopener">関文科相が脱法スキームで400万円を受け取っていた〈「政治とカネ」疑惑が止まらない〉 | 文春オンライン<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">関文科相が脱法スキームで400万円を受け取っていた〈「政治とカネ」疑惑が止まらない〉 | 文春オンライン</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -401,12 +404,12 @@
         
         <div class="source-desc">関芳弘文科相（61）が大阪市内の個人事業主から2年間で総額400万円に及ぶ企業献金を受け取っていたことが「週刊文春」の取材で分かった。政治資金規正法が規制する上限額を逃れるための脱法的な個人献金の疑…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/denshiban/articles/b15406" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/denshiban/articles/b15406" target="_blank" rel="noopener">【またまた新疑惑が発覚】関文科相が受け取った400万円“脱法マネー”《政治資金規正法違反の疑い》<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">【またまた新疑惑が発覚】関文科相が受け取った400万円“脱法マネー”《政治資金規正法違反の疑い》</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -417,7 +420,7 @@
         
         <div class="source-desc">「また襟を正しまして、業務に邁進して、頑張ってつとめてまいりたい」 　12月3日の国会で野党議員から辞任を求められると、やや疲れ気味の面持ちで答えた関芳弘文科大臣（61）。だが、政治資金収支報告書を…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

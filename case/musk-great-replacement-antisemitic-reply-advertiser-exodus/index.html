@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.mynavi.jp/techplus/article/20231120-2823024/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.mynavi.jp/techplus/article/20231120-2823024/" target="_blank" rel="noopener">マスク氏の反ユダヤ的な投稿を受けてAppleやIBM、DisneyなどがXへの広告停止<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">マスク氏の反ユダヤ的な投稿を受けてAppleやIBM、DisneyなどがXへの広告停止</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">X(旧Twitter)から広告を撤退する動きが続いている。IBMに続き、Apple、Disneyなども広告を停止した。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://krdo.com/money/cnn-business-consumer/2023/11/29/elon-musk-apologizes-for-antisemitic-tweet-but-tells-advertisers-go-fk-yourself/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://krdo.com/money/cnn-business-consumer/2023/11/29/elon-musk-apologizes-for-antisemitic-tweet-but-tells-advertisers-go-fk-yourself/" target="_blank" rel="noopener">Elon Musk apologizes for antisemitic tweet but tells advertisers ‘go f**k yourself’<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Elon Musk apologizes for antisemitic tweet but tells advertisers ‘go f**k yourself’</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -414,7 +417,7 @@
         
         <div class="source-desc">CNN By Nicole Goodkind, CNN New York (CNN) — Elon Musk, in his first interview with mainstream media since his antisemitic post on X earlier this</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

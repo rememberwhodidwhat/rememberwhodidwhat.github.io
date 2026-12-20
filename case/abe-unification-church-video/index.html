@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik21/2021-09-18/2021091815_01_0.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik21/2021-09-18/2021091815_01_0.html" target="_blank" rel="noopener">旧統一協会系集会にメッセージ/安倍前首相「総裁に敬意」/宣伝利用で霊感商法被害拡大の恐れ| 「しんぶん赤旗」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">旧統一協会系集会にメッセージ/安倍前首相「総裁に敬意」/宣伝利用で霊感商法被害拡大の恐れ| 「しんぶん赤旗」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">霊感商法や集団結婚などの被害が長く社会問題になっている旧統一協会（世界平和統一家庭連合に改称）に関連する団体が開いた大規模集会に安倍晋三前首相がビデオメッセージを贈り、「敬意を表します」などと演説して</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jiji.com/jc/article?k=2025112500847&amp;g=soc" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jiji.com/jc/article?k=2025112500847&amp;g=soc" target="_blank" rel="noopener">安倍氏メッセージ「絶望と危機感」　教団と長年関係と認識―山上被告本人質問・奈良地裁：時事ドットコム<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">安倍氏メッセージ「絶望と危機感」　教団と長年関係と認識―山上被告本人質問・奈良地裁：時事ドットコム</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">奈良市で２０２２年、安倍晋三元首相を手製銃で殺害したとして、殺人などの罪に問われた山上徹也被告（４５）の裁判員裁判の第１１回公判が２５日、奈良地裁（田中伸一裁判長）であり、前回に続き被告人質問が行われた。安倍氏と世界平和統一家庭連合（旧統一教会）との関係について、被告は「０６年から（関係があると）思っていた」とした上で、安倍氏が２１年に教団関連団体にビデオメッセージを送ったことについて「絶望と危機感を感じた」と述べた。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -421,9 +424,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/cardgame2/">カードゲーム第二弾</a></div>
-      </div>
+      <a class="source-card" href="../../column/cardgame2/">
+        <div class="source-title">カードゲーム第二弾</div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -391,10 +394,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp-osaka.jp/osaka_now/6472" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp-osaka.jp/osaka_now/6472" target="_blank" rel="noopener">政活費不正支出の堺市議辞職良識ある市民の勝利共産党堺地区が声明／日本共産党大阪府委員会<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">政活費不正支出の堺市議辞職良識ある市民の勝利共産党堺地区が声明／日本共産党大阪府委員会</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -403,12 +406,12 @@
           
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXMZO29623730Q8A420C1AC1000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXMZO29623730Q8A420C1AC1000/" target="_blank" rel="noopener">小林元堺市議が政活費返還　大阪地裁、訴訟が終結 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">小林元堺市議が政活費返還　大阪地裁、訴訟が終結 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -419,12 +422,12 @@
         
         <div class="source-desc">配布していない政策ビラの印刷代金を政務活動費に計上し、不正受給したとして、堺市が小林由佳元市議に約634万円の返還を求めた訴訟は20日までに、大阪地裁で開かれた非公開協議で小林氏側が全額返還し、終結した。堺市によると、小林氏はこれまで全面的に争っていたが、市の請求を認め、遅延損害金を合わせ計約7</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.city.sakai.lg.jp/shigikai/kekka/kaketsu.files/27_4giinnteisyutugiann33.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.city.sakai.lg.jp/shigikai/kekka/kaketsu.files/27_4giinnteisyutugiann33.pdf" target="_blank" rel="noopener">小林由佳議員の政務活動費等支出に関する刑事告訴を求める決議（堺市議会 議員提出議案第33号）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">小林由佳議員の政務活動費等支出に関する刑事告訴を求める決議（堺市議会 議員提出議案第33号）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -435,12 +438,12 @@
         
         <div class="source-desc">堺市議会が2015年12月17日付で、小林由佳議員の政務活動費支出問題の全容解明のため、堺市長に刑事告訴を求めた決議。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.city.sakai.lg.jp/shigikai/kekka/kaketsu.files/27_4giinnteisyutugiann34.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.city.sakai.lg.jp/shigikai/kekka/kaketsu.files/27_4giinnteisyutugiann34.pdf" target="_blank" rel="noopener">小林由佳議員及び黒瀬大議員による政務活動費等の支出に関する調査（堺市議会 議員提出議案第34号）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">小林由佳議員及び黒瀬大議員による政務活動費等の支出に関する調査（堺市議会 議員提出議案第34号）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -451,7 +454,7 @@
         
         <div class="source-desc">堺市議会が地方自治法第100条に基づき、小林由佳議員及び黒瀬大議員による政務活動費等の支出に関する調査特別委員会を設置した議案。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -462,9 +465,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -378,10 +381,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.daily.co.jp/gossip/2021/01/13/0014003391.shtml" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.daily.co.jp/gossip/2021/01/13/0014003391.shtml" target="_blank" rel="noopener">菅首相　入国制限方針転換「東京五輪を意識して判断遅れた、はない」　水際対策甘さ問う声に/デイリースポーツ online<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">菅首相　入国制限方針転換「東京五輪を意識して判断遅れた、はない」　水際対策甘さ問う声に/デイリースポーツ online</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -392,12 +395,12 @@
         
         <div class="source-desc">菅義偉首相は１３日、新型コロナウイルス特別措置法に基づく緊急事態宣言の対象地域に大阪、兵庫、京都の関西３府県と、愛知、岐阜の東海２県、栃木、福岡の計７府県を追加した。宣言後、会見を開き、中国や韓国など１１カ国・地域との間で例外として認めてい...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.newsweekjapan.jp/articles/-/41890" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.newsweekjapan.jp/articles/-/41890" target="_blank" rel="noopener">コロナ変異種流入で外国人の新規入国28日から停止　菅首相｢先手の対応｣を強調 | ニューズウィーク日本版 オフィシャルサイト<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">コロナ変異種流入で外国人の新規入国28日から停止　菅首相｢先手の対応｣を強調 | ニューズウィーク日本版 オフィシャルサイト</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,7 +411,7 @@
         
         <div class="source-desc">政府は28日、新型コロナウイルス変異種の流入を防ぐため、条件付きで認めていた外国人の新規入国を一時停止した。菅義偉首相は同日午前、官邸で記者団に対し、「先手先手で対応するため、入国停止を発表した」と述</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

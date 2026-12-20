@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1839" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1839" target="_blank" rel="noopener">維新の埼玉県議が「居住実態3ケ月以上」が認められず当選無効決定<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">維新の埼玉県議が「居住実態3ケ月以上」が認められず当選無効決定</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">毎日新聞2023年7月13日の記事によれば、埼玉県選挙管理委員会は13日、4月9日に投開票された県議選南1区（草加市、定数3）で初当選した日本維新の会の中村美香氏の当選を無効にすると決定した。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20230715024558/https://www.tokyo-np.co.jp/article/263228" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20230715024558/https://www.tokyo-np.co.jp/article/263228" target="_blank" rel="noopener">維新の中村美香・埼玉県議の当選無効を決定　埼玉県選挙管理委員会　「有権者の気持ちを考えると心苦しい」：東京新聞 TOKYO Web<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">維新の中村美香・埼玉県議の当選無効を決定　埼玉県選挙管理委員会　「有権者の気持ちを考えると心苦しい」：東京新聞 TOKYO Web</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,12 +415,12 @@
         
         <div class="source-desc">4月の埼玉県議選で初当選した維新の中村美香氏（36）＝南1区、草加市＝について、県選挙管理委員会は14日、立候補に必要な住所要件を満た...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://yorozoonews.jp/article/15058839" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://yorozoonews.jp/article/15058839" target="_blank" rel="noopener">元「フリー素材女性アイドル」埼玉県議の当選無効取り消し請求を棄却　居住実態巡り争い　東京高裁｜よろず〜ニュース<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">元「フリー素材女性アイドル」埼玉県議の当選無効取り消し請求を棄却　居住実態巡り争い　東京高裁｜よろず〜ニュース</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -428,12 +431,12 @@
         
         <div class="source-desc">公職選挙法が定める「県内同一市町村で３カ月以上の居住実態」を満たしていなかったとして、４月９日に投開票された埼玉県議選の当選を無効とされた日本維新の会の中村美香県議（３６）が、同県選挙管理委員会に決定取り消しを求めた訴訟の判決で、東京高裁…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.pref.saitama.lg.jp/documents/251625/news2024031901.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.pref.saitama.lg.jp/documents/251625/news2024031901.pdf" target="_blank" rel="noopener">議員の失職及び会派別所属議員数の変更について（埼玉県議会 2024年3月19日）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">議員の失職及び会派別所属議員数の変更について（埼玉県議会 2024年3月19日）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -444,7 +447,7 @@
         
         <div class="source-desc">埼玉県議会事務局の報道発表資料。中村美香議員が2024年3月15日の裁判確定により当選無効となり失職したことを発表した。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -455,9 +458,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

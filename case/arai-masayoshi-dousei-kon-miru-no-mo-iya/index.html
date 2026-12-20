@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -391,10 +394,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik22/2023-02-05/2023020501_04_0.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik22/2023-02-05/2023020501_04_0.html" target="_blank" rel="noopener">首相答弁巡り差別発言/同性婚などに　秘書官を更迭| 「しんぶん赤旗」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">首相答弁巡り差別発言/同性婚などに　秘書官を更迭| 「しんぶん赤旗」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -405,12 +408,12 @@
         
         <div class="source-desc">岸田首相は４日、ＬＧＢＴなど性的少数者や同性婚をめぐり差別発言をした荒井勝喜（まさよし）首相秘書官を同日付で更迭しました。訪問先の福井県坂井市で同日午後、記者団に明らかにしました。（関連記事）</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.businessinsider.jp/article/265355/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.businessinsider.jp/article/265355/" target="_blank" rel="noopener">岸田首相、同性婚で「社会が変わってしまう」発言「ネガティブな発言のつもりない」【衆院・予算委】<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">岸田首相、同性婚で「社会が変わってしまう」発言「ネガティブな発言のつもりない」【衆院・予算委】</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -421,7 +424,7 @@
         
         <div class="source-desc">岸田首相は同性婚の法制化について「社会が変わってしまう」と2月1日の衆院予算委員会で答弁したことについて、「議論まで否定しているとかネガティブな発言を申し上げたつもりはない」と釈明しました。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

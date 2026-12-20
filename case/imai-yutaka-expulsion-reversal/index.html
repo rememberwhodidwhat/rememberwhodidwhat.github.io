@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -391,10 +394,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.asiapress.org/apn/2023/05/japan/ishin-13/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.asiapress.org/apn/2023/05/japan/ishin-13/" target="_blank" rel="noopener">＜維新とカネ＞でたらめ違法献金処理の今井元大阪府議を直撃　維新は除名処分撤回の大甘　「維新はあまりにもいい加減で無責任」と専門家<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">＜維新とカネ＞でたらめ違法献金処理の今井元大阪府議を直撃　維新は除名処分撤回の大甘　「維新はあまりにもいい加減で無責任」と専門家</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -405,7 +408,7 @@
         
         <div class="source-desc">2021年８月、週刊新潮の一本の記事が大阪政界と維新にショックをもたらした。大阪府議会議長を務めた維新の大物・今井豊氏が、当時貝塚市長だった藤原龍男氏から多額の現金を受け取りながら献金処理をしていなか</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -416,9 +419,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

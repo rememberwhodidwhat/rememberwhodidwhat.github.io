@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -386,10 +389,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/articles/-/93634" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/articles/-/93634" target="_blank" rel="noopener">《衆院選で“生ビール17杯”提供か》武部新農水相に公選法違反「運動員買収」疑惑　週刊文春が入手した領収書には… | 文春オンライン<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">《衆院選で“生ビール17杯”提供か》武部新農水相に公選法違反「運動員買収」疑惑　週刊文春が入手した領収書には… | 文春オンライン</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -400,12 +403,12 @@
         
         <div class="source-desc">武部新農水相（56）が、衆院選に際して運動員にビールを振る舞っていた疑いがあることが「週刊文春」の取材で分かった。公職選挙法違反の運動員買収に当たる可能性がある。「週刊文春」は武部農水相を巡り、衆院…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://bunshun.jp/denshiban/articles/b15248" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://bunshun.jp/denshiban/articles/b15248" target="_blank" rel="noopener">《刑事告発！》武部新農相 今度は「生ビール買収」疑惑が発覚<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">《刑事告発！》武部新農相 今度は「生ビール買収」疑惑が発覚</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -416,7 +419,7 @@
         
         <div class="source-desc">「政治に対する疑念を生じさせないよう返金します」 　11月6日、武部新農相（56）が閣議後会見で釈明したのは、衆院選の際、公共事業を請け負った企業から85万円の献金を受けた違法寄附疑惑だ。「週刊文春…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

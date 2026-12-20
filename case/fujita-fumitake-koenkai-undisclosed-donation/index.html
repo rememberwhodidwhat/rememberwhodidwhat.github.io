@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -381,10 +384,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXZQOUA156MN0V10C23A9000000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXZQOUA156MN0V10C23A9000000/" target="_blank" rel="noopener">維新・藤田幹事長、収支報告書の記載漏れを陳謝 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">維新・藤田幹事長、収支報告書の記載漏れを陳謝 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -395,12 +398,12 @@
         
         <div class="source-desc">日本維新の会の藤田文武幹事長は15日の記者会見で、代表を務める政治団体に自ら寄付した60万円を政治資金収支報告書に記載していなかったことを認めた。週刊文春が報じていた。藤田氏は「事務的ミスでも最終チェックしている私の責任だ。お詫びしたい」と陳謝し</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1896" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1896" target="_blank" rel="noopener">藤田幹事長を刑事告発 「文通費」を選挙に不正使用疑惑<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">藤田幹事長を刑事告発 「文通費」を選挙に不正使用疑惑</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -411,12 +414,12 @@
         
         <div class="source-desc">アジアプレス・ネットワーク</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1647" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1647" target="_blank" rel="noopener">藤田幹事長にも政治資金規正法違反の疑い。馬場代表の疑惑に強気の反論も自身が疑惑の渦中に<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">藤田幹事長にも政治資金規正法違反の疑い。馬場代表の疑惑に強気の反論も自身が疑惑の渦中に</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -427,7 +430,7 @@
         
         <div class="source-desc">「週刊文春」8月3日号で馬場氏の疑惑が報じられたことを受け、藤田幹事長は8月17日の記者会見では『僕らは公開しています』と記者に強気な態度をとっていました。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -438,9 +441,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

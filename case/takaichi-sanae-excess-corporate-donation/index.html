@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sakigake.jp/news/article/20251201CO0083/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sakigake.jp/news/article/20251201CO0083/" target="_blank" rel="noopener">高市首相側に企業が上限超え寄付　小泉防衛相も、自民支部｜秋田魁新報電子版<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">高市首相側に企業が上限超え寄付　小泉防衛相も、自民支部｜秋田魁新報電子版</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">高市早苗首相と小泉進次郎防衛相がそれぞれ代表を務める自民党支部が昨年、企業から、政治資金規正法が定める年間の上限額を超える１千万円の寄付を受け取っていたことが１日、政治資金収支報告書や自民支部への取…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkan-gendai.com/articles/view/news/381150" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkan-gendai.com/articles/view/news/381150" target="_blank" rel="noopener">高市首相が上限超え献金問題に「議員個人と異なる」の欺瞞答弁…これが政党支部“私物化”の実態だ｜日刊ゲンダイDIGITAL<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">高市首相が上限超え献金問題に「議員個人と異なる」の欺瞞答弁…これが政党支部“私物化”の実態だ｜日刊ゲンダイDIGITAL</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,12 +416,12 @@
         
         <div class="source-desc">「政党支部は議員個人とは明らかに異なる別の主体」「政党支部を支持する企業・団体から寄付を受けること自体が不適切とは考えていない」　3日の参院本会議で、そうカンペを読み上げたのは高市早苗首相だ。代表を務める自民党支部が昨年、当該企業の資本金に基づく上限を超える献金1000万…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://newsdig.tbs.co.jp/articles/withbloomberg/2318017" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://newsdig.tbs.co.jp/articles/withbloomberg/2318017" target="_blank" rel="noopener">高市総理が代表の政党支部、上限超える寄付<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">高市総理が代表の政党支部、上限超える寄付</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -429,7 +432,7 @@
         
         <div class="source-desc">高市総理が代表を務める自民党支部が、2024年、企業から政治資金規正法の上限を超える寄付を受けていたことが分かりました。奈良県選挙管理委員会が11月28日公表した政治資金収支報告書によりますと、高市総理が代…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -440,9 +443,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

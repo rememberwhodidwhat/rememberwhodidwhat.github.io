@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -384,10 +387,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.tokyo-np.co.jp/article/419465" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.tokyo-np.co.jp/article/419465" target="_blank" rel="noopener">参政党・神谷宗幣代表の発言の真偽は？　「外国人からは相続税が取れない」と民放番組で…国税庁に確認したら：東京新聞デジタル<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">参政党・神谷宗幣代表の発言の真偽は？　「外国人からは相続税が取れない」と民放番組で…国税庁に確認したら：東京新聞デジタル</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -398,12 +401,12 @@
         
         <div class="source-desc">参政党の神谷宗幣（そうへい）代表が6日、フジテレビの番組「日曜報道　THE PRIME」で、「外国人からは相続税が取れない」と発言した...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.factcheckcenter.jp/fact-check/politics/inaccurate-kamiya-inheritance-tax/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.factcheckcenter.jp/fact-check/politics/inaccurate-kamiya-inheritance-tax/" target="_blank" rel="noopener">参政・神谷代表「外国人は相続税を取られない」? 国内にある財産は課税対象【＃参院選ファクトチェック】<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">参政・神谷代表「外国人は相続税を取られない」? 国内にある財産は課税対象【＃参院選ファクトチェック】</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -435,7 +438,7 @@
 
 国税庁サイトを確認すると「相続などで財産を取得した時に外国に居住していて日本に住所がない人は、取得した財産のう</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -446,9 +449,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

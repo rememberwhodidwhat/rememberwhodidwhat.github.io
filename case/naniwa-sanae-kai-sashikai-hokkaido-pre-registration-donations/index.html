@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -425,10 +428,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.akahata-digital.press/sunday/article?date=2026-10-25&amp;id=0401&amp;mode=reader" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.akahata-digital.press/sunday/article?date=2026-10-25&amp;id=0401&amp;mode=reader" target="_blank" rel="noopener">しんぶん赤旗日曜版電子版 | 高市首相が最高顧問の団体が法違反/スクープ　応援団に疑惑のカネ/設立届け出前に寄付受領　大阪<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">しんぶん赤旗日曜版電子版 | 高市首相が最高顧問の団体が法違反/スクープ　応援団に疑惑のカネ/設立届け出前に寄付受領　大阪</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -439,12 +442,12 @@
         
         <div class="source-desc">高市早苗首相が最高顧問だったり、設立総会に参加した二つの政治団体に政治資金規正法違反の疑いがあることが日曜版編集部の取材で明らかになりました。辞任した簗和生・前農林水産相について“違法性があれば大臣の交代もちゅうちょしない”と発言した高市首相。自身が深く関与した後援団体の違法疑惑への説明責任が問われます。　取材班　規正法違反の疑いが出ている政治団体の一つは、高市首相が最高顧問を務める「なにわ早志会」（大阪府東大阪市）。高市氏を応援する大阪の自民党地方議員らが結成したもので、代表は岡修一郎・東大阪市議です。動かぬ“証拠”　同会が大阪府選挙管理委員会に政治団体の設立の届け出をしたのは２０２４年９月５日。ところが、政治資金収支報告書によれば、設立を届け出る前の同９月１日、同会と所在地が同じで岡市議が代表の「自民党大阪府東大阪市第一支部」から３５万円の寄付を受け取っていました。　政治資金規正法は、政治団体は設立を届け出た後でなければ政治活動のために寄付を受けたり、支出できないと定めています。「役職員又は構成員」として違反行為をした場合は５年以下の拘禁刑か１００万円以下の罰金が科されます。　総務省は「隠密裡（り）に政治資金が授受されることを禁止し、政治活動の公明と公正を期すためだ」と説明します。　編集部は情報公開請求で、設立を届け出る前の２４年９月１日に３５万円を受領した際、「なにわ早志会」が発行した領収書を入手しました。違法の動かぬ“証拠”です。　情報公開請求で入手した同会の規約には、「役員」として会長などの他に「最高顧問１名」との記載があります。　井本博一豊中市議は自らのフェイスブックに２４年７月４日、こう投稿しています。　「本日、高市早苗代議士を最高顧問とする『なにわ早志会』の発足式に参加」　高市氏本人も同日、公式サイトの「アルバム」のページに「『なにわ早志会』発足式」として集合写真を投稿しています。　これらを総合すれば、「なにわ早志会」は少なくとも２４年７月４日以降は実質的に政治団体だったと考えるのが自然です。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://jcp-ryunt.seesaa.net/article/521891688.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://jcp-ryunt.seesaa.net/article/521891688.html" target="_blank" rel="noopener">＜スクープ続報＞　日曜版取材後に報告書訂正　虚偽訂正の疑い　高市氏が最高顧問の政治団体　『しんぶん赤旗日曜版』2026年11月１日号<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">＜スクープ続報＞　日曜版取材後に報告書訂正　虚偽訂正の疑い　高市氏が最高顧問の政治団体　『しんぶん赤旗日曜版』2026年11月１日号</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -455,7 +458,7 @@
         
         <div class="source-desc">日曜版（10月25日号、電子版同21日配信）がスクープした、高市早苗氏が最高顧問を務めたり設立総会に参加した２つの政治団体が設立を届け出る前に寄付を受けていた政治資金規正法違反疑惑。日曜版の取材直後、両団体が政治資金収支報告書を訂正（同16日付）していたことが分かりました。神戸学院大学の上脇博之教授は高市氏や両団体の関係者を東京地検に刑事告発しました（同22日付）。　高市首相が最高顧問を務める「なにわ早苗会」。大阪府選挙管理委員会に政治団体の設立を届け出た2024年9月5日よりも前に35万円の寄付を受けていました。　高市氏が設立総会に出席した「早志会北海道」も、設立を届け出た22年8月12日..</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20250717102327/https://www3.nhk.or.jp/news/html/20250717/k10014865601000.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20250717102327/https://www3.nhk.or.jp/news/html/20250717/k10014865601000.html" target="_blank" rel="noopener">神奈川県警の警察官と暴力団員ら 男性脅し強要の疑いで逮捕<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">神奈川県警の警察官と暴力団員ら 男性脅し強要の疑いで逮捕</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">【NHK】東京都内の路上で会社役員の男性を脅し債権回収を目的に社長と面会させるよう強要したなどとして、神奈川県警の36歳の現職の警…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sankei.com/article/20250818-EJQX3WZWYJLFTHBGXT2GUL3RKM/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sankei.com/article/20250818-EJQX3WZWYJLFTHBGXT2GUL3RKM/" target="_blank" rel="noopener">強要、強要未遂容疑で逮捕の神奈川県警巡査長ら4人不起訴　東京地検<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">強要、強要未遂容疑で逮捕の神奈川県警巡査長ら4人不起訴　東京地検</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">東京地検は18日、債権回収名目で会社役員に「社長に会わせろ」などと面会を迫ったとして、強要や強要未遂の疑いで逮捕された神奈川県警の巡査長（36）ら4人を不起訴とした。地検は詳しい理由を明らかにしていないが「4人の一部は和解した」としている。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

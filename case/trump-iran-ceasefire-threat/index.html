@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://jp.reuters.com/world/ukraine/TUPCBVP5NVPORC574F44RAU4O4-2026-07-08/?link_source=ta_bluesky_link&amp;taid=6a4e29157d6ca1000176e168&amp;utm_campaign=trueAnthem:+Trending+Content&amp;utm_medium=trueAnthem&amp;utm_source=bluesky" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://jp.reuters.com/world/ukraine/TUPCBVP5NVPORC574F44RAU4O4-2026-07-08/?link_source=ta_bluesky_link&amp;taid=6a4e29157d6ca1000176e168&amp;utm_campaign=trueAnthem:+Trending+Content&amp;utm_medium=trueAnthem&amp;utm_source=bluesky" target="_blank" rel="noopener">トランプ氏、イラン停戦覚書「終わった」　再攻撃を警告<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">トランプ氏、イラン停戦覚書「終わった」　再攻撃を警告</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">トランプ米大統領は８日、イランとの戦闘終結に向けた停戦の覚書は「​終わった」とし、同夜に再びイランを攻撃‌すると警告した。ただ、全面戦争を再開させるのか、イランとの協議を継続するかどうかについては明確にしなかっ​た。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://wjla.com/news/nation-world/trump-suggests-new-us-strikes-on-iran-as-ceasefire-appears-to-collapse-war-leadership-attacks" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://wjla.com/news/nation-world/trump-suggests-new-us-strikes-on-iran-as-ceasefire-appears-to-collapse-war-leadership-attacks" target="_blank" rel="noopener">Trump suggests new U.S. strikes on Iran as ceasefire appears to collapse<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Trump suggests new U.S. strikes on Iran as ceasefire appears to collapse</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">President Trump suggested the U.S. military could carry out retaliatory strikes against Iran again Wednesday night.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

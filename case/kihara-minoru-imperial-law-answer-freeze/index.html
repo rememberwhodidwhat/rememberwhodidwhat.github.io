@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://jisin.jp/domestic/2591067/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://jisin.jp/domestic/2591067/" target="_blank" rel="noopener">「何で答えられないの？」木原官房長官　“男系男子に限定する合理性”問われ即答できず…高市首相“右腕”の“50秒フリーズ”にSNS落胆<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「何で答えられないの？」木原官房長官　“男系男子に限定する合理性”問われ即答できず…高市首相“右腕”の“50秒フリーズ”にSNS落胆</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,7 +396,7 @@
         
         <div class="source-desc">【女性自身】7月10日、皇族数確保を目的とした皇室典範改正案が衆院本会議で可決され、参院へ送付された。改正案では、女性皇族が結婚後も皇族の身分を保持できることや、旧宮家の男系男子を養子縁組で皇族とすることが盛り込まれた。女性皇族が一般国民と結婚した場合は、皇室の戸籍である「皇統譜」に登録されたまま住民基本台帳法が適用される。養子案については、皇族の養子縁組を禁ずる皇室典範の9条の例外として、戦後に皇室を離れた</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

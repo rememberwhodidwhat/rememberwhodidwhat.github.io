@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/2/https://www.jiji.com/jc/article?k=2023022201009&amp;g=pol" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/2/https://www.jiji.com/jc/article?k=2023022201009&amp;g=pol" target="_blank" rel="noopener">ＬＧＢＴ法案「差別」で裁判沙汰　中曽根元外相が問題視：時事ドットコム<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">ＬＧＢＴ法案「差別」で裁判沙汰　中曽根元外相が問題視：時事ドットコム</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">自民党の中曽根弘文元外相は２２日の二階派会合で、超党派の議員連盟がまとめた性的少数者（ＬＧＢＴなど）に対する理解増進法案に関し、「性的指向および性自認を理由とする差別は許されない」とする文言は問題だとの認識を示した。場合によっては「裁判沙汰になる」と語った。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://fairs-fair.org/news/lgbtqnews2023" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://fairs-fair.org/news/lgbtqnews2023" target="_blank" rel="noopener">2023年「LGBTQニュース」まとめ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">2023年「LGBTQニュース」まとめ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,7 +416,7 @@
         
         <div class="source-desc">一般社団法人fairによる2023年の性的マイノリティ関連ニュース（法制度・政治中心）の月別まとめ。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

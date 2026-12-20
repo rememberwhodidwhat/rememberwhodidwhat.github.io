@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.j-cast.com/2011/08/16104574.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.j-cast.com/2011/08/16104574.html" target="_blank" rel="noopener">野田財務相「A級戦犯戦争犯罪人ではない」　どういう理屈なのか<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">野田財務相「A級戦犯戦争犯罪人ではない」　どういう理屈なのか</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">終戦の日がめぐってくるたびに取りざたされるのが、閣僚の、いわゆる「歴史認識」だ。特に靖国神社に対する姿勢が、中国や韓国を刺激することも多い。そんな中、民主党の次期代表選への出馬を表明している野田佳彦財務相が2011年8月15日、「A級戦犯は戦争犯罪人ではない」とする見解を改めて表明し、波紋が広がっている。さっそく、韓国マスコミからは「軍国主義的」などと批判的な声もあがっている。主意書では小泉首相の</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a163021.htm" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.shugiin.go.jp/Internet/itdb_shitsumon.nsf/html/shitsumon/a163021.htm" target="_blank" rel="noopener">「戦犯」に対する認識と内閣総理大臣の靖国神社参拝に関する質問主意書<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「戦犯」に対する認識と内閣総理大臣の靖国神社参拝に関する質問主意書</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -411,12 +414,12 @@
           
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik11/2011-08-18/2011081801_05_1.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik11/2011-08-18/2011081801_05_1.html" target="_blank" rel="noopener">主張/野田財務相発言/戦争犯罪の否定は許されない<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">主張/野田財務相発言/戦争犯罪の否定は許されない</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -425,7 +428,7 @@
           
         </div>
         
-      </div>
+      </a>
       
     </div>
   </div>

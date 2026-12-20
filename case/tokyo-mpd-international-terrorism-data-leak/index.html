@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -398,10 +401,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://web.archive.org/web/20101105034719/http://mainichi.jp/select/jiken/news/20101103ddm041040021000c.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://web.archive.org/web/20101105034719/http://mainichi.jp/select/jiken/news/20101103ddm041040021000c.html" target="_blank" rel="noopener">警視庁：テロ捜査資料流出　海外サーバーを経由　流出元の捜査困難に - 毎日ｊｐ(毎日新聞)<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">警視庁：テロ捜査資料流出　海外サーバーを経由　流出元の捜査困難に - 毎日ｊｐ(毎日新聞)</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,12 +413,12 @@
           
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="http://web.archive.org/web/20210622180836/https://www.japantimes.co.jp/news/2014/01/16/national/crime-legal/tokyo-ordered-to-pay-muslims/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="http://web.archive.org/web/20210622180836/https://www.japantimes.co.jp/news/2014/01/16/national/crime-legal/tokyo-ordered-to-pay-muslims/" target="_blank" rel="noopener">Tokyo ordered to pay Muslims<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Tokyo ordered to pay Muslims</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -426,12 +429,12 @@
         
         <div class="source-desc">The Tokyo District Court orders the metropolitan government to pay ¥90.2 million in damages to 17 Muslims for violating their privacy by leaking their personal data in 2010.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="http://web.archive.org/web/20190107143604/https://www.japantimes.co.jp/news/2015/04/15/national/crime-legal/high-court-upholds-redress-for-muslims-whose-data-was-leaked-by-tokyo-police-in-2010/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="http://web.archive.org/web/20190107143604/https://www.japantimes.co.jp/news/2015/04/15/national/crime-legal/high-court-upholds-redress-for-muslims-whose-data-was-leaked-by-tokyo-police-in-2010/" target="_blank" rel="noopener">High court upholds redress for Muslims whose data was leaked by Tokyo police in 2010<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">High court upholds redress for Muslims whose data was leaked by Tokyo police in 2010</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -442,12 +445,12 @@
         
         <div class="source-desc">The Tokyo High Court on Tuesday upheld a lower court ruling that ordered the Tokyo Metropolitan Government to pay ¥90.2 million in damages to 17 Musli</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://theweek.com/74096/japans-top-court-upholds-blanket-surveillance-of-muslims" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://theweek.com/74096/japans-top-court-upholds-blanket-surveillance-of-muslims" target="_blank" rel="noopener">Japan&#39;s top court upholds blanket surveillance of Muslims<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Japan&#39;s top court upholds blanket surveillance of Muslims</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -458,7 +461,7 @@
         
         <div class="source-desc">Spy programme on groups, mosques and even halal restaurants deemed &#39;necessary and inevitable&#39;</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -469,9 +472,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

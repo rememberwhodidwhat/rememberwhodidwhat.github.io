@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.yahoo.co.jp/articles/35b81252d76835a63de6b504e1fa873323ced536?source=sns&amp;dv=sp&amp;mid=other&amp;date=20261007&amp;ctg=wor&amp;bt=tw_up" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.yahoo.co.jp/articles/35b81252d76835a63de6b504e1fa873323ced536?source=sns&amp;dv=sp&amp;mid=other&amp;date=20261007&amp;ctg=wor&amp;bt=tw_up" target="_blank" rel="noopener">トランプ氏　LA攻撃“容認”発言「イランにやらせればいい」　知事などは猛反発（テレビ朝日系（ANN））<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">トランプ氏　LA攻撃“容認”発言「イランにやらせればいい」　知事などは猛反発（テレビ朝日系（ANN））</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">アメリカのトランプ大統領が共和党の集会でイランによるロサンゼルスなどへの攻撃を容認するかのような発言をしたことを受け、カリフォルニア州の知事らが反発しています。アメリカ トランプ大統領「彼らは都市を</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.fox2detroit.com/news/trump-suggests-iran-take-out-los-angeles-campaign-rally" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.fox2detroit.com/news/trump-suggests-iran-take-out-los-angeles-campaign-rally" target="_blank" rel="noopener">Trump suggests Iran could &#39;take out&#39; Los Angeles during Nebraska rally<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Trump suggests Iran could &#39;take out&#39; Los Angeles during Nebraska rally</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">President Donald Trump suggested during a campaign rally Monday that Iran could &#34;take out&#34; Los Angeles and San Diego.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

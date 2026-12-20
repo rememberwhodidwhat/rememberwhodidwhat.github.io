@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kqed.org/news/12077222/elon-musk-to-owe-billions-after-jury-finds-he-misled-twitter-investors-before-takeover" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kqed.org/news/12077222/elon-musk-to-owe-billions-after-jury-finds-he-misled-twitter-investors-before-takeover" target="_blank" rel="noopener">Elon Musk to Owe Billions After Jury Finds He Misled Twitter Investors Before Takeover<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Elon Musk to Owe Billions After Jury Finds He Misled Twitter Investors Before Takeover</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">A federal jury in San Francisco found Elon Musk liable for attempting to drive down Twitter’s stock price with misleading statements ahead of his 2022 acquisition of the company.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.dandodiary.com/2026/03/articles/securities-litigation/jury-in-rare-securities-suit-trial-finds-musk-misled-twitter-investors/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.dandodiary.com/2026/03/articles/securities-litigation/jury-in-rare-securities-suit-trial-finds-musk-misled-twitter-investors/" target="_blank" rel="noopener">Jury in Rare Securities Suit Trial Finds Musk Misled Twitter Investors<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Jury in Rare Securities Suit Trial Finds Musk Misled Twitter Investors</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">Following a rare trial in a federal securities class action lawsuit, a civil jury late last week found that statements Elon Musk made on social media in</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

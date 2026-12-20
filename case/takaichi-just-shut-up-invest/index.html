@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.tokyo-np.co.jp/article/453810" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.tokyo-np.co.jp/article/453810" target="_blank" rel="noopener">「いいから黙って投資しろ」高市首相の発言は逆効果？　「日本売り」でも「上から目線」…信用を失わないか：東京新聞デジタル<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「いいから黙って投資しろ」高市首相の発言は逆効果？　「日本売り」でも「上から目線」…信用を失わないか：東京新聞デジタル</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">いいから黙って、全部投資しろ…。海外ファンドの会合で高市早苗首相が口にした言葉が物議を醸している。漫画のセリフを借りて対日投資を呼びか...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kantei.go.jp/jp/104/actions/202512/01fii_priority.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kantei.go.jp/jp/104/actions/202512/01fii_priority.html" target="_blank" rel="noopener">令和7年12月1日 ＦＩＩ　ＰＲＩＯＲＩＴＹ　Ａｓｉａ　Ｓｕｍｍｉｔ　２０２５　ｉｎ Ｔｏｋｙｏ | 総理の一日 | 首相官邸ホームページ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">令和7年12月1日 ＦＩＩ　ＰＲＩＯＲＩＴＹ　Ａｓｉａ　Ｓｕｍｍｉｔ　２０２５　ｉｎ Ｔｏｋｙｏ | 総理の一日 | 首相官邸ホームページ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">高市総理は、都内で開催されたＦＩＩ　ＰＲＩＯＲＩＴＹ　Ａｓｉａ　Ｓｕｍｍｉｔ　２０２５　ｉｎ Ｔｏｋｙｏに出席しました。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

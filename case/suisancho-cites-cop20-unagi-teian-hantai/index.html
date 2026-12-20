@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -391,10 +394,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jfa.maff.go.jp/j/press/sigen/251205.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jfa.maff.go.jp/j/press/sigen/251205.html" target="_blank" rel="noopener">「ワシントン条約（CITES）第20回締約国会議」の結果について：水産庁<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「ワシントン条約（CITES）第20回締約国会議」の結果について：水産庁</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -403,12 +406,12 @@
           
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.wwf.or.jp/activities/opinion/6173.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.wwf.or.jp/activities/opinion/6173.html" target="_blank" rel="noopener">施行から50年、ワシントン条約その役割と日本の責任：CoP20を終えて<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">施行から50年、ワシントン条約その役割と日本の責任：CoP20を終えて</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -419,7 +422,7 @@
         
         <div class="source-desc">2025年11月24日から12月5日にかけて、野生生物の国際取引を規制する「ワシントン条約（CITES）」の第20回締約国会議が開催されました。施行開始から50年を迎える同条約では、締約国が180を超え、規制の枠組みが浸透しています。一方で、各締約国が効果的に運用していくための仕組みづくりが進み、新たな課題が出てきています。今会議では、どのような議論と決定がなされたのか、日本に関わる議題を中心に、解説します。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -430,9 +433,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/politicalupin/">ドラマ『ポリティカルパン』に関連する実在事件</a></div>
-      </div>
+      <a class="source-card" href="../../column/politicalupin/">
+        <div class="source-title">ドラマ『ポリティカルパン』に関連する実在事件</div>
+      </a>
       
     </div>
   </div>

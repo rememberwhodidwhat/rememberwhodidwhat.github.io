@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.47news.jp/14668552.html?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=api" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.47news.jp/14668552.html?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=api" target="_blank" rel="noopener">【速報】核兵器の議論「当然」と小泉防衛相<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">【速報】核兵器の議論「当然」と小泉防衛相</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">【ブリュッセル共同】小泉進次郎防衛相は22日、核兵器に関する議論の必要性について「あらゆるタブーなく議論をしなければ、もはやどの国も一カ国で安全保障を確立することはできない。これは当然のことだと思う ...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ryukyushimpo.jp/politics/entry-5400969.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ryukyushimpo.jp/politics/entry-5400969.html" target="_blank" rel="noopener">核議論発言「許せず」　被団協代表理事　防衛相を批判<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">核議論発言「許せず」　被団協代表理事　防衛相を批判</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">小泉進次郎防衛相が核兵器に関する議論の必要性に言及したことを巡り、日本原水爆被害者団体協議会（被団協）の田中聡司代表理事（８２）は「許すことができない発言だ」と批判した。２２日、核兵器禁止条約参加を… 続き […]</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

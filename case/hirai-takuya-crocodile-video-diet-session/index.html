@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://mainichi.jp/articles/20200923/k00/00m/010/127000c" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://mainichi.jp/articles/20200923/k00/00m/010/127000c" target="_blank" rel="noopener">政治：平井大臣「ワニが好きで…」審議中の動画閲覧を謝罪　BS放送で<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">政治：平井大臣「ワニが好きで…」審議中の動画閲覧を謝罪　BS放送で</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">平井卓也デジタル改革担当相は22日、5月の国会審議中に自身のタブレットでワニの動画を見た問題について「不用意だった。申し訳ない」と謝罪した。 　平井氏は5月13日の衆院内閣委員会で、検察庁法改正案をめぐって他議員が質疑している時に、タブレットで巨大なワニが歩いたり、大蛇にかみつかれたりする動画を約</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.huffingtonpost.jp/entry/story_jp_5f615da6c5b6e27db13465d2" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.huffingtonpost.jp/entry/story_jp_5f615da6c5b6e27db13465d2" target="_blank" rel="noopener">「ワニ動画」で有名に。平井卓也氏とは？デジタル担当相に内定<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「ワニ動画」で有名に。平井卓也氏とは？デジタル担当相に内定</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">初入閣した2018年には、朝日新聞で「作曲もこなす元電通マン」と紹介されている。趣味は音楽で、自ら作詞・作曲した歌を集めてCDを発売したこともあるという。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

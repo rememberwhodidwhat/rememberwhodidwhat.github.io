@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sankei.com/article/20160617-ZSREYIFLRJPEFCKJL32553PHUM/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sankei.com/article/20160617-ZSREYIFLRJPEFCKJL32553PHUM/" target="_blank" rel="noopener">ピースボート災害ボランティアセンターへの回答書<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">ピースボート災害ボランティアセンターへの回答書</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">一般社団法人ピースボート災害ボランティアセンターの山本隆代表理事の抗議を受け、産経新聞社は以下の回答書を送付した。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://mainichi.jp/articles/20160618/k00/00m/040/138000c" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://mainichi.jp/articles/20160618/k00/00m/040/138000c" target="_blank" rel="noopener">産経新聞：ニュースサイト掲載の記事削除、陳謝…取材怠り<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">産経新聞：ニュースサイト掲載の記事削除、陳謝…取材怠り</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,7 +413,7 @@
         
         <div class="source-desc">産経新聞社は１７日、取材が不十分なままインターネット上の話題を記事にして同社のニュースサイト「産経ニュース」に掲載したとして、記事を削除し、関係先に陳謝した。 　記事は、ＴＢＳが４月に放送した熊本地震の支援活動に携わる「ピースボート　災害ボランティアセンター」の女性スタッフと、ＴＢＳが今月１５日に</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -392,10 +395,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik24/2024-06-27/2024062701_01_0.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik24/2024-06-27/2024062701_01_0.html" target="_blank" rel="noopener">沖縄米兵少女暴行に怒り／またしても人権蹂躙　政府は県に３カ月も未報告／３月２７日に政府内で情報共有<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">沖縄米兵少女暴行に怒り／またしても人権蹂躙　政府は県に３カ月も未報告／３月２７日に政府内で情報共有</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -406,12 +409,12 @@
         
         <div class="source-desc">米空軍兵による少女性的暴行事件で、政府が3月の起訴時点で情報を把握しながら約3カ月間沖縄県に伝えていなかったことを報じた記事。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ryukyushimpo.jp/news/entry-3243446.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ryukyushimpo.jp/news/entry-3243446.html" target="_blank" rel="noopener">発生時に未発表の事件を説明　沖縄の米兵暴行続発で林官房長官 「地元の負担軽減」強調も具体性なく<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">発生時に未発表の事件を説明　沖縄の米兵暴行続発で林官房長官 「地元の負担軽減」強調も具体性なく</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -422,7 +425,7 @@
         
         <div class="source-desc">【東京】発生当時に報道発表がなかった在沖米兵による2件の性的暴行事件が相次ぎ発覚した問題で、林芳正官房長官は3日午前の会見で、昨年以降、報道発表をしていない同種事件が他に3件あったことを説明した。事件の続発が日米関係に […]</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

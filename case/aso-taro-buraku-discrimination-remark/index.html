@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -394,10 +397,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.excite.co.jp/news/article/Litera_3766/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.excite.co.jp/news/article/Litera_3766/" target="_blank" rel="noopener">野中広務が語っていた安倍政権への怒り！「安倍首相は東條英機と変わらない」「麻生太郎の部落差別発言は絶対許さん」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">野中広務が語っていた安倍政権への怒り！「安倍首相は東條英機と変わらない」「麻生太郎の部落差別発言は絶対許さん」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -408,12 +411,12 @@
         
         <div class="source-desc">麻生太郎が2001年の自民党総裁選前、自身の派閥「大勇会」の会合で野中広務について「あんな部落出身者を日本の総理にはできない」と発言したとされる経緯を、野中本人の証言などを基に振り返る記事。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300433750" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300433750" target="_blank" rel="noopener">地元・福岡で「反麻生デモ」が勃発、横浜や大分でも連帯行動　メディアが報じない現場（内外タイムス）｜ｄメニューニュース<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">地元・福岡で「反麻生デモ」が勃発、横浜や大分でも連帯行動　メディアが報じない現場（内外タイムス）｜ｄメニューニュース</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -424,7 +427,7 @@
         
         <div class="source-desc">地元・福岡で「反麻生デモ」が勃発、横浜や大分でも連帯行動　メディアが報じない現場（内外タイムス）国会前では毎週末のように「反高市」デモが行われ、全国各地でも頻繁に行われるようになっている。最近は大手メディアも積極的に…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1043" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1043" target="_blank" rel="noopener">国会でガムをクチャクチャ、大あくび、スマホで審議中断。国会で好き放題の猪瀬直樹参議院議員<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">国会でガムをクチャクチャ、大あくび、スマホで審議中断。国会で好き放題の猪瀬直樹参議院議員</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">2022年参議院議員選挙で日本維新の会から比例区に出馬、当選した猪瀬直樹氏。椅子にふんぞり返り、私語や下品なヤジを飛ばす傲慢な態度が問題視されていましたが、ついにはスマホの持ち込みで審議まで止める事態に。この方に国民の代表としての自覚はあるのでしょうか…。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkan-gendai.com/articles/view/life/324120" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkan-gendai.com/articles/view/life/324120" target="_blank" rel="noopener">維新・猪瀬直樹氏が今度はスマホ操作で審議中断…4月には国会審議中にガム噛み厳重注意｜日刊ゲンダイDIGITAL<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">維新・猪瀬直樹氏が今度はスマホ操作で審議中断…4月には国会審議中にガム噛み厳重注意｜日刊ゲンダイDIGITAL</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">「まるでチンピラだよ」「よく都知事が務まったものだ」　野党議員からは冷ややかな声が漏れている。日本維新の会の猪瀬直樹参院議員（76）のことだ。猪瀬氏といえば、今年4月、参院憲法審査会の質疑中にガムを噛んでいたため、石井準一参院議院運営委員長（65・自民）が、各会派に対して…</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -420,9 +423,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkan-gendai.com/articles/view/life/357202" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkan-gendai.com/articles/view/life/357202" target="_blank" rel="noopener">小池都知事「公選法違反」の可能性を郷原信郎弁護士が指摘…公務員の地位利用し定例会見で選挙運動<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">小池都知事「公選法違反」の可能性を郷原信郎弁護士が指摘…公務員の地位利用し定例会見で選挙運動</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">2024年東京都知事選の選挙期間中、小池知事が知事定例記者会見で選挙活動の手応えや公約を説明した行為について、郷原信郎弁護士が公選法136条の2違反の可能性を指摘。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik24/2024-06-27/2024062701_03_0.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik24/2024-06-27/2024062701_03_0.html" target="_blank" rel="noopener">小池知事、首長の出馬要請「自作自演」/公選法違反容疑　市民１７５人刑事告発| 「しんぶん赤旗」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">小池知事、首長の出馬要請「自作自演」/公選法違反容疑　市民１７５人刑事告発| 「しんぶん赤旗」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -412,7 +415,7 @@
         
         <div class="source-desc">都内の自治体首長５２人が小池百合子氏に都知事選への出馬を要請した問題で、複数の首長が「小池知事側から働きかけがあった」という趣旨の発言をしているとして、都内外の市民１７５人が２６日、小池氏を公選法違反</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

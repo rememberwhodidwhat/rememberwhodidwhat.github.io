@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -383,10 +386,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXZQOUE03CV80T00C22A6000000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXZQOUE03CV80T00C22A6000000/" target="_blank" rel="noopener">HPに「世界美人図鑑」　自民・西村氏、写真削除 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">HPに「世界美人図鑑」　自民・西村氏、写真削除 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -397,12 +400,12 @@
         
         <div class="source-desc">自民党の西村康稔前経済財政・再生相が、自身のホームページ（HP）に「世界各国美人図鑑」と題し、女性の写真を掲載していたことが分かった。西村氏や事務所職員らが撮影し、被写体の女性から許可を得ずに撮影、掲載したものが含まれていた。西村氏は3日、削除したとHPで明らかにし「不愉快な思いをされた方には心からおわび申し上げる」と</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.shikoku-np.co.jp/national/political/20220603000745" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.shikoku-np.co.jp/national/political/20220603000745" target="_blank" rel="noopener">西村氏、ＨＰに「世界美人図鑑」／写真削除、無許可で撮影し掲載も<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">西村氏、ＨＰに「世界美人図鑑」／写真削除、無許可で撮影し掲載も</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -413,7 +416,7 @@
         
         <div class="source-desc">自民党の西村康稔前経済再生担当相が、自身のホームページ（ＨＰ）に「世界各国美人図鑑」と題し、女性の写真を掲載していたことが分かった。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

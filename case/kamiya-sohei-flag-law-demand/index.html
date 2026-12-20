@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://mainichi.jp/articles/20260609/k00/00m/010/323000c" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://mainichi.jp/articles/20260609/k00/00m/010/323000c" target="_blank" rel="noopener">国旗損壊罪、参政問題視の「バツ印」抗議は対象外　自民が見解<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">国旗損壊罪、参政問題視の「バツ印」抗議は対象外　自民が見解</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,7 +396,7 @@
         
         <div class="source-desc">自民党は9日、日本国旗の損壊行為などを処罰する法案について、国会内で参政党に説明した。バツ印を付けた国旗を演説会場に持ち込んで振る抗議活動は処罰の対象外になるとの見解を伝達。参政側は処罰対象に含めるよう求めた。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

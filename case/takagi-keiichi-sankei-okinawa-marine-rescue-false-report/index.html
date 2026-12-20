@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -404,10 +407,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.sankei.com/article/20180208-LO5KJB2WTNN7HF3I7KWOU6QKN4/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.sankei.com/article/20180208-LO5KJB2WTNN7HF3I7KWOU6QKN4/" target="_blank" rel="noopener">沖縄米兵の救出報道　おわびと削除（1/2ページ）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">沖縄米兵の救出報道　おわびと削除（1/2ページ）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -418,12 +421,12 @@
         
         <div class="source-desc">１２月９日に配信した「危険顧みず日本人救出し意識不明の米海兵隊員　元米軍属判決の陰で勇敢な行動スルー」の記事中にある「日本人を救助した」は確認できませんでした。現在、米海兵隊は「目撃者によると、事故に巻き込まれた人のために何ができるか確…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ryukyushimpo.jp/news/entry-655697.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ryukyushimpo.jp/news/entry-655697.html" target="_blank" rel="noopener">産経報道「米兵が救助」米軍が否定　昨年１２月沖縄自動車道多重事故<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">産経報道「米兵が救助」米軍が否定　昨年１２月沖縄自動車道多重事故</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -434,12 +437,12 @@
         
         <div class="source-desc">車両６台の衝突事故が発生、北向け車線が通行止めとなった沖縄自動車道＝２０１７年１２月１日午前１０時半ごろ、沖縄市知花 　昨年１２月１日に沖縄自動車道を走行中の米海兵隊曹長の男性が、意識不明の重体となった人身事故で、産経新 […]</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.j-cast.com/2018/02/08320768.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.j-cast.com/2018/02/08320768.html" target="_blank" rel="noopener">産経新聞が沖縄2紙に謝罪　「米兵が日本人救出」記事で「確認不十分」「行き過ぎた表現」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">産経新聞が沖縄2紙に謝罪　「米兵が日本人救出」記事で「確認不十分」「行き過ぎた表現」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -450,12 +453,12 @@
         
         <div class="source-desc">産経新聞は、沖縄県で発生した多重事故について報じた記事「危険顧みず日本人救出し意識不明の米海兵隊員　元軍属判決の陰で勇敢な行動スルー」が、不十分な取材に基づいたものであったと、2018年2月8日配信の記事と朝刊で発表し、ネット配信記事を削除した。また、琉球新報と沖縄タイムスに対して「『報道しない自由』を盾にこれからも無視を続けるようなら、メディア、報道機関を名乗る資格はない。日本人として恥だ」と記</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.okinawatimes.co.jp/articles/-/207235" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.okinawatimes.co.jp/articles/-/207235" target="_blank" rel="noopener">「米兵が救出」記事、産経新聞が削除　沖縄2紙・読者に謝罪 | 沖縄タイムス＋プラス<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「米兵が救出」記事、産経新聞が削除　沖縄2紙・読者に謝罪 | 沖縄タイムス＋プラス</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -466,7 +469,7 @@
         
         <div class="source-desc">産経新聞は８日付朝刊１面で、昨年１２月１日に沖縄市で発生した車６台が絡んだ事故で「米兵が日本人を救出した」と伝えた記事について「事実が確認できなかった」「取材が不十分だった」として削除し、おわびした。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

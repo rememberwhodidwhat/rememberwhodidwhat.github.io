@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -380,10 +383,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://variety.com/2024/digital/news/don-lemon-sues-elon-musk-x-alleging-fraud-breach-of-contract-1236092743/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://variety.com/2024/digital/news/don-lemon-sues-elon-musk-x-alleging-fraud-breach-of-contract-1236092743/" target="_blank" rel="noopener">Don Lemon Sues Elon Musk and X, Alleging Fraud and Breach of Contract Over Canceled Content Deal<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Don Lemon Sues Elon Musk and X, Alleging Fraud and Breach of Contract Over Canceled Content Deal</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -394,12 +397,12 @@
         
         <div class="source-desc">Don Lemon sued Elon Musk and X (aka Twitter), accusing the tech mogul and his social media company of fraud, negligent misrepresentation, and more.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nbcnews.com/media/don-lemon-former-cnn-anchor-says-elon-musk-canceled-new-show-x-rcna143234" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nbcnews.com/media/don-lemon-former-cnn-anchor-says-elon-musk-canceled-new-show-x-rcna143234" target="_blank" rel="noopener">Don Lemon, former CNN anchor, says Elon Musk canceled his new show on X<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Don Lemon, former CNN anchor, says Elon Musk canceled his new show on X</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,12 +413,12 @@
         
         <div class="source-desc">Don Lemon announced Wednesday that Elon Musk has canceled the former CNN anchor&#39;s new talk show on the social media platform X — before an episode even debuted.</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.axios.com/2024/03/13/elon-must-don-lemon-x-show-canceled" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.axios.com/2024/03/13/elon-must-don-lemon-x-show-canceled" target="_blank" rel="noopener">Don Lemon says Elon Musk canceled his new show after &#34;tense&#34; interview<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">Don Lemon says Elon Musk canceled his new show after &#34;tense&#34; interview</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -426,7 +429,7 @@
         
         <div class="source-desc">He claimed Musk, a self-proclaimed advocate of free speech,  was &#34;mad&#34; at him over the interview.</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

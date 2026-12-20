@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -385,10 +388,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.tokyo-np.co.jp/article/278542" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.tokyo-np.co.jp/article/278542" target="_blank" rel="noopener">議員報酬と秘書給与の二重取りなんてアリ？　維新・池下衆院議員事務所　これが「身を切る改革」なのか：東京新聞デジタル<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">議員報酬と秘書給与の二重取りなんてアリ？　維新・池下衆院議員事務所　これが「身を切る改革」なのか：東京新聞デジタル</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -399,12 +402,12 @@
         
         <div class="source-desc">日本維新の会の池下卓衆院議員が、地元・高槻市議だった2人を法定の届け出をしないまま公設秘書として兼職採用し、市議報酬と秘書給与を二重取りさせていた問題を報じた記事。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1675" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1675" target="_blank" rel="noopener">池下卓衆院議員、維新市議2人を無届けのまま公設秘書に兼職採用。報酬の二重取りのうえ違法行為の疑いも<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">池下卓衆院議員、維新市議2人を無届けのまま公設秘書に兼職採用。報酬の二重取りのうえ違法行為の疑いも</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -415,12 +418,12 @@
         
         <div class="source-desc">日本維新の会の池下卓衆院議員（48）が、地元の大阪府高槻市議だった男性2人を市議の任期中、公設秘書として採用していたことが分かりました。2人が兼職した期間は約4カ月～約1年半で、この間秘書給与と議員報酬を二重で受け取っており、池下議員は兼職の届け出をしていませんでした。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/1963" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/1963" target="_blank" rel="noopener">池下卓氏の「公設秘書」は、国会議員並みの給与をもらったのに名刺すら作っていない！市議の仕事を、衆院議員秘書としてやる意味は？<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">池下卓氏の「公設秘書」は、国会議員並みの給与をもらったのに名刺すら作っていない！市議の仕事を、衆院議員秘書としてやる意味は？</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -431,7 +434,7 @@
         
         <div class="source-desc">身を切る改革で知られる維新の会。 しかし高槻などから選出された池下卓衆院議員は、高槻市議の2人を公設秘書として雇っていた問題。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -442,9 +445,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_osaka/">維新の会 不祥事マップ（大阪編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_osaka/">
+        <div class="source-title">維新の会 不祥事マップ（大阪編）</div>
+      </a>
       
     </div>
   </div>

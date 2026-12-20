@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -392,10 +395,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXNASDG2705D_X21C10A2CC1000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXNASDG2705D_X21C10A2CC1000/" target="_blank" rel="noopener">神奈川県警、不正経理で531人処分　私的流用確認されず - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">神奈川県警、不正経理で531人処分　私的流用確認されず - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -406,7 +409,7 @@
         
         <div class="source-desc">神奈川県警の総額約11億4千万円に上る不正経理問題で、警察庁と県警などは27日、不正に関与した当時の会計担当者や監督責任者など計531人の処分を発表した。警察の不正経理を巡る処分者数としては、10月の千葉県警の489人を上回り過去最多となる。県警などによると、田端智明前本部長=現・公安調査庁調査第1部長=が減給100分の20（1カ月）の懲戒処分。ほかは訓戒や注意などで、小田原署長だった総務部</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

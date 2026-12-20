@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -389,10 +392,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.nikkei.com/article/DGXZQOUA2134G0R20C21A5000000/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.nikkei.com/article/DGXZQOUA2134G0R20C21A5000000/" target="_blank" rel="noopener">入管法改正断念「長期収容は課題」　上川法相 - 日本経済新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">入管法改正断念「長期収容は課題」　上川法相 - 日本経済新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -403,12 +406,12 @@
         
         <div class="source-desc">上川陽子法相は21日の記者会見で、与党が今国会成立を断念した外国人の施設への長期収容を防ぐ出入国管理法改正案を巡り「長期収容は喫緊の課題だ」と述べた。今後の法案の扱いについては「答えるのは難しい」</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jlaf.jp/wp-content/uploads/2021/04/政府による入管法の改悪に断固反対し廃案を求める声明　2021.4.1.pdf" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jlaf.jp/wp-content/uploads/2021/04/政府による入管法の改悪に断固反対し廃案を求める声明　2021.4.1.pdf" target="_blank" rel="noopener">政府による入管法の改悪に断固反対し廃案を求める声明（自由法曹団）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">政府による入管法の改悪に断固反対し廃案を求める声明（自由法曹団）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -419,7 +422,7 @@
         
         <div class="source-desc">2021年2月19日に閣議決定・国会提出された入管法改正案（監理措置の創設、送還停止効の例外、送還忌避への刑事罰）に反対し廃案を求める自由法曹団の声明。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

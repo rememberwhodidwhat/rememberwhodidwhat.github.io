@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -382,10 +385,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://ishinpedia.com/archives/2235" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://ishinpedia.com/archives/2235" target="_blank" rel="noopener">愚直？まっすぐに過ぎて誤解？木刀などで数十回殴打する体罰で部員が重症。有罪判決を受けた和歌山県議員 浦平氏チラシがネットで大炎上<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">愚直？まっすぐに過ぎて誤解？木刀などで数十回殴打する体罰で部員が重症。有罪判決を受けた和歌山県議員 浦平氏チラシがネットで大炎上</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -396,12 +399,12 @@
         
         <div class="source-desc">「愚直に歩んできた」「真っ直ぐすぎるが故に誤解もされた」「こんな社会でいいのか」 などと書かれた、和歌山県議会議員の浦平美博氏のチラシでSNSが大炎上している。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://smart-flash.jp/sociopolitics/345540/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://smart-flash.jp/sociopolitics/345540/" target="_blank" rel="noopener">日本維新の会、参院選候補者の元高校教師に「体罰で有罪」の過去“美談化”チラシの文言に集まる疑問<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">日本維新の会、参院選候補者の元高校教師に「体罰で有罪」の過去“美談化”チラシの文言に集まる疑問</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -410,12 +413,12 @@
           2025-05-18
         </div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.pref.wakayama.lg.jp/gijiroku/d00215412.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.pref.wakayama.lg.jp/gijiroku/d00215412.html" target="_blank" rel="noopener">令和5年12月和歌山県議会定例会会議録（浦平美博の発言を含む）<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">令和5年12月和歌山県議会定例会会議録（浦平美博の発言を含む）</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -424,7 +427,7 @@
           
         </div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -435,9 +438,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

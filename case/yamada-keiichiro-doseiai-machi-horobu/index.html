@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -379,10 +382,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.kanaloco.jp/news/government/article-1025400.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.kanaloco.jp/news/government/article-1025400.html" target="_blank" rel="noopener">横浜の維新市議が性的少数者を差別 「同性愛で街滅ぶ」逸話引用 時代の正体 ＬＧＢＴＱ＋考 | カナロコ by 神奈川新聞<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">横浜の維新市議が性的少数者を差別 「同性愛で街滅ぶ」逸話引用 時代の正体 ＬＧＢＴＱ＋考 | カナロコ by 神奈川新聞</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -393,12 +396,12 @@
         
         <div class="source-desc">開会中の横浜市会第３回定例会で、日本維新の会の山田桂一郎市議（６０）がＬＧＢＴなど性的少数者への理解を進める学校教育に関する一般質問で、同性愛者の存在などで街が滅ぶとした逸話を引用した。山田氏は神奈川新聞社の取材に対し、「同性愛はおかしく…</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://fairs-fair.org/news/lgbtqnews2023" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://fairs-fair.org/news/lgbtqnews2023" target="_blank" rel="noopener">2023年「LGBTQニュース」まとめ<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">2023年「LGBTQニュース」まとめ</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -409,7 +412,7 @@
         
         <div class="source-desc">一般社団法人fairによる2023年の性的マイノリティ関連ニュース（法制度・政治中心）の月別まとめ。</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
@@ -420,9 +423,9 @@
     <h2 class="section-title">関連コラム</h2>
     <div class="source-list">
       
-      <div class="source-card">
-        <div class="source-title"><a href="../../column/ishin_map_japan/">維新の会 不祥事マップ（全国編）</a></div>
-      </div>
+      <a class="source-card" href="../../column/ishin_map_japan/">
+        <div class="source-title">維新の会 不祥事マップ（全国編）</div>
+      </a>
       
     </div>
   </div>

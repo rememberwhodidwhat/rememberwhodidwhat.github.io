@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -392,10 +395,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://newsdig.tbs.co.jp/articles/-/173685?display=1" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://newsdig.tbs.co.jp/articles/-/173685?display=1" target="_blank" rel="noopener">高市大臣「大陸という言葉を私は使わない」　県議の“炎上”ツイート「国葬反対8割は大陸、高市先生がお伝えいただいた」を否定 | TBS NEWS DIG (1ページ)<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">高市大臣「大陸という言葉を私は使わない」　県議の“炎上”ツイート「国葬反対8割は大陸、高市先生がお伝えいただいた」を否定 | TBS NEWS DIG (1ページ)</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -406,12 +409,12 @@
         
         <div class="source-desc">安倍元総理の国葬について、高市大臣が「反対のSNS発信の8割が隣の大陸からだった」と発言したとされる問題。10月7日、高市大臣は「大陸という言葉を私は使わない」と発言を否定しました。2日にツイッターで投稿し… (1ページ)</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.jcp.or.jp/akahata/aik22/2022-10-06/2022100604_04_0.html" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.jcp.or.jp/akahata/aik22/2022-10-06/2022100604_04_0.html" target="_blank" rel="noopener">「国葬反対８割、隣の大陸」/自民・三重県議が差別助長発言| 「しんぶん赤旗」<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">「国葬反対８割、隣の大陸」/自民・三重県議が差別助長発言| 「しんぶん赤旗」</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -422,7 +425,7 @@
         
         <div class="source-desc">国民の６割が反対した安倍晋三元首相の「国葬」強行について、自民党の小林貴虎三重県議が自身のツイッターで、反対するＳＮＳ上の発信は「８割が隣の大陸から」と投稿したことから、「悪質なデマ」「差別や偏見を助</div>
         
-      </div>
+      </a>
       
     </div>
   </div>

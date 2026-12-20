@@ -232,6 +232,10 @@
     transition: background 0.15s;
   }
   .source-card:hover { background: var(--wash); }
+  a.source-card { display: block; color: inherit; text-decoration: none; }
+  a.source-card:hover { color: inherit; }
+  a.source-card .source-title-text { text-decoration: underline; text-underline-offset: 0.15em; }
+  a.source-card:hover .source-title-text { color: var(--shu-text); }
 
   .source-title {
     font-size: 0.9rem;
@@ -239,7 +243,6 @@
     color: var(--ink);
     margin-bottom: 4px;
   }
-  .source-title a:hover { opacity: 0.8; }
   .source-title .ext-icon { font-size: 0.7rem; margin-left: 4px; opacity: 0.7; }
 
   .source-meta {
@@ -385,10 +388,10 @@
     <h2 class="section-title">出典</h2>
     <div class="source-list">
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.47news.jp/15048934.html?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=api" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.47news.jp/15048934.html?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=api" target="_blank" rel="noopener">【速報】首相、消費税減税の財源示さず<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">【速報】首相、消費税減税の財源示さず</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -399,12 +402,12 @@
         
         <div class="source-desc">高市首相は衆院代表質問で、消費税減税と併せて導入する所得連動型の支援金について「市場の信認を得られる ...</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://news.web.nhk/newsweb/na/nd-20261008de56492" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://news.web.nhk/newsweb/na/nd-20261008de56492" target="_blank" rel="noopener">首相“消費税減税財源は財政需要踏まえ予算編成全体で検討”<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">首相“消費税減税財源は財政需要踏まえ予算編成全体で検討”</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -415,12 +418,12 @@
         
         <div class="source-desc">【NHK】国会では、衆議院本会議で2日目の代表質問が行われ、高市総理大臣は、食料品の消費税減税の財源について、安全保障関連の予算などほかの財政需要も踏まえて予算編成全体を見据えて検討していく考えを示しました。</div>
         
-      </div>
+      </a>
       
-      <div class="source-card">
+      <a class="source-card" href="https://www.hokkaido-np.co.jp/article/1386544/" target="_blank" rel="noopener">
         <div class="source-title">
           
-          <a href="https://www.hokkaido-np.co.jp/article/1386544/" target="_blank" rel="noopener">消費減税や支援金の財源　説明避ける首相　曖昧答弁を連発、自民から批判も：北海道新聞デジタル<span class="ext-icon">↗</span></a>
+          <span class="source-title-text">消費減税や支援金の財源　説明避ける首相　曖昧答弁を連発、自民から批判も：北海道新聞デジタル</span><span class="ext-icon">↗</span>
           
         </div>
         <div class="source-meta">
@@ -431,7 +434,7 @@
         
         <div class="source-desc">高市早苗首相は臨時国会で、焦点の一つである飲食料品の消費税減税と所得連動型の「就業者負担軽減支援金」を巡り、根幹部分の説明を避けている。具体的な財源に加え、支援金の対象者や給付額の方針も示さず、論点が...</div>
         
-      </div>
+      </a>
       
     </div>
   </div>
