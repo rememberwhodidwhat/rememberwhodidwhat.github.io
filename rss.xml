@@ -6,7 +6,7 @@
   <atom:link href="https://rememberwhodidwhat.github.io/rss.xml" rel="self" type="application/rss+xml" />
   <description>政治家・団体の言動・事件を出典付きで記録するサイトの更新情報</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 21 Dec 2026 14:49:40 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 16:12:25 +0900</lastBuildDate>
   <item>
     <title>麻生太郎が衆院選の街頭演説で「いざとなったらやり返すという国民的合意も必要だ」と述べた</title>
     <link>https://rememberwhodidwhat.github.io/case/aso-taro-yarikaesu-kokuminteki-goi/</link>
@@ -273,6 +273,15 @@
     <description>都議会の会派「ミライ会議」の森愛都議（大田区選出）が代表を務める政治団体などは、2023年4月の大田区長選と6月の都議補選の際に共産党と立憲民主党側から受けた寄付金計260万円を、2023年の政治資金収支報告書に記載していなかった。
 森は都議会自民党の裏金問題を受けて設置された都議会政治倫理条例検討委員会の委員を務めていた。2025年5月に東京新聞の指摘を受けて「気づいてなかった。すみません」と述べ、報告書を訂正するとした。（発生日: 2023年）</description>
     <category>金銭問題</category>
+  </item>
+  <item>
+    <title>松井一郎が衆院選陣営の運動員逮捕に「候補者の責任であり除名だ」と述べた後に上西小百合ら4人を厳重注意にとどめた</title>
+    <link>https://rememberwhodidwhat.github.io/case/matsui-ichiro-ishin-vote-buying-reprimand-2013/</link>
+    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/matsui-ichiro-ishin-vote-buying-reprimand-2013/</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    <description>2012年12月の衆院選で京都1区の田坂幾太の陣営の運動員が逮捕された翌日の12月19日、日本維新の会の松井一郎幹事長（大阪府知事）は「事実であれば候補者の責任であり、除名だ」と述べた。その後、上西小百合・桜内文城・足立康史の陣営でも運動員が相次いで逮捕されると、12月21日には「候補者本人が（違反を）知っていて、連座制が適用されるのであれば即、除名だ」と条件を付けた。2013年1月15日、松井は、運動員が起訴されるなどした上西・足立・桜内の3衆院議員と落選した田坂を厳重注意処分にする考えを示し、「候補者の監督不行き届きだ」と述べた。（発生日: 2013年1月15日）</description>
+    <category>矛盾発言</category>
+    <category>不正人事</category>
   </item>
   <item>
     <title>杉田水脈（自民）が法務局から人権侵犯を認定されたにもかかわらず「人権侵犯の認定は受けておりません」と述べた</title>
@@ -945,14 +954,6 @@ BPOの放送倫理検証委員会は2009年、面会後の改編を「乱暴で�
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
     <description>大阪維新の会の松浪武久大阪府議の政治団体のうち、「松浪武久を応援する会」が2018年分、「松浪たけひさ後援会」が2016〜18年分の政治資金収支報告書を期限までに大阪府選挙管理委員会に提出していなかった。大阪維新の会は2020年1月に松浪を半年間の会員資格停止処分とし、同年2月4日に報じられた。（発生日: 2020年2月4日）</description>
     <category>違法行為</category>
-  </item>
-  <item>
-    <title>松浪健太が支部長を務める自民党支部が暴力団関係企業から計約60万円の政治献金を受けた</title>
-    <link>https://rememberwhodidwhat.github.io/case/matsunami-kenta-boryokudan-kenkin/</link>
-    <guid isPermaLink="true">https://rememberwhodidwhat.github.io/case/matsunami-kenta-boryokudan-kenkin/</guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
-    <description>松浪健太衆院議員が支部長を務める自民党大阪府第10選挙区支部は、2005〜2010年に大阪府高槻市の建設会社から年6万〜12万円、計約60万円の政治献金を受けていた。この建設会社は、経営者が暴力団山口組系幹部の口座に約3年半で計約2700万円を送金していたとして、2010年10月に府警の通報を受けた大阪府から入札参加を外されていた。松浪は「暴力団と関係があると知っていれば献金は受けなかった。返金を検討する」と述べた。（発生日: 2011年6月13日）</description>
-    <category>金銭問題</category>
   </item>
 </channel>
 </rss>
