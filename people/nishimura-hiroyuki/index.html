@@ -1,0 +1,2898 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+(function () {
+  try {
+    var stored = localStorage.getItem('theme');
+    if (stored === 'light' || stored === 'dark') {
+      document.documentElement.dataset.theme = stored;
+    }
+  } catch (e) {}
+})();
+</script>
+<title>西村博之 行動・発言 年表</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+<meta name="description" content="西村博之が行動主体となった事件・発言の記録。66件を年表で掲載。">
+<link rel="canonical" href="https://rememberwhodidwhat.github.io/people/nishimura-hiroyuki/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="誰が何をしたか覚えていよう">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="西村博之 行動・発言 年表">
+<meta property="og:description" content="西村博之が行動主体となった事件・発言の記録。66件を年表で掲載。">
+<meta property="og:url" content="https://rememberwhodidwhat.github.io/people/nishimura-hiroyuki/">
+<meta property="og:image" content="https://rememberwhodidwhat.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="誰が何をしたか覚えていよう">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="西村博之 行動・発言 年表">
+<meta name="twitter:description" content="西村博之が行動主体となった事件・発言の記録。66件を年表で掲載。">
+<meta name="twitter:image" content="https://rememberwhodidwhat.github.io/twitter-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "西村博之", "url": "https://rememberwhodidwhat.github.io/people/nishimura-hiroyuki/"}</script>
+<style>
+  /* 色の正本。値と使い分けは build/DESIGN.md を参照。
+   light-dark() の第1引数がライト、第2引数がダーク。 */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { color-scheme: dark; }
+}
+:root {
+  --paper:     light-dark(#FFFFFF, #141414);
+  --ink:       light-dark(#141414, #EDEDED);
+  --ink-muted: light-dark(#5C5C5C, #A3A3A3);
+  --rule:      light-dark(#D9D9D9, #333333);
+  --wash:      light-dark(#F2F2F2, #1F1F1F);
+  --shu:       #E8380D;
+  --shu-text:  light-dark(#C42D0A, #F2643F);
+}
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* ── Header ── */
+  header {
+    position: relative;
+    padding: 48px 40px 32px;
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper);
+  }
+
+  .obsidian-link {
+    position: absolute;
+    top: 66px;
+    right: 24px;
+    font-size: 0.72rem;
+    color: var(--ink-muted);
+    padding: 5px 12px;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    background: var(--paper);
+    white-space: nowrap;
+  }
+  .obsidian-link:hover { color: var(--ink); border-color: var(--accent); }
+
+  .header-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+    margin-bottom: 16px;
+  }
+  .header-nav a:hover { color: var(--ink); }
+  .header-nav .sep { color: var(--rule); }
+
+  header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+  }
+
+  header h1 .subtitle {
+    color: var(--ink-muted);
+    font-weight: 400;
+  }
+
+  header .meta {
+    margin-top: 8px;
+    color: var(--ink-muted);
+    font-size: 0.85rem;
+  }
+
+  .share-buttons { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+  footer .share-buttons { justify-content: center; margin-top: 0; margin-bottom: 14px; }
+  .share-label { font-size: 0.8rem; color: var(--ink-muted); margin-right: 4px; }
+  .share-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; border-radius: 3px;
+    background: var(--wash); border: 1px solid var(--rule);
+    cursor: pointer; text-decoration: none;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .share-btn svg { width: 20px; height: 20px; }
+  .share-btn.share-x { color: #1d9bf0; }
+  .share-btn.share-bluesky { color: #0085ff; }
+  .share-btn.share-threads { color: var(--ink); }
+  .share-btn.share-line { color: #06c755; }
+  .share-btn.share-facebook { color: #1877f2; }
+  .share-btn.share-hatena { color: #00a4de; }
+  .share-btn.share-copy { color: var(--ink-muted); }
+  .share-btn.share-x:hover { background: rgba(29, 155, 240, 0.15); border-color: rgba(29, 155, 240, 0.4); }
+  .share-btn.share-bluesky:hover { background: rgba(0, 133, 255, 0.15); border-color: rgba(0, 133, 255, 0.4); }
+  .share-btn.share-threads:hover { background: var(--wash); }
+  .share-btn.share-line:hover { background: rgba(6, 199, 85, 0.15); border-color: rgba(6, 199, 85, 0.4); }
+  .share-btn.share-facebook:hover { background: rgba(24, 119, 242, 0.15); border-color: rgba(24, 119, 242, 0.4); }
+  .share-btn.share-hatena:hover { background: rgba(0, 164, 222, 0.15); border-color: rgba(0, 164, 222, 0.4); }
+  .share-btn.share-copy:hover { background: var(--wash); color: var(--ink); }
+  .share-btn.share-copy.copied { color: #55b07a; border-color: #55b07a; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+  }
+
+  .legend-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ── Timeline ── */
+  main {
+    padding: 40px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .timeline {
+    position: relative;
+    padding-left: 28px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: var(--rule);
+  }
+
+  /* ── Event card ── */
+  .event {
+    display: block;
+    position: relative;
+    margin-bottom: 20px;
+    padding: 14px 16px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--accent, var(--ink-muted));
+    border-radius: 3px;
+    transition: background 0.15s;
+  }
+
+  .event:hover { background: var(--wash); }
+
+  .event::before {
+    content: '';
+    position: absolute;
+    left: -22px;
+    top: 18px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent, var(--ink-muted));
+    border: 2px solid var(--paper);
+  }
+
+  .event-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .event-main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .event-title-row {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+
+  .event-date {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--ink-muted);
+    white-space: nowrap;
+  }
+
+  .event-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  .event-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 6px;
+  }
+
+  .tag {
+    display: inline-block;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 2px 6px;
+    border-radius: 3px;
+    white-space: nowrap;
+  }
+
+  .event-body {
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    line-height: 1.75;
+    white-space: pre-line;
+  }
+
+  .event-status {
+    flex-shrink: 0;
+  }
+
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.66rem;
+    font-weight: 700;
+    padding: 4px 11px;
+    border-radius: 3px;
+    white-space: nowrap;
+  }
+
+  .status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  
+
+  
+
+  .sort-btn {
+    margin-top: 12px;
+    padding: 5px 14px;
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+    background: transparent;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .sort-btn:hover { color: var(--ink); border-color: var(--ink-muted); }
+  .sort-btn.active-buzz { color: var(--ink); border-color: var(--ink); }
+  
+
+  /* ── Footer ── */
+  footer {
+    margin-top: 60px;
+    padding: 20px 40px;
+    border-top: 1px solid var(--rule);
+    font-size: 0.72rem;
+    color: var(--ink-muted);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<button id="theme-toggle" class="theme-toggle" type="button" title="ライト/ダークモード切り替え" aria-label="ライト/ダークモード切り替え">
+  <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+</button>
+<style>
+  .theme-toggle {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 1000;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 3px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    color: var(--ink);
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .theme-toggle:hover { background: var(--wash); border-color: var(--ink-muted); }
+  .theme-toggle svg { width: 18px; height: 18px; display: block; }
+  /* 押すと切り替わる先のモードのアイコンを出す（ライト表示中は月、ダーク表示中は太陽） */
+  .theme-toggle .icon-sun { display: none; }
+  :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+  :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .icon-sun { display: block; }
+    :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
+  }
+</style>
+<script>
+(function () {
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var root = document.documentElement;
+    var current = root.dataset.theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = current === 'light' ? 'dark' : 'light';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+})();
+</script>
+
+<header>
+  
+  <div class="header-nav">
+    <a href="../../">← トップに戻る</a><span class="sep">|</span>
+    <a href="../../people/">人物一覧</a><span class="sep">|</span>
+    <a href="../../organization/">団体一覧</a><span class="sep">|</span>
+    <a href="../../events/">事件一覧</a>
+  </div>
+  <h1>西村博之 <span class="subtitle">行動・発言 年表</span></h1>
+  <div class="meta">収録件数: 66 件</div>
+  
+  
+  
+  
+  <div class="legend">
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>矛盾発言
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>事実誤認
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>排外主義
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>女性差別
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>侮辱的発言
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>市民監視
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#5f5f72, #b0b0c2)"></div>政党結成・離党
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>不適格就任
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>弱者攻撃
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>福祉拡充反対
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>有害コンテンツ放置
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>ヘイト扇動
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>虚偽発言・印象操作
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>金銭問題
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>根拠不明発言
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>組織事故
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>核武装推進
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>障害者差別
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>性的マイノリティ差別
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>セカンドレイプ
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>民族差別
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>脱法行為
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>詭弁
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>致死
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>民意軽視
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>情報隠蔽
+    </div>
+    
+    <div class="legend-item">
+      <div class="legend-dot" style="background:light-dark(#c62828, #ff7b7b)"></div>著作権侵害
+    </div>
+    
+  </div>
+  
+</header>
+
+<main>
+  <div class="timeline">
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-no-penalty-politicians-contradiction/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20261220" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年12月20日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が自らの賠償金の不払いを棚に上げ公約を守らない政治家を「ペナルティーもないので、やりたい放題」と批判した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">矛盾発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2026年12月20日、泉房穂参院議員と設立した政治団体「ひろゆき＆いずみ新党（仮）」の都内での会見後、公約を守らない政治家について「公約を実現しなくても別にペナルティーもないので、やりたい放題」と批判した。同月22日の名古屋市での会見でも、愛知県知事の大村秀章について「16年約束を守らない人を信用できますか？」と述べた。
+西村自身は「2ちゃんねる」をめぐる裁判で命じられた賠償金について、2007年に「支払わなくてもどうということはないので支払わない。払わせる法律がない」と述べ、支払いを拒んでいた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-technical-intern-japanese-budget/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20261220" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年12月20日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が外国人の子どもへの支援を柱とする日本語教育予算を「技能実習生の日本語教室に100億円使う」と誤って説明し実習生を増やすなと訴えた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">事実誤認</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">排外主義</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">文部科学省は2027年度予算案で、日本で暮らす外国人への日本語教育支援に112億円を計上する方向で調整した。柱は来日直後の子どもが通う初期日本語指導教室の支援や、学校の日本語指導の教員の追加だった。西村博之は2026年12月、X（旧Twitter）に「技能実習生とか増やさなければ、必要なかった112億円じゃない？」と投稿した。
+同月20日には「政府は技能実習生の日本語教室に100億円使う」と書き、「日本人の税金は高くなり、日本人の失業者が増える」「外国人技能実習生を増やしちゃダメ」と主張した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-female-announcers-no-ability/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20261023" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年10月23日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）がテレビ各局の女性アナウンサーに「実力で受かった人なんて１人もいないんじゃないですか」と決めつけた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">女性差別</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2026年10月23日に公開されたYouTube番組「ビューティースタジアム」で、各局の女性アナウンサーの印象を問われ、「実力で受かった人なんて１人もいないんじゃないですか」と述べた。
+司会の藤森慎吾に「暴論を言うな」とたしなめられると、「素人同然のフレッシュさを売りにして出てくるじゃないですか」と反論した。出演していた元フジテレビアナウンサーの高橋真麻には「コネでしょ」と述べた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-expired-license-photo-database/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20261022" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年10月22日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が神奈川県警による失効免許証の顔写真の流用を「なんで問題なのかわからない」と擁護しデータベース化まで求めた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">市民監視</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">神奈川県警が、更新時に回収した失効運転免許証の顔写真を警備部門の捜査に流用していた問題について、西村博之は2026年10月22日、X（旧Twitter）に「捜査の為に免許証写真を使うのがなんで問題なのかわからない」と投稿した。「写真データをデジタル化してデータベースに入れとくべき」とも書いた。
+西村が引用した記事は、免許行政のために集めた情報の目的外利用に当たり、個人情報保護法に抵触する可能性が高いという警察庁の説明を伝えていた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-shogi-women-weaker/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20261012" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年10月12日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が「過去に女性の棋士が居ないのは、女性が男性より弱かったから」「将棋は男性が向いてる」と競技人口の差を無視して決めつけた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">女性差別</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">女流棋士の西山朋佳が女性初の棋士になると表明したことを受け、西村博之は2026年10月12日、X（旧Twitter）に「過去に女性の棋士が居ないのは、女性が男性より弱かったからです」と投稿した。同月26日には「過去に女性棋士は居なかったので、将棋は男性が向いてる」と書いた。
+競技人口の差を指摘されると、「参加人数が少なくても、比率で考えれば女性棋士が出てるはずです」と返した。日本将棋連盟会長を務めた羽生善治は2018年、男女の差は「人口の差ですね。やっている人の数が違います」と説明している。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/izumi-fusaho-nishimura-hiroyuki-new-party/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20260727" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年7月27日</span>
+            <span class="event-title">泉房穂（無所属・参院議員）と西村博之（2ちゃんねる開設者）が「ひろゆき＆いずみ新党（仮）」を設立し共同代表に就いた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#5f5f72, #b0b0c2) 22%, transparent); color: light-dark(#5f5f72, #b0b0c2); border: 1px solid color-mix(in srgb, light-dark(#5f5f72, #b0b0c2) 55%, transparent);">政党結成・離党</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">不適格就任</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">「2ちゃんねる」開設者の西村博之と参院議員の泉房穂は2026年7月27日、政治団体「ひろゆき＆いずみ新党（仮）」の設立を東京都選挙管理委員会に届け出て、共同代表に就いた。2027年春の統一地方選で、都内の区長選などへの候補者の擁立や支援を目指す。
+西村は「2ちゃんねる」をめぐる賠償金の踏み倒しを公言し、2025年にも中傷被害者への制裁金の支払いを拒んでいた。泉は同年10月21日の会見で「ひろゆきさんは政治家に向いている」と述べた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>継続中
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-fukushima-radiation-joke/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20260701" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年7月1日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が福島出身の学生が外国人講師に「放射能で光ると思った」と言われた件に「許容範囲は、広げるべき」と差別の容認を求めた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2026年7月1日、福島県出身の女子学生が外国人講師に「放射能を浴びているから電気を消すと光ると思った」と言われて体調を崩したという2017年のニュースを引用し、X（旧Twitter）に「差別的発言が良く無いのは確定」としながら、「外国で放射線ジョークや人種差別ジョークはザラにある」「実用的な外国語を学ぶなら、許容範囲は、広げるべきだと思う」と書いた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-elderly-care-royal-privilege/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20260506" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年5月6日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が自力で食事のできない高齢者への介助は「昔は王侯貴族の特権」とし「高齢者全員に介護者が宛がわれるべき」という考え方は間違いだと投稿した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">弱者攻撃</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">福祉拡充反対</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2026年5月6日、医療費の負担増を「受け入れられない」と答えた人が68%だったとするNHKの世論調査の記事を引用し、X（旧Twitter）に「自分で食事をすることが出来ない高齢者の為に、料理をして口まで運んでくれる従者が居るのは、昔は王侯貴族の特権」と投稿した。
+続けて「社会保障費の負担が出来ないなら、従者が雇えないのは当然。『高齢者全員に介護者が宛がわれるべき』という考え方が、そもそもの間違い」と書いた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-yasukuni-photo-false-claim/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20260400" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年4月</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が靖国神社で写真を撮った神谷宗幣を「撮影禁止の場所で撮影してる模様」と誤って批判した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">事実誤認</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">参政党代表の神谷宗幣が靖国神社での集合写真をX（旧Twitter）に投稿したことに対し、西村博之は「撮影禁止の場所で撮影してる模様。敬意を表してるんじゃなくて、数字稼ぎに使ってる感」と投稿した。神谷は撮影してよい場所を確認していると反論し、謝罪を求めた。
+靖国神社は2026年4月24日、拝殿前での参拝記念の撮影に申請や許可は必要ないと発表した。西村は翌25日、推測が誤りだったとして謝罪し、発言を撤回した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪・撤回済み
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-foreigners-welfare-go-home/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20260326" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年3月26日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が生活保護をめぐり日本で生まれ育った外国籍の人も「金がない在日外国人は母国に帰って」と投稿した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">排外主義</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2026年3月26日、X（旧Twitter）で、日本で生まれ育ち日本語しか話せない外国籍の人への生活保護にも反対かと問われ、「金がない在日外国人は母国に帰って、母国語を勉強するか日本国籍に帰化する選択肢があります」と答えた。
+2025年6月の「ABEMA Prime」でも、生活保護の申請が増えることは肯定する一方、「外国人は働けないのであれば強制送還すべき」と述べていた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-sweden-deport-immigrants/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20260325" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年3月25日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が「まっとうな生活」を送れないとみなした移民を国外追放するスウェーデンの法案に「日本もやって良いんちゃう？」と賛同した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">排外主義</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">スウェーデン政府は2026年3月24日、移民に「まっとうな生活」を義務付け、違反した場合は国外追放とする法案を提出すると発表した。犯罪に限らず、借金の返済を怠ることや税金の滞納も違反の例に挙げられ、人権団体は定義が曖昧すぎると批判した。
+西村博之は翌25日、この報道を引用してX（旧Twitter）に「日本もやって良いんちゃう？」と投稿した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-4chan-ofcom-fine/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20260319" data-amount="109829200">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年3月19日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が所有する4chanが子どもをポルノから守る年齢確認を怠って英当局から52万ポンドの罰金を科され支払いも拒んだ</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">英国の通信規制機関Ofcomは2026年3月、西村博之が所有する匿名掲示板「4chan」に、オンライン安全法違反で計52万ポンドの罰金を科した。内訳は、子どもがポルノを見るのを防ぐ年齢確認の未実施が45万ポンド、違法コンテンツのリスク評価の未実施が5万ポンド、利用者を犯罪的なコンテンツから守る方法の説明の不備が2万ポンドだった。
+4chanはそれまでの罰金の支払いもすべて拒んでおり、弁護士は「米国では法律に違反していない」と主張して、ハムスターのAI生成画像を返した。4chanの運営会社は、Ofcomの措置は憲法上の権利の侵害だと米国で訴えていたが、米連邦地裁は同年9月、この件を判断する管轄権がないとして訴えを退けた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>継続中
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-henoko-boat-accident-hate/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20260317" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2026年3月17日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が辺野古沖の抗議船の転覆事故を受け「辺野古基地反対運動家が人を殺すのは何人目？」と投稿した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">ヘイト扇動</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">2026年3月16日、沖縄県名護市の辺野古沖で、平和学習で訪れた高校生らを乗せた基地建設に反対する抗議船2隻が転覆し、女子高校生と船長の2人が死亡した。
+西村博之は翌17日、X（旧Twitter）で、安全基準を守っていない抗議船に乗せられて女子高校生が亡くなったとしたうえで、「辺野古基地反対運動家が人を殺すのは何人目？」と投稿した。この投稿は19日時点で431万回以上表示された。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-rehacq-denies-settlement-debt/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20250628" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2025年6月28日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるの中傷被害者との和解に違反して負った制裁金を「債務が存在しない」と偽り支払いを拒んだ</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">虚偽発言・印象操作</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">金銭問題</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">犯罪の被害に遭い、加害者に「2ちゃんねる」で中傷された女性は2003年6月、管理人の西村博之と、投稿者のIPアドレスの開示などを条件に裁判上の和解をした。西村は50件以上のうち3件しか開示せず、裁判所は2004年1月、履行しない場合に1日10万円を支払うよう命じたが、西村は支払わなかった。
+西村はYouTube番組「ReHacQ」で未払いの賠償金を支払う企画に出演したが、女性への債務は存在しないと繰り返し主張した。2025年6月28日の配信時には「判決は出ておらず、和解正本は出てこない」と書き込んだが、和解調書は存在し、確定判決と同じ効力がある。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-obey-court-ruling-outburst/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20250519" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2025年5月19日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるの裁判の判決を無視し続けたにもかかわらず「判決に従わないのがおかしいだろ！」とフリーライターを怒鳴った</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">矛盾発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">2025年5月19日に公開されたYouTube番組「ReHacQ」の動画に、未払いの賠償金を支払う企画に出演した西村博之が、東京高裁前でフリーライターの清義明と口論する場面が収められた。西村は判決文を読むよう清に求め、「判決に向かって動くのが法治国家」と述べ、清が「しつこいよお前！　いい加減にしろお前！」と怒鳴って拒むと、「判決に従わないのがおかしいだろ！」と怒鳴り返した。
+西村自身は2007年、「2ちゃんねる」をめぐる判決で命じられた賠償金を「支払わなくてもどうということはないので支払わない」と述べ、支払いを拒んでいた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-adachi-ward-regional-prejudice/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20250502" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2025年5月2日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が剣道指導員による女児への傷害事件を「やっぱり、足立区だった」と投稿し「異常者を放置する地域性」があると決めつけた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">根拠不明発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">東京都足立区の剣道教室で、元指導員が小学1年の女児の頭を木刀でたたいて脳震盪などのけがをさせたとして書類送検された。西村博之は2025年5月2日、この報道を引用し、X（旧Twitter）に「やっぱり、足立区だった。。。」と投稿した。
+根拠を問う声が寄せられると、データは挙げず、「『やっぱり、足立区』に文句を言うより、異常者を放置する地域性を解決するのが先でしょ」と返した。2023年1月にも「足立区民が全員犯罪者ではないです。半分ぐらいです」と投稿していた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-4chan-data-breach/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20250414" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2025年4月14日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が所有する4chanが古いソフトウェアを更新せずに使い続けてハッキングされ管理スタッフや利用者の情報を流出させた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">組織事故</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之が所有する匿名掲示板「4chan」は2025年4月14日にハッキングを受け、ソースコードや、投稿を管理するボランティアの一覧などが流出した。スタッフの一人は、有料会員の個人情報も盗まれたとみられると取材に答えた。
+4chanは同月25日の公式ブログで、古いソフトウェアを悪用されたと説明し、被害は「壊滅的」だとした。古いOSやコードを適時に更新できなかったことを認め、原因は人手不足と、広告主や決済業者が外部の圧力に屈して資金が絶たれたことだとした。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-nuclear-armament/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20250320" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2025年3月20日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）がトランプ大統領の容認発言を理由に「日本も核武装した方が良い派のおいらです」と核武装を主張した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">核武装推進</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2025年3月20日、X（旧Twitter）に「アメリカが日本を守る確証が無くなり、トランプ大統領が日本の核保有を許容してるので、日本も核武装した方が良い派のおいらです」と投稿した。
+同年7月10日にも、米国依存から自立する努力が必要だとする首相の石破茂の発言を報じた記事を引用し、「日本も核武装しちゃいますか！」と投稿した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-kurdish-girl-return-home/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20250125" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2025年1月25日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が在留資格を失い小学校を除籍されたクルド人女児は「速やかに家族ともども母国に帰国して貰うのが優しさだ」と投稿した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">排外主義</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">さいたま市教育委員会が、在留資格を失ったクルド人の女児（11）を市立小学校から除籍していた問題で、西村博之は2025年1月25日までに、X（旧Twitter）に「在留資格がないので、親に収入がなく、言葉も通じない環境に子供を居させるより、速やかに家族ともども母国に帰国して貰うのが優しさだと思います」と投稿した。
+文部科学省は子どもの権利条約に基づき、在留資格がなくても住所を確認できれば学校に受け入れるよう自治体に指導している。市教委は1月24日に「国の指導について認識不足だった」と謝罪し、女児の復学を認めるとしていた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-fuwachan-developmental-disorder/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20240806" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2024年8月6日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が暴言を投稿したタレントのフワちゃんを社労士法人のブログを根拠に「発達障害という事でいいんじゃないの？」と決めつけた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">障害者差別</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">タレントのフワちゃんが別の芸人に「死んでください」などと書いた投稿が問題になっていた2024年8月6日、西村博之はX（旧Twitter）に「発達障害という事でいいんじゃないの？」と投稿した。
+根拠として引用したのは、障害年金の審査での「不適応行動」の例に「周囲の人に恐怖や強い不安を与える行為」を挙げた社会保険労務士法人のブログで、「恐怖や不安は与えたでしょ」と書き添えた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-imane-khelif-false-claim/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20240801" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2024年8月1日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が女性として生まれたボクシング選手イマネ・ヘリフを「元男性」と決めつけるデマを投稿した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">虚偽発言・印象操作</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">性的マイノリティ差別</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2024年8月1日、パリ五輪のボクシング女子に出場したアルジェリアのイマネ・ヘリフについて、X（旧Twitter）に「元男性が、女子オリンピックボクシングに参加」「トランスジェンダーは、トランスジェンダーであって、女性ではない」と投稿した。投稿は翌日夕方までに2000万回以上表示された。
+海外メディアは、ヘリフは女性として生まれ、本人もそう自認しており、男性に多いXY染色体を持つ性分化疾患だと伝えていた。性分化疾患は、出生時の性別と自認する性別が異なるトランスジェンダーとは別のものである。西村は2日、「染色体XYで女性器と金玉がある男性」が参加するのは女性の機会を奪うと書き換える「訂正」を投稿したが、謝罪はしなかった。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-ohtani-liar/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20240326" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2024年3月26日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が通訳に口座から金を盗まれた大谷翔平を根拠なく疑い「大谷さんも嘘をつく大人になってしまった」とYouTubeで決めつけた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">根拠不明発言</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">大谷翔平の通訳だった水原一平が違法賭博をめぐって解雇され、大谷は2024年3月25日の会見で関与を否定した。西村博之は翌26日に配信したYouTubeで「大谷さんも嘘をつく大人になってしまった」と述べ、「水原さんが希代のハッカーであるか、大谷さんが手伝ったか」と大谷の関与を疑った。
+米連邦検察は同年4月11日、水原が大谷の口座から1600万ドル以上を盗んだとして銀行詐欺容疑で訴追した。西村は翌12日、「憶測外れてましたー。すいませーん」と投稿した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪・撤回済み
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-kyoani-defendant-no-treatment/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20240125" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2024年1月25日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が京アニ放火殺人の被告への治療をめぐり「死刑だから助けなくていい」という判断があってもいいと投稿した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+          </div>
+          
+          
+          <div class="event-body">36人が死亡した京都アニメーション放火殺人事件で、京都地裁は2024年1月25日、全身の90％以上にやけどを負い、治療を受けて一命をとりとめた被告に死刑を言い渡した。
+西村博之はX（旧Twitter）に「死刑になるための人を助けた医療関係者の努力を考えると、『死刑だから助けなくていい』という判断があってもいいような」と投稿した。米山隆一（立憲民主党）は、判決の確定までは死刑になるか分からず、死刑囚にも人権があり病気は治療するのが法治国家だと批判した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-kokuho-uniform-error/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20231200" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2023年12月</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が国民健康保険料は全国一律だと誤った前提で米山隆一と討論した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">事実誤認</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之はYouTubeチャンネル「ReHacQ」での米山隆一（立憲民主党）との討論で、市町村が徴収する国民健康保険料は一律同額だという認識で話し、米山から地域によって保険料率や金額が変わると指摘された。
+西村は2023年12月11日のYouTube配信で、この討論を「もう早く終わらそうっていうのしか考えてなかった」と釈明した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-defamation-suicide-arrest-false/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20231114" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2023年11月14日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が誹謗中傷の被害者が自殺すると「警察官は逮捕が出来ません」「逃げ切れる」と誤った投稿をした</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">事実誤認</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">旧ジャニーズ事務所の性加害問題で被害を訴え、SNSで中傷を受けていた男性が死亡したことをめぐり、西村博之は2023年11月14日、X（旧Twitter）に「被害者が自殺すると本人が告訴出来ないので、警察官は逮捕が出来ません」「自殺まで追い込めば、罪に問われずに逃げ切れる事になります」と投稿した。
+刑事訴訟法は、死者への名誉毀損について親族や子孫が告訴できると定めており、名誉を毀損された被害者が告訴しないまま死亡した場合も同じと定めている。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-welfare-demo-activists-aho/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20231020" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2023年10月20日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が生活保護の生存権を訴えるデモの参加者を「活動家はアホなん？」と罵った</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">弱者攻撃</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">京都市で生存権を訴えるデモがあり、参加者が生活保護での暮らしの苦しさを訴えた。西村博之は2023年10月20日、X（旧Twitter）に「働いてる人が『最後にウナギをいつ食べたかわからん』、『旅行に行く余裕もなく休日は寝てる』のを知らずに主張をするのは生活保護者への非難を増やす。活動家はアホなん？」と投稿した。
+批判を受けると、自身は「生活保護取得推進派」だとしたうえで、労働者に批判されるようなデモは「マジで逆効果だと思う」と述べた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-clothing-sexual-assault-false/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20230822" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2023年8月22日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が米国の調査の「挑発的な行動」を「挑発的な服装」とすり替え性被害の一因は被害者の服装だと主張した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">セカンドレイプ</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">虚偽発言・印象操作</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">韓国のDJのDJ SODAが性被害をめぐり「服装と性犯罪の被害は絶対に関係がない」と投稿したことに対し、西村博之は2023年8月22日、X（旧Twitter）で「ユタ州立大学の調査では性被害者の22人に1人は、挑発的な服装が被害の一因だそうです」と投稿し、「関係がない」は嘘だと主張した。
+この調査の原文は「服装」ではなく「挑発的、刺激的な行動」で、性加害者のほとんどは被害者の服装を覚えていないとも記していた。誤りを指摘された西村は「行動」には服装も含まれるとして訂正せず、「デマを流す人は、性被害者を増やしたいの？ 頭が悪いの？」と投稿した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-insults-teacher-defense-letter/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20230815" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2023年8月15日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が防衛費の増額への疑問を首相に手紙で送った小学6年生の教師を「無能だから調べ方がわからなかったのかな？」と侮辱した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">都内の私立小学校の6年生が、防衛費の増額など政府の安全保障政策への疑問をつづった手紙を岸田文雄首相に送っていたことが、2023年8月に報じられた。
+西村博之は同月15日、この報道を引用し、X（旧Twitter）に「防衛費が増えた理由は、岸田首相に手紙を書かなくても、国会答弁やニュースを見ればわかります。教師が無能だから調べ方がわからなかったのかな？」と投稿した。自身も防衛費の増額には反対だとしたうえで、「政治的主張のために子供達を利用するのは良くない」とも書いた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-refugees-by-plane/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20230707" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2023年7月7日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が日本に飛行機で来る難民申請者は「経済的に豊かで、そこまで困ってない」と決めつけ認定率が低いのは「当然」と述べた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">排外主義</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">事実誤認</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は在日クルド人をめぐるデマと難民申請を扱った「ABEMA Prime」（2023年7月7日公開）にオンラインで出演し、日本の難民認定率が低い理由について「飛行機乗って行こうっていう時点で、あなたたち結構経済的に豊かで、そこまで困ってないんじゃないですかってなる。そこで認定率が低いのも当然だと思う」と述べた。
+難民条約は迫害を受けるおそれの有無を基準とし、移動手段や経済状況は問わない。2021年の一次審査の認定率は日本が1.1%だったのに対し、同じく海で隔てられたオーストラリアは13.7%、英国は67.2%だった。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-okinawa-bedridden-parents-pension/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20230216" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2023年2月16日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が沖縄には「親を寝たきりにして年金で暮らす」構造があると誤った前提でYouTubeで主張した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">民族差別</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">事実誤認</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2023年2月16日のYouTube配信で、沖縄は「平均所得が少ないので、高齢者をなるべく生き残らせて、もらった年金を家族で使うという方が良いよね、というモチベーションが湧いてしまう構造の地域」だとし、「寝たきり老人がいるだけで、その家族は何もしないで食える」と述べた。
+沖縄タイムスは同年10月、西村が前提とした3点を検証した。「寝たきり老人が人口当たり一番多い」と「年金が多めに出てしまう」の2点は誤りで、65歳以上の人に占める要介護5の人の割合は全国平均と同じ1.63%、1人当たりの年金額は月約7万7000円で全国最下位だった。「年齢が高い高齢者はそれだけで、もらえる年金の額が多い」は不正確だった。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-defends-narita-mass-suicide-remark/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20230215" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2023年2月15日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が成田悠輔の「高齢者は集団自決」発言を本人が「まったくメタファーではない」と述べたのに「比喩で言った話」と偽って擁護した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">虚偽発言・印象操作</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">経済学者の成田悠輔が、高齢者は「集団自決、集団切腹みたいなことをすればいい」と発言していたことを、米紙ニューヨーク・タイムズが2023年2月12日付で報じた。西村博之は同月15日、Twitter（現X）で「比喩で言った話が本気で言ったかのように伝言ゲームが始まってる状況」と成田を擁護した。
+成田は2022年元日に配信された西村との対談で、この発言について問われ、「まったくメタファーではなくて」と答えていた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-not-paying-damages-is-legal/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20230201" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2023年2月1日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が辺野古の抗議を擁護する人を「違法行為や迷惑系を助長してる側」と非難しながら自身の賠償金の不払いは「合法です」と開き直った</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">脱法行為</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">詭弁</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2023年2月、回転寿司店「スシロー」での迷惑動画の記事を引用し、Twitter（現X）に「辺野古基地の交通妨害を擁護してる人たちは、違法行為や迷惑系を助長してる側だと思ってるおいらです」と投稿した。
+映画評論家の町山智浩が、判決で命じられた賠償金の踏み倒しも違法行為ではないかと指摘すると、西村は同月1日、「賠償金を払わないのは合法です。10年経つと払わなくて良いと民法に書いてありますよ。それが嫌なら法律改正すべきです」と返した。
+女性自身の取材に弁護士の河西邦剛は、判決の確定から10年で時効になるという点は「法律上間違いありません」とする一方、強制執行を免れる目的で財産を隠せば、西村の裁判当時の刑法でも罪に問われる可能性があったと説明した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-mitake-park-homeless/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20221026" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年10月26日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が渋谷の美竹公園から路上生活者を締め出した区への抗議に「その人の家に勝手に住み着いて」も「追い出さないのかな？」と投稿した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">弱者攻撃</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">詭弁</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">東京都渋谷区は2022年10月、再開発事業の準備として区立美竹公園を仮囲いで閉鎖し、そこで暮らす路上生活者の支援者が「強制的に追い出すのは許せない」と抗議した。区は民間アパートを案内したが、1人が公園に残った。
+西村博之は同月26日、Twitter（現X）に「『強制的に追い出すのは許せない』とかいう人は、その人の家に勝手に住み着いて、荷物を置き始めても追い出さないのかな？」と投稿した。「公園しか居場所が無い」という意見には「すぐにバレる嘘をつくのは、何故ですか？」と返した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-4chan-buffalo-shooting/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20221018" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年10月18日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が所有する4chanで人種差別的な投稿や暴力の呼びかけを放置し銃乱射犯の過激化を招いた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">致死</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2015年に米国の匿名掲示板「4chan」を買収して所有者となり、サイトを変えられるならもっと面白いことが起こるようにすると述べた。西村は運営をほぼ管理責任者に任せ、買収後に政治掲示板「/pol/」の人種差別的・暴力的な表現が40%増えたと米誌VICEが報じた。ニューヨーク・タイムズは、買収後の4chanの利用者がQアノン運動を生み出し、新型コロナワクチンや2020年の米大統領選の陰謀論を広めたと報じた。2022年5月14日にニューヨーク州バッファローのスーパーで黒人10人を殺害した男は、4chanが「真実」を見せてくれたと犯行声明に書いた。同州司法長官は同年10月18日の報告書で、4chanのような掲示板が男を過激化させたと結論づけた。
+WIREDが入手した内部文書によると、4chanは一部の掲示板で人種差別的な投稿を容認していることを州司法長官側に認めており、暴力の呼びかけの大半はアカウント停止に至っていなかった。2023年1月には米下院の委員会が、連邦議会議事堂襲撃を助長した役割をめぐって4chanに召喚状を出した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-gastrostomy-insurance-elderly/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20221017" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年10月17日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が「寝たきり老人の胃ろうに保険適用しません。飯が食えない老人は自費で生き残るか諦めてください」と言える政治家が必要だと投稿した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">弱者攻撃</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">福祉拡充反対</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2022年10月17日、日本の医療費が逼迫していることを理由に、「『寝たきり老人の胃ろうに保険適用しません。飯が食えない老人は自費で生き残るか諦めてください』と言える政治家が必要になります」とTwitter（現X）に投稿した。
+胃ろうは、口から食べることが難しい人の胃に管を通して栄養を補給する治療である。
+西村は2025年7月9日にも、終末期の延命措置の医療費を全額自己負担にする参政党の参院選の公約を報じた記事を引用し、X（旧Twitter）に「後期高齢者への胃ろうや外科手術は自己負担という議論はすべきかと」と投稿した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-henoko-sign-dirty-letters/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20221007" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年10月7日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が米兵に母を殺された男性が作った辺野古の抗議の看板を「汚い文字」とネット番組で侮辱した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2022年10月7日の「ABEMA Prime」で、辺野古の座り込みの日数を示す看板の横で笑顔でピースした写真について配慮を問われ、「あの看板が誰かのお墓の前だったらしません。誰かの書いた『汚い文字』じゃないですか？」と述べた。司会者は「揚げ足取りはやめてください」と制止した。
+看板を作ったのは辺野古に住む金城武政で、1974年に母を米兵に殺害されていた。金城は「どんな思いで基地に反対し、座り込みをしているのか分からないのだろう」と話した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-okinawa-grammar-hate/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20221007" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年10月7日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が「沖縄の人って文法通りしゃべれない」と差別発言をし普天間基地の周りは「もともと何にもなかった」と誤った主張をした</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">民族差別</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">事実誤認</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2022年10月7日、自身のYouTube配信で「沖縄の人って文法通りしゃべれない」「きれいな日本語にならない人の方が多い」と述べた。米軍普天間飛行場についても「周りに住宅を造っちゃった」「もともと何にもなかった」と述べたが、飛行場の区域は戦前、役場などがある宜野湾村の中心部だった。
+普天間についての発言は「たしかに言い過ぎですね。失礼しました」とした一方、沖縄の人についての発言は、批判した記事を引用して「沖縄県の人に教えて貰いました」と釈明した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-henoko-zero-days/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20221003" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年10月3日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が辺野古の座り込み抗議を「0日にした方がよくない？」と看板の横で笑顔でピースして嘲笑した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">民意軽視</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2022年10月3日、米軍キャンプ・シュワブのゲート前で、「新基地断念まで座り込み抗議 不屈 3011日」と書かれた看板の横で笑顔でピースする写真とともに、「座り込み抗議が誰も居なかったので、0日にした方がよくない？」とTwitter（現X）に投稿した。
+座り込みは工事車両が来る9時・12時・15時に合わせて行われていると説明を受けると、「書き足しておいて貰ってもいいですか？」「知らない間に辞書の意味変わりました？」と返した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-hostess-sexual-harm-blame/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20220827" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年8月27日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が香川照之の性加害報道を受け「セクハラが嫌なら風俗で働くべきではない」と被害を受けた側に責任を転嫁した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">セカンドレイプ</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">俳優の香川照之が2019年に銀座のクラブで女性従業員の服の中に手を入れるなどしたと週刊誌が報じ、香川は「自らの行動をしっかりと深く反省」すると述べていた。
+西村博之は2022年8月27日、YouTubeでこの報道について「キャバクラって、そういうところでしょ？」と述べ、Twitter（現X）に「キャバクラなど風俗は、性的被害や嫌な思いをする事で高い給料が貰える仕事です。セクハラが嫌なら風俗で働くべきではないです」と投稿した。「他の仕事が出来ない」という人には「生活保護をどうぞ」と書いた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-provider-liability-law-false-claim/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20220622" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年6月22日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が賠償金の踏み倒しは「悪いと全く思ってなくて、法が悪い」とし当時はプロバイダ責任制限法が無かったと虚偽の説明をした</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">虚偽発言・印象操作</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">詭弁</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2022年6月22日に公開したYouTubeで、「2ちゃんねる」をめぐる賠償金を払わなかったことについて「悪いと全く思ってなくて、法が悪いと思ってた」と述べた。管理者が書き込みを知らなければ責任を負わないと定めるプロバイダ責任制限法が「僕が『2ちゃんねる』やってたときは、その法案が無かった」とも説明し、制定より前に起こされた裁判があったと主張した。
+同法は2001年に制定されている。西村は制定後も「2ちゃんねる」を運営し、2006年には中傷の書き込みの放置をめぐる訴訟で100万円の賠償を命じられていた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-welfare-incompetent-tweet/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20220526" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年5月26日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が「生活保護を取れ」と勧めるのは「生産性のない無能が集団に居ると周りに迷惑をかけるから」だと働けない人を見下した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">弱者攻撃</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2022年5月、Twitter（現X）に「おいらが『頑張らなくていい』とか『生活保護を取れ』というのは、優しいのではなく、生産性のない無能が集団に居ると周りに迷惑をかけるからです」と投稿した。
+批判的な返信には「理解できないアホに忖度して話をしなければならないのは社会損失です」と返した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/fukuda-kenji-nakama-city-nishimura-hiroyuki-adviser/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20220524" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年5月24日</span>
+            <span class="event-title">福田健次（中間市長）が賠償金の踏み倒しを公言する西村博之を市のPRアドバイザーに迎え「若者に夢と希望を与えて」と称賛した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">不適格就任</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">福岡県中間市は2022年5月24日、西村博之が役員を務めるGuild社と連携し、西村を市のPR活動のアドバイザーに迎えると発表した。市長の福田健次は会見で「ひろゆきさんの人間性・知性をお借りし、市の若者に夢と希望を与えてくださることを期待している」と述べた。
+西村は「2ちゃんねる」をめぐる賠償金を「支払わなくてもどうということはないので支払わない」と述べ、払わずに時効を待ったこともネット番組で認めていた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-mext-teacher-license-error/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20220112" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2022年1月12日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）がわいせつ教員の再逮捕は免許を取り消さない文科省のせいだと誤解し「官僚も大臣もアホしか居ないの？」と投稿した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">事実誤認</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2022年1月12日、教え子へのわいせつ行為で起訴されていた小学校教諭が再逮捕されたニュースを引用し、「文部科学省は、わいせつ行為をした教師の免許を取り消さないので、新たに三人の児童の被害が出て、4回目の逮捕だそうです。文科省の官僚も大臣もアホしか居ないの？」とTwitter（現X）に投稿した。
+再逮捕の容疑は最初の逮捕より前の行為で、逮捕後に新たな被害が出たわけではなかった。西村は翌13日、「初逮捕後の余罪のようですねー。失礼しましたー。」と誤りを認めて謝罪した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>謝罪・撤回済み
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-hotohara-toru-mental-illness/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20210826" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2021年8月26日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が相方との解散で泣いていた蛍原徹を「精神的な何かの病気なんですよ」と笑いながら決めつけた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">障害者差別</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2021年8月20日のYouTubeの生配信で、お笑いコンビ「雨上がり決死隊」の解散に触れ、「蛍原さんはカウンセリングを受けたほうがいい」と述べた。
+批判を受けた後の同月26日にも、「50近い大人が毎日泣いてるっていう時点で、もうそれは精神的な何かの病気なんですよ」と笑いながら話した。自身の見解ではなく「心の病を扱う人の一般的な判断」だとし、「僕を責めるんじゃなくて、蛍原さん何とかした方がいい」と述べた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-unvaccinated-natural-selection/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20210800" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2021年8月</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が新型コロナワクチンを打たずに亡くなる人を「正しい判断ができない人がどんどん減っていく」「自然淘汰」と嘲笑した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">侮辱的発言</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2021年8月末に配信した自身のYouTubeで、新型コロナのワクチンを打たずに感染して亡くなる人について、「適切な判断、正しい判断ができない人がどんどん減っていく」「自然淘汰が2000年を超えても未だに行われている」と述べた。
+愚かな行為で死亡した人に贈られるという「ダーウィン賞」を引き合いに出し、「言い方を間違えると、『頭の悪い人が死んでしまうのは当然だよね』と捉えられるかもしれないですけど」とも述べた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-defends-dembele-griezmann/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20210700" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2021年7月</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が日本人を「醜い」と嘲笑したサッカー仏代表2選手の動画を「人種に言及した言葉ではない」と擁護した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">民族差別</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">サッカーのフランス代表のデンベレとグリーズマンが2019年の来日時に、ホテルの日本人スタッフの顔を映しながら「醜いツラだ」「ひでえ言葉だ」などと嘲笑した動画が、2021年7月に流出した。
+西村博之は、差別だと憤るフランス出身のフローラン・ダバディのTwitterの投稿に対し、使われた語は「フランス人に向かっても使う言葉なので、酷い悪口ではありますが人種に言及した言葉ではないと思います」と投稿した。フランス在住の言語学者の小島剛一は、日本語を罵倒する差別発言だと反論した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/cabinet-secretariat-nishimura-hiroyuki-digital-day/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20210402" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2021年4月2日</span>
+            <span class="event-title">内閣官房が賠償金の踏み倒しを公言する西村博之を「デジタルの日」について政府に助言する委員に起用した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">不適格就任</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">内閣官房IT総合戦略室はデジタル改革関連法案検討推進委員会の委員に西村博之を起用し、「デジタルの日」についての助言を依頼した。西村は2021年4月2日付で委嘱を承諾し、報酬は1時間1万1300円だった。起用は、尾辻かな子が同年6月11日に出した質問主意書への25日の答弁書で明らかになった。
+西村は「2ちゃんねる」をめぐる賠償金を「支払わなくてもどうということはないので支払わない」と述べ、払わずに時効を待ったこともネット番組で認めていた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/fukuoka-city-nishimura-hiroyuki-dx-designer/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20210105" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2021年1月5日</span>
+            <span class="event-title">福岡市が賠償金の踏み倒しを公言する西村博之を行政のデジタル化を助言する「DXデザイナー」に採用した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">不適格就任</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">福岡市は2021年1月5日、行政のデジタル化を進める民間の専門人材「DXデザイナー」に、公募した中から西村博之ら4人を採用したと発表した。週1〜2日ほど市の事業に参加して行政手続きのオンライン申請の改善などを助言する仕事で、日額報酬は最大2万8000円だった。市長は高島宗一郎だった。市の担当者は取材に「西村氏の過去については承知しております」と答えた。
+西村は2007年に「2ちゃんねる」をめぐる賠償金を「支払わなくてもどうということはないので支払わない」と述べ、2017年にもネット番組で、払わずに時効を待ったことを認めていた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/hashimoto-toru-praises-nishimura-hiroyuki-unpaid-damages/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20200808" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2020年8月8日</span>
+            <span class="event-title">橋下徹が「2ちゃんねる」の賠償命令を無視し続けた西村博之を「よく頑張ったね。お天道さんはやっぱり見てるね」とネット番組で称賛した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">脱法行為</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">金銭問題</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">橋下徹は2020年8月8日放送のABEMA「NewsBAR橋下」に西村博之を招き、「2ちゃんねる」をめぐる賠償命令を無視し続けたことについて尋ねた。西村は賠償金を払わないまま1日5万円の支払い命令が何十件もたまり、「足したら何億円にもなるんじゃないかと言われていた」と答えた。
+橋下は「ひろゆきさんは本当にかわいそうだ」「よく頑張ったね。お天道さんはやっぱり見てるね。今はこうしてメディアにも出てきて、お金持ちになった」と述べた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-fukamizu-defamation/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20190400" data-amount="602525">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2019年4月</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）がニコニコ超会議で元同僚の深水英一郎が会社の資産を横流ししたと虚偽の発言をした</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">虚偽発言・印象操作</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2019年の「ニコニコ超会議」のトークセッションで、ニュースサイト「ガジェット通信」を運営する未来検索ブラジルの元代表の深水英一郎が会社を辞めた理由を問われ、深水が会社の資産を横流ししたと発言した。深水が役員を務めていた別の会社は、取引先から取引を断られた。
+深水が提訴し、西村は敗訴して、2021年夏に賠償金と利息の計60万2525円を支払った。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-4chan-christchurch-video/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20190318" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2019年3月18日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が所有する4chanがクライストチャーチの銃乱射の動画を残しニュージーランドの通信各社から接続を遮断された</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">2019年3月15日、ニュージーランドのクライストチャーチのモスクで銃乱射事件が起き、犯人が生中継した動画がネットで拡散した。同国の主な通信会社は、動画の削除要請に速やかに応じないサイトへの接続を遮断し、西村博之が所有する匿名掲示板「4chan」も対象になった。オーストラリアの通信会社も一時、4chanへの接続を遮断した。
+2022年に米ニューヨーク州バッファローで銃乱射事件を起こした男は、4chanでこの動画を見て刺激を受けたと声明文に書いた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-3-billion-yen-statute-of-limitations/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20170513" data-amount="3000000000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2017年5月13日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が約30億円の賠償請求を放置し「払わずに10年たつと時効になってゼロになる」と踏み倒しをネット番組で認めた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">脱法行為</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">金銭問題</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2017年5月13日放送のAbemaTV「エゴサーチTV」で、「2ちゃんねる」の投稿の削除に従わない場合に1日5万円の支払いを命じられることがあると説明し、「面倒くさいから放っておくと、1日5万円加算されていって、すげぇ金額になる」「累積で30億くらいいったと思います」と述べた。
+そのうえで「払わずに10年たつと時効になってゼロになる」と語った。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-undeclared-income/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20130828" data-amount="100000000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2013年8月28日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるの広告収入のうち約1億円を申告せず東京国税局に申告漏れを指摘された</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">金銭問題</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">東京国税局が「2ちゃんねる」元管理人の西村博之に約1億円の申告漏れを指摘していたことが、2013年8月に報じられた。2009〜2012年の広告収入約3億5000万円はシンガポールの管理会社に送金され、西村はそのうち報酬として受け取った約1億5000万円を申告していたが、国税当局は管理会社をペーパーカンパニーとみて、残る約2億円も実質的に西村の個人所得と認定した。
+西村は2012年分の約1億円について課税処分を受け、修正申告して追徴税額約3000万円を納付した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-5068-deletion-requests-ignored/" style="--accent: var(--ink-muted)"
+       data-buzz="0" data-sort-key="20120516" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2012年5月16日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるの薬物広告などへの削除要請5068件の放置を「合法の可能性もある情報の削除依頼」だと正当化した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">警察庁は2012年5月10日、委託先のインターネット・ホットラインセンターが2011年に「2ちゃんねる」へ削除を要請した違法情報5223件のうち、97%の5068件が削除されなかったとまとめた。約9割は覚醒剤など薬物に関する書き込みで、ネット全体の未削除の違法情報の94%を占めた。
+西村博之は同月16日、ブログで「おいらが知ってる警察から送られたeメールの削除依頼は2通です」と述べ、ほかは「合法の可能性もある情報の削除依頼を財団法人が不適切な手段で送って、対応されなかったというだけ」と主張した。
+センターの指針は、要請に法的な強制力はないとしている。西村は2ちゃんねるをシンガポールの会社に譲渡したと説明していたが、同社の登記上の住所に事務所はなかった。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--ink-muted); border: 1px solid color-mix(in srgb, var(--ink-muted) 38%, transparent);">
+            <span class="status-dot" style="background: var(--ink-muted)"></span>釈明のみ
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-packet-monster-paper-company/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20090102" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2009年1月2日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるを社員が一人もいないシンガポールのペーパーカンパニーに譲渡したと発表し運営の責任の所在を隠した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">脱法行為</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">情報隠蔽</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之は2009年1月2日、「2ちゃんねる」をシンガポールの「パケットモンスター」社に譲渡したと発表した。読売新聞が2012年3月に報じた現地取材によると、登記上の住所には連絡代行会社があって同社の社員は一人もおらず、唯一の取締役は「頼まれて役員になっただけ」と話し、2ちゃんねるの存在も知らなかった。
+譲渡後も広告収入の一部は西村に報酬として支払われており、東京国税局は同社をペーパーカンパニーとみて、同社に残された利益も実質的に西村の個人所得と認定した。当時の西村は2ちゃんねるの書き込みをめぐる多数の訴訟で命じられた賠償金や制裁金を払っていなかった。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-yamamoto-ichiro-defamation/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20080218" data-amount="800000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2008年2月18日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるでの山本一郎（ブロガー）への中傷の書き込みを放置し名誉毀損で80万円の賠償を命じられた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">「切込隊長」の名で活動するブロガーの山本一郎が、「2ちゃんねる」の書き込みで名誉を傷つけられたとして、管理人の西村博之に賠償と書き込みの削除などを求めた。
+東京地裁は2008年2月18日、名誉毀損を認め、80万円の支払いと書き込みの削除を西村に命じた。山本に関するスレッドを今後立てさせないよう求めた請求は棄却した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-refuses-to-pay-damages/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20070319" data-amount="434000000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2007年3月19日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるをめぐる賠償金を「支払わなくてもどうということはないので支払わない」と踏み倒しを公言した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">脱法行為</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">金銭問題</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">読売新聞は2007年3月5日、「2ちゃんねる」の書き込みをめぐる訴訟で管理人の西村博之の敗訴が少なくとも43件確定し、命じられた賠償は約5800万円、仮処分命令に従わないことによる制裁金は累計約4億3400万円に達していると報じた。西村は同月19日、東京地裁で「払わなければ死刑になるのなら支払うが、支払わなくてもどうということはないので支払わない。払わせる法律がない」と述べた。
+2010年には、別会社名義にされていた書籍の出版許諾料を被害者側の弁護士が差し押さえようとし、出版社が一部を支払う和解で賠償金の一部が回収された。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-golfer-defamation-neglect/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20061025" data-amount="1000000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2006年10月25日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるでの女子プロゴルファーへの中傷の書き込みを放置し賠償を求められた裁判にも一度も出席しなかった</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之が運営する「2ちゃんねる」に女子プロゴルファーの異性関係などに関する中傷の書き込みが相次ぎ、本人が西村を提訴した。西村は裁判に一切出席せず、東京地裁は2006年10月25日、100万円の賠償、違法な書き込みの削除、投稿者の情報開示をすべて命じた。
+西村は第三者の書き込みを削除しなかった管理者責任を問われた別の3件の訴訟でも、2002年12月から2003年7月にかけて計900万円の賠償を命じられていた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-disclosure-order-ignored/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20060900" data-amount="5000000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2006年9月</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるで実名や住所を晒された男性への投稿者情報の開示を命じる仮処分を無視し制裁金約500万円も払わなかった</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">脱法行為</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">東京都の会社員の男性が、「2ちゃんねる」に自身や家族の実名と住所を書き込まれて中傷されたとして、2006年8月、管理人の西村博之に投稿者の情報を開示させるよう東京地裁に申し立てた。同年9月に開示を命じる仮処分が出たが、西村は何の対応もしなかった。
+1日5万円の制裁金が科され、約500万円に達しても支払われなかったため、男性は2007年1月12日、西村の全財産の仮差し押さえを東京地裁に申し立てた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-arudou-debito-defamation/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20060120" data-amount="1100000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2006年1月20日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が人種差別と闘う有道出人への2ちゃんねるでの中傷の書き込みの削除要請を無視し裁判にも一切応じなかった</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">外国人の入浴を拒否した北海道小樽市の入浴施設などを訴えた大学助教授の有道出人について、2004年3〜12月、「2ちゃんねる」に人種差別主義者であるかのような中傷が12件書き込まれた。管理人の西村博之は有道の削除要請に応じず、提訴後も出廷しなかった。
+札幌地裁岩見沢支部は2006年1月20日、110万円の賠償、書き込みの削除、発信者情報の開示を西村に命じた。判決は確定した。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-shogakukan-copyright/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20050303" data-amount="1200000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2005年3月3日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるへの漫画家の対談の無断転載を放置し小学館への120万円の賠償を東京高裁に命じられた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">著作権侵害</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">小学館の書籍に収録された漫画家の北川みゆきの対談が「2ちゃんねる」に無断転載され、小学館が掲示板の管理者に転載の差し止めと300万円の賠償を求めた。
+東京高裁は2005年3月3日、管理者には著作権を侵害する書き込みを速やかに削除する義務があるとして、請求を棄却した一審判決を覆し、転載の差し止めと120万円の支払いを命じた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-dhc-defamation/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20030717" data-amount="4000000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2003年7月17日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるでのDHCと会長への中傷の書き込みを放置し名誉毀損で400万円の賠償を命じられた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">「2ちゃんねる」に、化粧品会社DHCの多数の従業員が吉田嘉明会長の愛人だ、DHCの製品は肌に有害だといった書き込みがされ、DHCと吉田は、運営者の西村博之がこうした書き込みを防がなかったとして提訴した。
+東京地裁は2003年7月17日、名誉毀損を認め、DHCに300万円、吉田に100万円を支払うよう西村に命じた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-mahjong-pro-defamation/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20030625" data-amount="1000000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2003年6月25日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるでの女性プロ麻雀士への容姿や異性関係の中傷を放置し名誉毀損で100万円の賠償を命じられた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">西村博之が運営する「2ちゃんねる」に2002年1月から、女性プロ麻雀士の容姿や異性関係を中傷する書き込みが続いた。東京地裁は2003年6月25日、西村には書き込みの送信を防ぐ措置を取る義務があったのに怠ったと認め、慰謝料など100万円の賠償と書き込みの削除を命じた。
+勝訴の直後、2ちゃんねるには「殺す」などの脅迫的な書き込みが数千件寄せられた。所属する麻雀店のホームページも10万件以上の書き込みで閉鎖に追い込まれ、自宅の住所をさらされた女性は実家に戻った。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-animal-hospital-defamation/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20020626" data-amount="4000000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2002年6月26日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるでの動物病院への中傷の書き込みを放置し名誉毀損で400万円の賠償を命じられた</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">東京都内の動物病院と経営者の獣医師が、「2ちゃんねる」の書き込みで名誉を傷つけられたとして、管理者の西村博之に500万円の賠償と書き込みの削除などを求めた訴訟で、東京地裁は2002年6月26日、名誉毀損を認めて400万円の支払いと書き込みの削除を命じた。判決は、通知書や訴状で削除を求められた後も西村が書き込みを削除しなかったと認定した。
+東京高裁は同年12月に西村の控訴を棄却し、判決は確定した。読売新聞の2007年3月の集計では、西村は賠償を命じられた21件のいずれも支払っていなかった。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-dhc-karehazai-mailmagazine/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="20020402" data-amount="7000000">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">2002年4月2日</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）がDHCは「食品に枯れ葉剤を入れたり」していると虚偽の内容をメールマガジンで10万人以上に配信した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">虚偽発言・印象操作</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">「2ちゃんねる」の運営者だった西村博之は2002年4月2日と同年6月の2回、「DHCは食品に枯れ葉剤を入れたりと、なかなかチャレンジャーな会社」などと記載したメールマガジンを10万人以上に配信した。4月2日は、化粧品・健康食品販売会社のDHCが使用禁止の酸化防止剤「エトキシキン」の混入の疑いを公表して製品を回収した日だった。
+DHCが1億円の賠償を求めた訴訟で、東京地裁は2003年9月3日、「枯れ葉剤は混入しておらず、記載に科学的根拠がない」と名誉毀損を認め、700万円の支払いを命じた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+    <a class="event" href="../../case/nishimura-hiroyuki-2ch-smiley-kikuchi-defamation/" style="--accent: var(--shu-text)"
+       data-buzz="0" data-sort-key="19990000" data-amount="0">
+      <div class="event-row">
+        <div class="event-main">
+          <div class="event-title-row">
+            <span class="event-date">1999年</span>
+            <span class="event-title">西村博之（2ちゃんねる開設者）が2ちゃんねるでのスマイリーキクチを殺人犯とするデマの書き込みを削除依頼の後も放置した</span>
+          </div>
+          <div class="event-tags">
+            
+            
+            
+            <span class="tag" style="background: color-mix(in srgb, light-dark(#c62828, #ff7b7b) 22%, transparent); color: light-dark(#c62828, #ff7b7b); border: 1px solid color-mix(in srgb, light-dark(#c62828, #ff7b7b) 55%, transparent);">有害コンテンツ放置</span>
+            
+            
+          </div>
+          
+          
+          <div class="event-body">お笑い芸人のスマイリーキクチは1999年、西村博之が同年に開設し運営していた「2ちゃんねる」で、無関係の殺人事件の犯人だとするデマを書き込まれた。キクチが掲示板に削除を依頼すると、掲示板側から「事実無根を証明してください」との回答が繰り返され、何度依頼しても削除されなかった。
+仕事先にも苦情の電話やメールが届くようになり、キクチへの中傷や脅迫は約10年間続いた。</div>
+          
+          
+        </div>
+        
+        
+        <div class="event-status">
+          <span class="status-badge" style="color: var(--shu-text); border: 1px solid color-mix(in srgb, var(--shu-text) 38%, transparent);">
+            <span class="status-dot" style="background: var(--shu-text)"></span>未解決
+          </span>
+        </div>
+        
+      </div>
+    </a>
+    
+  </div>
+</main>
+
+<footer>
+  
+<div class="share-buttons">
+  <span class="share-label">シェア</span>
+  <a class="share-btn share-x" href="https://twitter.com/intent/tweet?url=https%3A//rememberwhodidwhat.github.io/people/nishimura-hiroyuki/&amp;text=%E8%A5%BF%E6%9D%91%E5%8D%9A%E4%B9%8B%20-%20%E8%AA%B0%E3%81%8C%E4%BD%95%E3%82%92%E3%81%97%E3%81%9F%E3%81%8B%E8%A6%9A%E3%81%88%E3%81%A6%E3%81%84%E3%82%88%E3%81%86" target="_blank" rel="noopener" title="Twitterでシェア" aria-label="Twitterでシェア">
+    <svg viewBox="0 0 512 512" fill="currentColor"><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"/></svg>
+  </a>
+  <a class="share-btn share-bluesky" href="https://bsky.app/intent/compose?text=%E8%A5%BF%E6%9D%91%E5%8D%9A%E4%B9%8B%20-%20%E8%AA%B0%E3%81%8C%E4%BD%95%E3%82%92%E3%81%97%E3%81%9F%E3%81%8B%E8%A6%9A%E3%81%88%E3%81%A6%E3%81%84%E3%82%88%E3%81%86%20https%3A//rememberwhodidwhat.github.io/people/nishimura-hiroyuki/" target="_blank" rel="noopener" title="Blueskyでシェア" aria-label="Blueskyでシェア">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg>
+  </a>
+  <a class="share-btn share-threads" href="https://www.threads.net/intent/post?text=%E8%A5%BF%E6%9D%91%E5%8D%9A%E4%B9%8B%20-%20%E8%AA%B0%E3%81%8C%E4%BD%95%E3%82%92%E3%81%97%E3%81%9F%E3%81%8B%E8%A6%9A%E3%81%88%E3%81%A6%E3%81%84%E3%82%88%E3%81%86%20https%3A//rememberwhodidwhat.github.io/people/nishimura-hiroyuki/" target="_blank" rel="noopener" title="Threadsでシェア" aria-label="Threadsでシェア">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
+  </a>
+  <a class="share-btn share-line" href="https://social-plugins.line.me/lineit/share?url=https%3A//rememberwhodidwhat.github.io/people/nishimura-hiroyuki/&amp;text=%E8%A5%BF%E6%9D%91%E5%8D%9A%E4%B9%8B%20-%20%E8%AA%B0%E3%81%8C%E4%BD%95%E3%82%92%E3%81%97%E3%81%9F%E3%81%8B%E8%A6%9A%E3%81%88%E3%81%A6%E3%81%84%E3%82%88%E3%81%86" target="_blank" rel="noopener" title="LINEでシェア" aria-label="LINEでシェア">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+  </a>
+  <a class="share-btn share-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A//rememberwhodidwhat.github.io/people/nishimura-hiroyuki/" target="_blank" rel="noopener" title="Facebookでシェア" aria-label="Facebookでシェア">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
+  </a>
+  <a class="share-btn share-hatena" href="https://b.hatena.ne.jp/add?mode=confirm&amp;url=https%3A//rememberwhodidwhat.github.io/people/nishimura-hiroyuki/&amp;title=%E8%A5%BF%E6%9D%91%E5%8D%9A%E4%B9%8B%20-%20%E8%AA%B0%E3%81%8C%E4%BD%95%E3%82%92%E3%81%97%E3%81%9F%E3%81%8B%E8%A6%9A%E3%81%88%E3%81%A6%E3%81%84%E3%82%88%E3%81%86" target="_blank" rel="noopener" title="はてなブックマークに追加" aria-label="はてなブックマークに追加">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.47 0C22.42 0 24 1.58 24 3.53v16.94c0 1.95-1.58 3.53-3.53 3.53H3.53C1.58 24 0 22.42 0 20.47V3.53C0 1.58 1.58 0 3.53 0h16.94zm-3.705 14.47c-.78 0-1.41.63-1.41 1.41s.63 1.414 1.41 1.414 1.41-.645 1.41-1.425-.63-1.41-1.41-1.41zM8.61 17.247c1.2 0 2.056-.042 2.58-.12.526-.084.976-.222 1.32-.412.45-.232.78-.564 1.02-.99s.36-.915.36-1.48c0-.78-.21-1.403-.63-1.87-.42-.48-.99-.734-1.74-.794.66-.18 1.156-.45 1.456-.81.315-.344.465-.824.465-1.424 0-.48-.103-.885-.3-1.26-.21-.36-.493-.645-.883-.87-.345-.195-.735-.315-1.215-.405-.464-.074-1.29-.12-2.474-.12H5.654v10.486H8.61zm.736-4.185c.705 0 1.185.088 1.44.262.27.18.39.495.39.93 0 .405-.135.69-.42.855-.27.18-.765.254-1.44.254H8.31v-2.297h1.05zm8.656.706v-7.06h-2.46v7.06H18zM8.925 9.08c.71 0 1.185.08 1.432.24.245.16.367.435.367.83 0 .38-.13.646-.39.804-.265.154-.747.232-1.452.232h-.57V9.08h.615z"/></svg>
+  </a>
+  <button class="share-btn share-copy" type="button" data-share-url="https://rememberwhodidwhat.github.io/people/nishimura-hiroyuki/" title="リンクをコピー" aria-label="リンクをコピー">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+  </button>
+</div>
+<script>
+document.querySelectorAll(".share-copy").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    navigator.clipboard.writeText(btn.dataset.shareUrl).then(function () {
+      var original = btn.title;
+      btn.classList.add("copied");
+      btn.title = "コピーしました";
+      setTimeout(function () {
+        btn.classList.remove("copied");
+        btn.title = original;
+      }, 1500);
+    });
+  });
+});
+</script>
+
+  最終更新: 2026年12月24日 · <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="license" style="color: inherit;">CC BY 4.0</a>
+</footer>
+
+<script>
+let currentSort = 'date';
+function sortBy(mode) {
+  if (currentSort === mode) { mode = 'date'; }
+  currentSort = mode;
+  const timeline = document.querySelector('.timeline');
+  const items = Array.from(timeline.querySelectorAll(':scope > .event'));
+  if (mode === 'buzz') {
+    items.sort((a, b) => +b.dataset.buzz - +a.dataset.buzz);
+  } else if (mode === 'amount') {
+    items.sort((a, b) => +b.dataset.amount - +a.dataset.amount);
+  } else {
+    items.sort((a, b) => +b.dataset.sortKey - +a.dataset.sortKey);
+  }
+  items.forEach(e => timeline.appendChild(e));
+  
+  
+}
+</script>
+
+</body>
+</html>
