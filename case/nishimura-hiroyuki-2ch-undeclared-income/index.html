@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,15 +377,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">東京国税局が「2ちゃんねる」元管理人の西村博之に約1億円の申告漏れを指摘していたことが、2013年8月に報じられた。2009〜2012年の広告収入約3億5000万円はシンガポールの管理会社に送金され、西村はそのうち報酬として受け取った約1億5000万円を申告していたが、国税当局は管理会社をペーパーカンパニーとみて、残る約2億円も実質的に西村の個人所得と認定した。
-西村は2012年分の約1億円について課税処分を受け、修正申告して追徴税額約3000万円を納付した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">東京国税局が「2ちゃんねる」元管理人の西村博之に約1億円の申告漏れを指摘していたことが、2013年8月に報じられた。2009〜2012年の広告収入約3億5000万円はシンガポールの管理会社に送金され、西村はそのうち報酬として受け取った約1億5000万円を申告していたが、国税当局は管理会社をペーパーカンパニーとみて、残る約2億円も実質的に西村の個人所得と認定した。
+西村は2012年分の約1億円について課税処分を受け、修正申告して追徴税額約3000万円を納付した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://gendai.media/articles/-/36836" target="_blank" rel="noopener">
@@ -400,14 +415,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../nishimura-hiroyuki-refuses-to-pay-damages/" style="--rel-color: var(--shu-text)">
@@ -459,12 +476,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../nishimura-hiroyuki-2ch-smiley-kikuchi-defamation/" style="--rel-color: var(--shu-text)">
@@ -654,6 +675,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

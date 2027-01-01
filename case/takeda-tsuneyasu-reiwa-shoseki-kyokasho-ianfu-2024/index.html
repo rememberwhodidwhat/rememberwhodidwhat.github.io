@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -375,14 +380,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">竹田恒泰が代表取締役を務める出版社「令和書籍」の中学校歴史教科書『国史教科書』が、文部科学省の検定に過去3回の不合格を経て2024年に初めて合格した。同教科書は「蒸し返された韓国の請求権」というコラムで、「日本軍が朝鮮の女性を強制連行した事実はなく、また彼女らは報酬をもらって働いていました」などと記述している。1993年の河野談話が認めた旧日本軍の関与を否定する内容であるとして、「子どもと教科書全国ネット21」など市民団体が2024年6月25日に記者会見を開き、沖縄戦の集団自決記述なども含め歴史的事実を無視していると批判した。令和書籍は同年7月17日に市販版を発売し、11月には12万部に達したと報じられた。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">竹田恒泰が代表取締役を務める出版社「令和書籍」の中学校歴史教科書『国史教科書』が、文部科学省の検定に過去3回の不合格を経て2024年に初めて合格した。同教科書は「蒸し返された韓国の請求権」というコラムで、「日本軍が朝鮮の女性を強制連行した事実はなく、また彼女らは報酬をもらって働いていました」などと記述している。1993年の河野談話が認めた旧日本軍の関与を否定する内容であるとして、「子どもと教科書全国ネット21」など市民団体が2024年6月25日に記者会見を開き、沖縄戦の集団自決記述なども含め歴史的事実を無視していると批判した。令和書籍は同年7月17日に市販版を発売し、11月には12万部に達したと報じられた。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.kinyobi.co.jp/kinyobinews/2024/07/25/antena-1493/" target="_blank" rel="noopener">
@@ -434,16 +449,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../takeda-tsuneyasu-zainichi-tsumei-hatsugen-2013/" style="--rel-color: var(--shu-text)">
@@ -636,6 +651,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

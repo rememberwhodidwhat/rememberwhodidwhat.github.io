@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,15 +377,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">2025年3月、ハッカーフォーラム「Breach Forums」に投稿者「ThinkingOne」が、X（旧Twitter）ユーザー約28億7000万件分とされる400GB規模のプロフィールデータの流出を投稿した。投稿者は、マスク体制下の大量レイオフの際に不満を持つ従業員が持ち出したものだと主張し、Xに複数回連絡したが応答がなかったとした（内部犯行説に裏付けはない）。
-Hackreadの調査チームがデータを分析したが、主張された28億件という件数は当時のXの利用者数（約3億3570万人）を大きく上回っており、過去の流出データや削除済みアカウントの履歴が重複・統合されている可能性が指摘されるなど、流出の正確な規模・実態は完全には確認されていない。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">2025年3月、ハッカーフォーラム「Breach Forums」に投稿者「ThinkingOne」が、X（旧Twitter）ユーザー約28億7000万件分とされる400GB規模のプロフィールデータの流出を投稿した。投稿者は、マスク体制下の大量レイオフの際に不満を持つ従業員が持ち出したものだと主張し、Xに複数回連絡したが応答がなかったとした（内部犯行説に裏付けはない）。
+Hackreadの調査チームがデータを分析したが、主張された28億件という件数は当時のXの利用者数（約3億3570万人）を大きく上回っており、過去の流出データや削除済みアカウントの履歴が重複・統合されている可能性が指摘されるなど、流出の正確な規模・実態は完全には確認されていない。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://hackread.com/twitter-x-of-2-8-billion-data-leak-an-insider-job/" target="_blank" rel="noopener">
@@ -416,16 +431,16 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../musk-spacex-flight-attendant-harassment-settlement/" style="--rel-color: var(--ink-muted)">
@@ -606,6 +621,8 @@ Hackreadの調査チームがデータを分析したが、主張された28億�
       </a>
       
     </div>
+    
+    
   </div>
   
 

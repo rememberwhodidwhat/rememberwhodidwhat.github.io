@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -375,15 +380,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">アイルランド・データ保護委員会（DPC）は2024年8月6日、X社（旧Twitter社）がAIツール「Grok」の学習目的でEU/EEA地域ユーザーの公開投稿から個人データを無断処理していた問題について、アイルランド高等裁判所に緊急申請をした。EUのデータ保護機関による初の司法介入事例だった。
-対象は2024年5月7日から8月1日の間に処理されたデータで、オプトアウト機能はデータ収集開始から数週間後になって導入されていた。X社は当該データ処理の停止に合意し、2024年9月4日に手続きが終結した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">アイルランド・データ保護委員会（DPC）は2024年8月6日、X社（旧Twitter社）がAIツール「Grok」の学習目的でEU/EEA地域ユーザーの公開投稿から個人データを無断処理していた問題について、アイルランド高等裁判所に緊急申請をした。EUのデータ保護機関による初の司法介入事例だった。
+対象は2024年5月7日から8月1日の間に処理されたデータで、オプトアウト機能はデータ収集開始から数週間後になって導入されていた。X社は当該データ処理の停止に合意し、2024年9月4日に手続きが終結した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.dataprotection.ie/en/news-media/press-releases/dpc-welcomes-xs-agreement-suspend-its-processing-personal-data-purpose-training-ai-tool-grok" target="_blank" rel="noopener">
@@ -419,14 +434,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../musk-x-tos-change-ai-training-data/" style="--rel-color: var(--shu-text)">
@@ -454,12 +471,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../twitter-private-list-add-notification-bug-2019/" style="--rel-color: var(--ink-muted)">
@@ -664,6 +685,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -375,14 +380,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">ロイターは2022年12月23日、Twitterが世界30カ国以上で提供していた、自殺・自傷・性暴力に関連する検索時に相談窓口を優先表示する機能を削除したと報じ、オーナーであるイーロン・マスクの指示によるものと伝えた。マスクはこの報道を「間違い」「フェイクニュース」と否定したが、Twitterの信頼安全担当VPは「プロンプトを修正・改良するため一時的に削除した」と説明した。機能はその後復活したが、マスクの指示で削除されたのか一時的な削除だったのかは不明なままとなった。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">ロイターは2022年12月23日、Twitterが世界30カ国以上で提供していた、自殺・自傷・性暴力に関連する検索時に相談窓口を優先表示する機能を削除したと報じ、オーナーであるイーロン・マスクの指示によるものと伝えた。マスクはこの報道を「間違い」「フェイクニュース」と否定したが、Twitterの信頼安全担当VPは「プロンプトを修正・改良するため一時的に削除した」と説明した。機能はその後復活したが、マスクの指示で削除されたのか一時的な削除だったのかは不明なままとなった。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.euronews.com/next/2022/12/23/twitter-safety-exclusive" target="_blank" rel="noopener">
@@ -418,16 +433,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../musk-spacex-flight-attendant-harassment-settlement/" style="--rel-color: var(--ink-muted)">
@@ -608,6 +623,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

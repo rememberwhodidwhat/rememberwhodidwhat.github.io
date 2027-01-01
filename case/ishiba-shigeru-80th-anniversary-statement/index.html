@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,15 +377,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">石破茂首相は2025年10月10日、「戦後80年に寄せて」と題する内閣総理大臣所感を発表した。歴史認識に関する歴代内閣の立場を引き継ぐとしたうえで、戦争を避けられなかった理由を、大日本帝国憲法、政府、議会、メディアなどの問題に分けて検証した。議会については、1940年に反軍演説をした斎藤隆夫を除名したことを挙げ、議事録の3分の2が今も削除されたままだと指摘した。
-教訓として文民統制の重要性を挙げ、「偏狭なナショナリズム、差別や排外主義を許してはなりません」「自由な言論を脅かす差別的言辞は決して容認できません」と記した。所感は閣議決定を経ずに発表された。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">石破茂首相は2025年10月10日、「戦後80年に寄せて」と題する内閣総理大臣所感を発表した。歴史認識に関する歴代内閣の立場を引き継ぐとしたうえで、戦争を避けられなかった理由を、大日本帝国憲法、政府、議会、メディアなどの問題に分けて検証した。議会については、1940年に反軍演説をした斎藤隆夫を除名したことを挙げ、議事録の3分の2が今も削除されたままだと指摘した。
+教訓として文民統制の重要性を挙げ、「偏狭なナショナリズム、差別や排外主義を許してはなりません」「自由な言論を脅かす差別的言辞は決して容認できません」と記した。所感は閣議決定を経ずに発表された。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.kantei.go.jp/jp/content/20251010shokan.pdf" target="_blank" rel="noopener">
@@ -416,16 +431,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../ishiba-genpatsu-senzaiteki-kakuyokushi/" style="--rel-color: var(--shu-text)">
@@ -612,6 +627,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -375,14 +380,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">2017年10月11日、米軍普天間飛行場所属のCH53E大型輸送ヘリが沖縄県東村高江の民間の牧草地に不時着し炎上した。米軍は事故直後、トラック5台分の土を現場から持ち去った。その後、現場の土壌からは発がん性物質のベンゼンなどが確認され、汚染された約300立方メートルの土が除去されることになった。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">2017年10月11日、米軍普天間飛行場所属のCH53E大型輸送ヘリが沖縄県東村高江の民間の牧草地に不時着し炎上した。米軍は事故直後、トラック5台分の土を現場から持ち去った。その後、現場の土壌からは発がん性物質のベンゼンなどが確認され、汚染された約300立方メートルの土が除去されることになった。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://ryukyushimpo.jp/news/entry-650625.html" target="_blank" rel="noopener">
@@ -432,16 +447,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../1995-okinawa-us-servicemen-rape-handover-refusal/" style="--rel-color: var(--shu-text)">
@@ -628,6 +643,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

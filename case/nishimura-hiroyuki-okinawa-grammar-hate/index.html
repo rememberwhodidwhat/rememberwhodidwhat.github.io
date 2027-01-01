@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -378,15 +383,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">西村博之は2022年10月7日、自身のYouTube配信で「沖縄の人って文法通りしゃべれない」「きれいな日本語にならない人の方が多い」と述べた。米軍普天間飛行場についても「周りに住宅を造っちゃった」「もともと何にもなかった」と述べたが、飛行場の区域は戦前、役場などがある宜野湾村の中心部だった。
-普天間についての発言は「たしかに言い過ぎですね。失礼しました」とした一方、沖縄の人についての発言は、批判した記事を引用して「沖縄県の人に教えて貰いました」と釈明した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">西村博之は2022年10月7日、自身のYouTube配信で「沖縄の人って文法通りしゃべれない」「きれいな日本語にならない人の方が多い」と述べた。米軍普天間飛行場についても「周りに住宅を造っちゃった」「もともと何にもなかった」と述べたが、飛行場の区域は戦前、役場などがある宜野湾村の中心部だった。
+普天間についての発言は「たしかに言い過ぎですね。失礼しました」とした一方、沖縄の人についての発言は、批判した記事を引用して「沖縄県の人に教えて貰いました」と釈明した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.okinawatimes.co.jp/articles/-/1039253" target="_blank" rel="noopener">
@@ -422,14 +437,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../nishimura-hiroyuki-henoko-zero-days/" style="--rel-color: var(--shu-text)">
@@ -505,12 +522,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../nishimura-hiroyuki-2ch-smiley-kikuchi-defamation/" style="--rel-color: var(--shu-text)">
@@ -700,6 +721,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

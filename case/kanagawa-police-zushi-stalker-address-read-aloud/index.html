@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -385,14 +390,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">神奈川県警逗子署は2011年6月1日、元交際相手の女性に「刺し殺す」などとメールを送った男を脅迫容疑で逮捕した。同署は女性から「姓や住所は言わないでほしい」と要望され、署幹部で共有していたにもかかわらず、逮捕状に記載された女性の結婚後の名字や転居先の市名を読み上げ、署内で弁解の機会を与えた際にも同様の内容を告げた。2012年11月6日、男は逗子市の女性宅近くまで向かい、女性を刺殺した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">神奈川県警逗子署は2011年6月1日、元交際相手の女性に「刺し殺す」などとメールを送った男を脅迫容疑で逮捕した。同署は女性から「姓や住所は言わないでほしい」と要望され、署幹部で共有していたにもかかわらず、逮捕状に記載された女性の結婚後の名字や転居先の市名を読み上げ、署内で弁解の機会を与えた際にも同様の内容を告げた。2012年11月6日、男は逗子市の女性宅近くまで向かい、女性を刺殺した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://web.archive.org/web/20121111044536/https://sankei.jp.msn.com/affairs/news/121111/crm12111100060000-n1.htm" target="_blank" rel="noopener">
@@ -444,14 +459,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../kanagawa-police-kawasaki-stalker-response-failure/" style="--rel-color: var(--ink-muted)">
@@ -482,12 +499,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../kanagawa-police-ogata-yasuo-wiretapping/" style="--rel-color: var(--shu-text)">
@@ -704,6 +725,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

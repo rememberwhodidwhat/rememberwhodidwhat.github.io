@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,14 +377,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">音楽出版社がAnthropicを訴えた著作権訴訟で、2025年5月、原告側はAnthropic側の専門家の宣言書が存在しない論文を引用していると指摘した。Anthropicの代理人の法律事務所Latham &amp; Watkinsは5月15日、Claudeに論文の正式な引用表記を作らせた際に著者名と題名が誤って生成され、確認で見落としたと認めて謝罪し、「誠実な引用ミス」で捏造ではないと説明した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">音楽出版社がAnthropicを訴えた著作権訴訟で、2025年5月、原告側はAnthropic側の専門家の宣言書が存在しない論文を引用していると指摘した。Anthropicの代理人の法律事務所Latham &amp; Watkinsは5月15日、Claudeに論文の正式な引用表記を作らせた際に著者名と題名が誤って生成され、確認で見落としたと認めて謝罪し、「誠実な引用ミス」で捏造ではないと説明した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://fortune.com/2025/05/18/anthropic-claude-lawyer-mistake-citation-legal-filing-large-language-model-llm-latham-watkins" target="_blank" rel="noopener">
@@ -415,14 +430,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../anthropic-music-publishers-lyrics-lawsuit/" style="--rel-color: var(--shu-text)">
@@ -450,12 +467,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../anthropic-sb1047-amendments/" style="--rel-color: var(--shu-text)">
@@ -618,6 +639,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

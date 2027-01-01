@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -375,16 +380,26 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">英データ分析会社ケンブリッジ・アナリティカが、2016年米大統領選に絡み最大8700万人分のFacebookユーザーの個人情報を不正に取得・利用していたことが発覚した。
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">英データ分析会社ケンブリッジ・アナリティカが、2016年米大統領選に絡み最大8700万人分のFacebookユーザーの個人情報を不正に取得・利用していたことが発覚した。
 2018年4月10日・11日、ザッカーバーグCEOは米議会の公聴会に出席し、「十分な防止策を講じなかったことは明らかだ」「私の過ちだ。申し訳ない」と謝罪した。
-事業運営の抜本的な見直しやサービス停止などの是正措置は示されず、謝罪と再発防止策の説明にとどまった。</div>
+事業運営の抜本的な見直しやサービス停止などの是正措置は示されず、謝罪と再発防止策の説明にとどまった。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.cnn.co.jp/tech/35117481.html" target="_blank" rel="noopener">
@@ -420,14 +435,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../zuckerberg-fake-news-crazy-idea/" style="--rel-color: var(--shu-text)">
@@ -452,12 +469,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../zuckerberg-facebook-research-app/" style="--rel-color: var(--ink-muted)">
@@ -623,6 +644,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

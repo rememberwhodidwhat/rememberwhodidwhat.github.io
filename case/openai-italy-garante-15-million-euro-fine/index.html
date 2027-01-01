@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -375,14 +380,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">イタリアのデータ保護当局（ガランテ）は2024年12月20日、OpenAIがChatGPTの学習に適切な法的根拠なく利用者の個人データを処理し、透明性・情報提供義務に違反したほか、2023年3月のデータ漏洩を当局に通知しなかったなどとして、1500万ユーロの制裁金と6か月間の啓発キャンペーンを命じた。同当局は2023年3月にもChatGPTの利用を一時制限していた。OpenAIは制裁金が「不釣り合い」だとして不服申し立ての意向を示した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">イタリアのデータ保護当局（ガランテ）は2024年12月20日、OpenAIがChatGPTの学習に適切な法的根拠なく利用者の個人データを処理し、透明性・情報提供義務に違反したほか、2023年3月のデータ漏洩を当局に通知しなかったなどとして、1500万ユーロの制裁金と6か月間の啓発キャンペーンを命じた。同当局は2023年3月にもChatGPTの利用を一時制限していた。OpenAIは制裁金が「不釣り合い」だとして不服申し立ての意向を示した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://lewissilkin.com/insights/2025/01/14/openai-faces-15-million-fine-as-the-italian-garante-strikes-again-102jtqc" target="_blank" rel="noopener">
@@ -418,14 +433,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../openai-chatgpt-march-2023-data-exposure-bug/" style="--rel-color: var(--ink-muted)">
@@ -453,12 +470,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../openai-kenyan-workers-under-2-dollars-per-hour/" style="--rel-color: var(--shu-text)">
@@ -600,6 +621,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

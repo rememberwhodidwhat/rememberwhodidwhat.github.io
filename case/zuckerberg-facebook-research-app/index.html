@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -375,16 +380,26 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">ザッカーバーグが率いるFacebookは過去3年間、13〜35歳のユーザー（13歳の未成年を含む）に月額20ドルを支払い、「Facebook Research」というアプリをインストールさせていたことが2019年1月に発覚した。
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">ザッカーバーグが率いるFacebookは過去3年間、13〜35歳のユーザー（13歳の未成年を含む）に月額20ドルを支払い、「Facebook Research」というアプリをインストールさせていたことが2019年1月に発覚した。
 このアプリはルート証明書やVPN機能により、暗号化通信を含むブラウザ履歴・メッセージ・購買行動など端末内のほぼ全データを収集していた。社内利用限定のApple Developer Enterprise Programを消費者向け配布に流用しており、Appleとの合意に違反する形で規約の抜け穴を利用していた。
-発覚後、Appleは同プログラムへのFacebookのアクセスを無効化し、Facebookは謝罪のないままiOS版アプリの停止を発表した。</div>
+発覚後、Appleは同プログラムへのFacebookのアクセスを無効化し、Facebookは謝罪のないままiOS版アプリの停止を発表した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://wired.jp/2019/02/01/facebook-research-app-root-certificate/" target="_blank" rel="noopener">
@@ -436,16 +451,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../zuckerberg-fake-news-crazy-idea/" style="--rel-color: var(--shu-text)">
@@ -632,6 +647,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -385,14 +390,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">神奈川県警横須賀署地域課の巡査長（36）は、日常的に世話をしていた駐在所管内の住民が不動産を売って多額の金銭を得たことを知り、入院中の住民から通帳を預かった。2024年5月24日には仲間の警察官にもうそをついて同行させ、横須賀市内の郵便局に偽造した委任状と払戻請求書を提出して住民の口座から700万円を引き出した。動機はギャンブルの借金返済と結婚資金だった。同年3月ごろには駐在所で拾得物として扱った交通系ICカードも着服していた。県警は2025年1月10日付で免職とし、横浜地裁の公判で検察は懲役3年6月を求刑した。被害者とは示談が成立し、被告人は謝罪文を提出した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">神奈川県警横須賀署地域課の巡査長（36）は、日常的に世話をしていた駐在所管内の住民が不動産を売って多額の金銭を得たことを知り、入院中の住民から通帳を預かった。2024年5月24日には仲間の警察官にもうそをついて同行させ、横須賀市内の郵便局に偽造した委任状と払戻請求書を提出して住民の口座から700万円を引き出した。動機はギャンブルの借金返済と結婚資金だった。同年3月ごろには駐在所で拾得物として扱った交通系ICカードも着服していた。県警は2025年1月10日付で免職とし、横浜地裁の公判で検察は懲役3年6月を求刑した。被害者とは示談が成立し、被告人は謝罪文を提出した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.police.pref.kanagawa.jp/assets/entry/conf30gijir070205.txt" target="_blank" rel="noopener">
@@ -428,16 +443,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../kanagawa-police-ogata-yasuo-wiretapping/" style="--rel-color: var(--shu-text)">
@@ -654,6 +669,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

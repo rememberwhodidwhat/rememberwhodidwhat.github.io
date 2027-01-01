@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -375,14 +380,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">トランプ大統領が2026年8月10日、接種を推奨するワクチンを11種類に絞る大統領令に署名した。世界保健機関（WHO）が科学的根拠なしと結論付けているにもかかわらず「ワクチン接種が自閉症を引き起こす」と理由を説明し、インフルエンザや新型コロナなど6種類は医師・保護者の個別判断に切り替えた。麻疹・おたふく風邪・風疹の混合ワクチンを3回に分けることも奨励した。専門家からは免疫獲得の遅れや接種率低下による感染拡大リスクが指摘されている。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">トランプ大統領が2026年8月10日、接種を推奨するワクチンを11種類に絞る大統領令に署名した。世界保健機関（WHO）が科学的根拠なしと結論付けているにもかかわらず「ワクチン接種が自閉症を引き起こす」と理由を説明し、インフルエンザや新型コロナなど6種類は医師・保護者の個別判断に切り替えた。麻疹・おたふく風邪・風疹の混合ワクチンを3回に分けることも奨励した。専門家からは免疫獲得の遅れや接種率低下による感染拡大リスクが指摘されている。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.yomiuri.co.jp/medical/20260812-GYT1T00076/" target="_blank" rel="noopener">
@@ -434,16 +449,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../trump-global-warming-chinese-hoax-tweet/" style="--rel-color: var(--ink-muted)">
@@ -627,6 +642,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

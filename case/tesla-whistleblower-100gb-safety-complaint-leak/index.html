@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,15 +377,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">2023年5月25日、独メディアHandelsblattが内部告発者から提供された約100GBのテスラ内部データを報道した。データは2015〜2022年の内部ファイル2万3,000件で、自動加速やブレーキ機能（誤った衝突警告による急ブレーキ・「ファントムストップ」等）に関する報告約3,900件、事故報告1,000件超、運転支援システムへの安全懸念3,000件の一覧などが含まれていた。
-従業員10万人超（マスク本人を含む）の社会保障番号・給与・銀行情報などの個人情報も含まれ、独ブランデンブルク州のデータ保護当局は「大規模」な流出として調査に乗り出した。テスラは同紙の質問には答えず、「不満を持つ元従業員」が守秘義務に反して情報を持ち出したと主張し、データの返却と消去を求めた。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">2023年5月25日、独メディアHandelsblattが内部告発者から提供された約100GBのテスラ内部データを報道した。データは2015〜2022年の内部ファイル2万3,000件で、自動加速やブレーキ機能（誤った衝突警告による急ブレーキ・「ファントムストップ」等）に関する報告約3,900件、事故報告1,000件超、運転支援システムへの安全懸念3,000件の一覧などが含まれていた。
+従業員10万人超（マスク本人を含む）の社会保障番号・給与・銀行情報などの個人情報も含まれ、独ブランデンブルク州のデータ保護当局は「大規模」な流出として調査に乗り出した。テスラは同紙の質問には答えず、「不満を持つ元従業員」が守秘義務に反して情報を持ち出したと主張し、データの返却と消去を求めた。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.darkreading.com/cyberattacks-data-breaches/whistleblower-leaks-100gb-tesla-data-safety-complaints" target="_blank" rel="noopener">
@@ -464,16 +479,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../musk-spacex-flight-attendant-harassment-settlement/" style="--rel-color: var(--ink-muted)">
@@ -654,6 +669,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

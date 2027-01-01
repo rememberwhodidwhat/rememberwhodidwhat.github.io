@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -382,16 +387,26 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">デジタル庁は2026年9月11日、同庁が運用する政府共通の業務基盤「ガバメントソリューションサービス（GSS）」が外部から不正アクセスを受け、政府職員・公務員ら18.9万件、業務に携わった事業者や個人5.7万件の計約24万6000件の個人情報（氏名・メールアドレス・電話番号・住所）が漏えいした可能性があると公表した。
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">デジタル庁は2026年9月11日、同庁が運用する政府共通の業務基盤「ガバメントソリューションサービス（GSS）」が外部から不正アクセスを受け、政府職員・公務員ら18.9万件、業務に携わった事業者や個人5.7万件の計約24万6000件の個人情報（氏名・メールアドレス・電話番号・住所）が漏えいした可能性があると公表した。
 第三者はネットワーク接続機器（VPN）の脆弱性を利用して、5月下旬ごろから保守運用担当者のアカウントで侵入を続けていた。同庁は6月25日に大量のファイルへのアクセスを検知し、7月9日に第三者による不正アクセスと判明してアカウント停止・外部通信遮断を行ったが、公表は約2か月後となった。
-松本尚デジタル相は記者会見で「関係者の皆さまに多大な迷惑、ご心配をおかけしますことを深くお詫び申し上げます」と陳謝し、脆弱性管理方法の見直しや外部接続方法の改善に取り組むとした。</div>
+松本尚デジタル相は記者会見で「関係者の皆さまに多大な迷惑、ご心配をおかけしますことを深くお詫び申し上げます」と陳謝し、脆弱性管理方法の見直しや外部接続方法の改善に取り組むとした。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://dempa-digital.com/?p=725234" target="_blank" rel="noopener">
@@ -445,14 +460,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../furukawa-toshiharu-jibun-no-joho-wa-jibun-de-mamotte/" style="--rel-color: var(--shu-text)">
@@ -477,12 +494,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../personal-information-protection-law-amendment-enacted/" style="--rel-color: var(--shu-text)">
@@ -705,6 +726,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

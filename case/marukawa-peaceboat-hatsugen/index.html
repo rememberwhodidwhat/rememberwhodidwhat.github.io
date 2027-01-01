@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,14 +377,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">自民党のインターネット番組に出演した丸川珠代議員は、民主党の辻元清美議員が設立したNGO「ピースボート」について、辻元氏が乗船した船が海賊の出る海域で自衛隊に守ってもらったという趣旨の事実に反する発言をした。辻元氏の抗議を受け、自民党は文書で謝罪し、丸川氏本人も直接謝罪した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">自民党のインターネット番組に出演した丸川珠代議員は、民主党の辻元清美議員が設立したNGO「ピースボート」について、辻元氏が乗船した船が海賊の出る海域で自衛隊に守ってもらったという趣旨の事実に反する発言をした。辻元氏の抗議を受け、自民党は文書で謝罪し、丸川氏本人も直接謝罪した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.nikkei.com/article/DGXLASFS14H4R_U5A710C1PP8000/" target="_blank" rel="noopener">
@@ -431,16 +446,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../marukawa-orokamono-yaji/" style="--rel-color: var(--ink-muted)">
@@ -633,6 +648,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

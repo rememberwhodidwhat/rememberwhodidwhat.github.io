@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -378,14 +383,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">2023年11月29日、米空軍横田基地所属のCV22オスプレイが鹿児島県屋久島沖で墜落し、搭乗していた乗員8人が死亡した。日本政府は30日、防衛省・外務省などから計3度にわたり安全確認までの飛行自粛を米側に要請したが、普天間飛行場では要請後も米海兵隊MV22オスプレイの飛行が続いた。米空軍特殊作戦コマンドは現地時間12月6日に同型機の運用停止を指示し、7日には海兵隊MV22を含む米軍のオスプレイ全機が飛行停止となった。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">2023年11月29日、米空軍横田基地所属のCV22オスプレイが鹿児島県屋久島沖で墜落し、搭乗していた乗員8人が死亡した。日本政府は30日、防衛省・外務省などから計3度にわたり安全確認までの飛行自粛を米側に要請したが、普天間飛行場では要請後も米海兵隊MV22オスプレイの飛行が続いた。米空軍特殊作戦コマンドは現地時間12月6日に同型機の運用停止を指示し、7日には海兵隊MV22を含む米軍のオスプレイ全機が飛行停止となった。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://ryukyushimpo.jp/news/entry-2530058.html" target="_blank" rel="noopener">
@@ -435,16 +450,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../1995-okinawa-us-servicemen-rape-handover-refusal/" style="--rel-color: var(--shu-text)">
@@ -631,6 +646,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

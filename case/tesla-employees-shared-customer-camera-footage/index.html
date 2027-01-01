@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,15 +377,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">2023年4月、ロイター通信の取材により、一部の元テスラ従業員が2019年から2022年にかけて、顧客の車の車載カメラで記録された私的な写真・動画（車内の様子や道路上のトラブルなど）を、顧客の同意なく社内メッセージシステムで共有していたことが判明した。一部の従業員は録画の位置情報を表示できるプログラムを使用していたとも証言しており、テスラが「カメラ記録は匿名化され顧客や車両に紐づけられない」としてきた説明と矛盾する可能性が指摘されている。
-報道翌日、カリフォルニア州のプライバシー法違反を主張する集団訴訟が提起された。テスラは、映像は顧客がオプトインした場合のみ車両内に保存されテスラのサーバーには送信されないと説明している。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">2023年4月、ロイター通信の取材により、一部の元テスラ従業員が2019年から2022年にかけて、顧客の車の車載カメラで記録された私的な写真・動画（車内の様子や道路上のトラブルなど）を、顧客の同意なく社内メッセージシステムで共有していたことが判明した。一部の従業員は録画の位置情報を表示できるプログラムを使用していたとも証言しており、テスラが「カメラ記録は匿名化され顧客や車両に紐づけられない」としてきた説明と矛盾する可能性が指摘されている。
+報道翌日、カリフォルニア州のプライバシー法違反を主張する集団訴訟が提起された。テスラは、映像は顧客がオプトインした場合のみ車両内に保存されテスラのサーバーには送信されないと説明している。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://abc7.com/post/tesla-lawsuit-privacy-concerns-2023/13106752/" target="_blank" rel="noopener">
@@ -432,16 +447,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../musk-spacex-flight-attendant-harassment-settlement/" style="--rel-color: var(--ink-muted)">
@@ -622,6 +637,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -378,14 +383,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">2019年9月、立花孝志はNHKの集金業務を請け負う会社の元社員と共謀し、業務用端末に表示されたNHK受信契約者50件の個人情報を動画撮影した。同年11月にYouTubeへ投稿してNHKの業務を妨害した。不正競争防止法違反・威力業務妨害罪で2020年4月に在宅起訴され、一審・二審ともに懲役2年6月・執行猶予4年の有罪判決を受けた。2023年3月22日、最高裁が上告を棄却し判決が確定した。立花氏は一貫して「正当な政治活動」と主張した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">2019年9月、立花孝志はNHKの集金業務を請け負う会社の元社員と共謀し、業務用端末に表示されたNHK受信契約者50件の個人情報を動画撮影した。同年11月にYouTubeへ投稿してNHKの業務を妨害した。不正競争防止法違反・威力業務妨害罪で2020年4月に在宅起訴され、一審・二審ともに懲役2年6月・執行猶予4年の有罪判決を受けた。2023年3月22日、最高裁が上告を棄却し判決が確定した。立花氏は一貫して「正当な政治活動」と主張した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.nikkei.com/article/DGXZQOUE23A060T20C23A3000000/" target="_blank" rel="noopener">
@@ -421,16 +436,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../tachibana-otsu-tsukimatoi-keikihohan/" style="--rel-color: var(--shu-text)">
@@ -650,6 +665,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

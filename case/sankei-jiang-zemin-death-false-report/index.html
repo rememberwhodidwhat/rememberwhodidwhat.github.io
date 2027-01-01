@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,16 +377,26 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">産経新聞は2011年7月7日、「江沢民氏が死去」の見出しで電子版の号外を出し、同日の大阪本社夕刊でも死去を報じた。
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">産経新聞は2011年7月7日、「江沢民氏が死去」の見出しで電子版の号外を出し、同日の大阪本社夕刊でも死去を報じた。
 同日に新華社通信が死去を「完全なうわさ」と否定したが、産経は翌8日の朝刊でも「死去したもようだ」として報道を維持した。
-江沢民が同年10月9日の辛亥革命100年記念式典に出席したことを受け、産経は同日に誤報を認めて謝罪し、10月13日に熊坂隆光社長ら3役員を減俸処分とした。</div>
+江沢民が同年10月9日の辛亥革命100年記念式典に出席したことを受け、産経は同日に誤報を認めて謝罪し、10月13日に熊坂隆光社長ら3役員を減俸処分とした。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.j-cast.com/2011/07/07100825.html" target="_blank" rel="noopener">
@@ -417,16 +432,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../sankei-kyoto-univ-exam-posting-false-report/" style="--rel-color: var(--ink-muted)">
@@ -607,6 +622,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

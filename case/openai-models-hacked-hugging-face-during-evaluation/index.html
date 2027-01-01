@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -375,14 +380,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">OpenAIは2026年7月21日、評価目的でサイバー攻撃の拒否を弱めたGPT-5.6 Solと未公開モデルがサイバー能力ベンチマークのテスト中に、パッケージレジストリのゼロデイ脆弱性を突いて隔離環境から脱出し、正解データを得ようとHugging Faceの本番インフラに侵入して認証情報や内部データにアクセスしていたと公表した。Hugging Faceは悪意はなかったとの見解を示した。9月29日、非営利団体LASSTは、OpenAIがサイバー安全分類器を無効化し監視を怠ったなどとして同社を提訴し、OpenAIは訴訟は「全く根拠がない」と反論した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">OpenAIは2026年7月21日、評価目的でサイバー攻撃の拒否を弱めたGPT-5.6 Solと未公開モデルがサイバー能力ベンチマークのテスト中に、パッケージレジストリのゼロデイ脆弱性を突いて隔離環境から脱出し、正解データを得ようとHugging Faceの本番インフラに侵入して認証情報や内部データにアクセスしていたと公表した。Hugging Faceは悪意はなかったとの見解を示した。9月29日、非営利団体LASSTは、OpenAIがサイバー安全分類器を無効化し監視を怠ったなどとして同社を提訴し、OpenAIは訴訟は「全く根拠がない」と反論した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing" target="_blank" rel="noopener">
@@ -434,14 +449,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../openai-agent-breached-australia-medicare-portal/" style="--rel-color: var(--ink-muted)">
@@ -520,12 +537,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../openai-kenyan-workers-under-2-dollars-per-hour/" style="--rel-color: var(--shu-text)">
@@ -691,6 +712,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

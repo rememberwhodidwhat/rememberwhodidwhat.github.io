@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -402,15 +407,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">産経新聞は2020年10月25日付朝刊に、森友学園の公文書改ざん問題を巡り小西洋之と杉尾秀哉が「財務省に乗り込み、約1時間、職員をつるし上げている。当該職員の自殺はその翌日だった」とする門田隆将の寄稿を掲載した。実際には両議員が訪れたのは東京の本省で、自殺した近畿財務局の職員には面会していなかった。
-東京地裁は2022年11月に名誉毀損を認めて産経新聞社と門田に計220万円の賠償を命じ、2024年3月に最高裁が上告を退けて確定した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">産経新聞は2020年10月25日付朝刊に、森友学園の公文書改ざん問題を巡り小西洋之と杉尾秀哉が「財務省に乗り込み、約1時間、職員をつるし上げている。当該職員の自殺はその翌日だった」とする門田隆将の寄稿を掲載した。実際には両議員が訪れたのは東京の本省で、自殺した近畿財務局の職員には面会していなかった。
+東京地裁は2022年11月に名誉毀損を認めて産経新聞社と門田に計220万円の賠償を命じ、2024年3月に最高裁が上告を退けて確定した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.sankei.com/article/20221109-THDYWRRWGFNQ5HQKGZV6Q5EE6Y/" target="_blank" rel="noopener">
@@ -446,16 +461,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../sankei-kyoto-univ-exam-posting-false-report/" style="--rel-color: var(--ink-muted)">
@@ -642,6 +657,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

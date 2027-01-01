@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,15 +377,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">イーロン・マスクは2024年5月、X（旧Twitter）のブロック機能の仕様変更を発表した。従来、ブロックされたユーザーはプロフィール以外を閲覧できなかったが、変更後は公開アカウントであればブロックされた側でも投稿を閲覧できるようになる。Xは「Xを公共の広場とする方針にブロック機能を合わせる取り組みの一環」と説明した。
-2024年10月に予告されていたこの仕様変更は同年11月に実装され、ブロックされた側は投稿の閲覧はできるが、いいね・返信・リポスト等の関与はできない仕様となった。非公開アカウントでなければ実質的にブロックによる遮断ができなくなり、ストーキング被害防止など従来ブロックが担っていた安全機能が低下したとの懸念が指摘されている。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">イーロン・マスクは2024年5月、X（旧Twitter）のブロック機能の仕様変更を発表した。従来、ブロックされたユーザーはプロフィール以外を閲覧できなかったが、変更後は公開アカウントであればブロックされた側でも投稿を閲覧できるようになる。Xは「Xを公共の広場とする方針にブロック機能を合わせる取り組みの一環」と説明した。
+2024年10月に予告されていたこの仕様変更は同年11月に実装され、ブロックされた側は投稿の閲覧はできるが、いいね・返信・リポスト等の関与はできない仕様となった。非公開アカウントでなければ実質的にブロックによる遮断ができなくなり、ストーキング被害防止など従来ブロックが担っていた安全機能が低下したとの懸念が指摘されている。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://www.techno-edge.net/article/2024/05/04/3292.html" target="_blank" rel="noopener">
@@ -416,16 +431,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../musk-spacex-flight-attendant-harassment-settlement/" style="--rel-color: var(--ink-muted)">
@@ -606,6 +621,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

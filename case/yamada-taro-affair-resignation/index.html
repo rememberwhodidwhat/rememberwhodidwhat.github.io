@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -372,14 +377,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">2023年9月に文部科学政務官に就任した山田太郎参院議員について、週刊誌が20代女性との不倫関係と女性への金銭支払いを報じた。山田氏は10月26日、国会内で記者団に「妻以外の女性と男女の仲になった」ことは事実だと認めて謝罪し、同日付で政務官を辞任した。女性への金銭支払いは「一切ない」と否定し、議員辞職も否定した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">2023年9月に文部科学政務官に就任した山田太郎参院議員について、週刊誌が20代女性との不倫関係と女性への金銭支払いを報じた。山田氏は10月26日、国会内で記者団に「妻以外の女性と男女の仲になった」ことは事実だと認めて謝罪し、同日付で政務官を辞任した。女性への金銭支払いは「一切ない」と否定し、議員辞職も否定した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://bunshun.jp/articles/-/66682" target="_blank" rel="noopener">
@@ -431,16 +446,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../tokashiki-naomi-yamada-hiroshi-affair/" style="--rel-color: var(--ink-muted)">
@@ -633,6 +648,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

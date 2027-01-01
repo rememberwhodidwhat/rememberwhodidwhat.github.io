@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -382,15 +387,25 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">兵庫県選挙管理委員会が2025年11月28日に公表した政治資金収支報告書で、日本維新の会の前衆院議員の住吉寛紀（兵庫11区）と衆院議員の池畑浩太朗（兵庫12区）の後援会が、選挙区外の神社への支出を政治活動費に計上していたことが分かった。住吉の後援会は2023年6月と2024年4月に靖国神社の初穂料計3万2000円を、池畑側は2024年9月に姫路護国神社の年会費2万円を支出していた。
-専門家は、政教分離の観点から不適切だと指摘した。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">兵庫県選挙管理委員会が2025年11月28日に公表した政治資金収支報告書で、日本維新の会の前衆院議員の住吉寛紀（兵庫11区）と衆院議員の池畑浩太朗（兵庫12区）の後援会が、選挙区外の神社への支出を政治活動費に計上していたことが分かった。住吉の後援会は2023年6月と2024年4月に靖国神社の初穂料計3万2000円を、池畑側は2024年9月に姫路護国神社の年会費2万円を支出していた。
+専門家は、政教分離の観点から不適切だと指摘した。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://mainichi.jp/articles/20251128/k00/00m/010/365000c" target="_blank" rel="noopener">
@@ -410,16 +425,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../ldp-cia-secret-funding/" style="--rel-color: var(--shu-text)">
@@ -612,6 +627,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 

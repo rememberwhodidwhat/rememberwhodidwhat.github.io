@@ -218,6 +218,11 @@
     line-height: 1.85;
     white-space: pre-line;
   }
+  .section > * + .body-text, .section > * + .body-list { margin-top: 1.2em; }
+  .section > .section-title + * { margin-top: 0; }
+  .body-list { font-size: 0.95rem; line-height: 1.85; margin-left: 1.4em; }
+  .body-list ul { margin-left: 1.4em; }
+  .subsection-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin: 28px 0 10px; }
   .body-link { color: inherit; text-decoration: underline; text-decoration-color: var(--ink-muted); text-underline-offset: 3px; }
   .body-link:hover { text-decoration-color: currentColor; }
 
@@ -371,14 +376,24 @@
 <main>
 
   
+  
   <div class="section">
-    <div class="body-text">2026年9月26〜27日、フロリダ州ボニータスプリングスの30歳の女性がClaudeとの会話でリー郡保安官事務所を銃撃すると書き込んだとされる。逮捕報告書によれば、Anthropicの監視システムが検知した書き込みを社内の人間のレビューチームが確認し、法執行機関に通報した。女性は9月30日に大量銃撃・テロの書面による脅迫の罪で訴追された。保安官によれば、女性はClaudeを「日記」のように使っていたと話した。Anthropicはこの件について公にコメントしていない。</div>
+    
+    <h2 class="section-title">事件概要</h2>
+    
+    
+    
+    <p class="body-text">2026年9月26〜27日、フロリダ州ボニータスプリングスの30歳の女性がClaudeとの会話でリー郡保安官事務所を銃撃すると書き込んだとされる。逮捕報告書によれば、Anthropicの監視システムが検知した書き込みを社内の人間のレビューチームが確認し、法執行機関に通報した。女性は9月30日に大量銃撃・テロの書面による脅迫の罪で訴追された。保安官によれば、女性はClaudeを「日記」のように使っていたと話した。Anthropicはこの件について公にコメントしていない。</p>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">出典</h2>
+    
+    
+    
     <div class="source-list">
       
       <a class="source-card" href="https://gizmodo.com/florida-woman-arrested-following-conversation-with-claude-that-allegedly-included-threats-2000821756" target="_blank" rel="noopener">
@@ -430,14 +445,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
-
-  
   <div class="section">
+    
     <h2 class="section-title">関連事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../openai-tumbler-ridge-shooter-account-not-reported-to-police/" style="--rel-color: var(--ink-muted)">
@@ -459,12 +476,16 @@
       </a>
       
     </div>
+    
+    
   </div>
   
-
-  
   <div class="section">
+    
     <h2 class="section-title">類似事件</h2>
+    
+    
+    
     <div class="related-list">
       
       <a class="related-card" href="../anthropic-sb1047-amendments/" style="--rel-color: var(--shu-text)">
@@ -630,6 +651,8 @@
       </a>
       
     </div>
+    
+    
   </div>
   
 
